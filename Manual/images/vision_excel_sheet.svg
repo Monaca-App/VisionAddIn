@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 540" width="980" height="540">
+  <defs>
+    <style>
+      .f { font-family: "Segoe UI", "Yu Gothic UI", "Meiryo", sans-serif; }
+      .mono { font-family: Consolas, "Courier New", monospace; }
+      .rib { font-size: 11px; fill: #ffffff; }
+      .hdr { font-size: 11px; font-weight: 700; fill: #1e293b; }
+      .cell { font-size: 11px; fill: #0f172a; }
+      .ok { font-size: 11px; font-weight: 700; fill: #15803d; }
+      .cmd { font-size: 11px; font-weight: 600; fill: #1d4ed8; }
+      .btn { font-size: 10px; font-weight: 700; fill: #ffffff; }
+    </style>
+    <filter id="sh" x="-2%" y="-2%" width="104%" height="106%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="980" height="540" fill="#eef2f6"/>
+
+  <!-- Excel Window Frame -->
+  <rect x="14" y="12" width="952" height="516" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" filter="url(#sh)"/>
+
+  <!-- Excel Green Top Bar -->
+  <path d="M22,12 H958 A8,8 0 0 1 966,20 V46 H14 V20 A8,8 0 0 1 22,12 Z" fill="#185c37"/>
+  <text x="30" y="34" class="f" style="font-size:13px;font-weight:700;fill:#ffffff;">出荷検査成績書_BoardA.xlsx（マクロ無効ブック .xlsx） — Microsoft Excel</text>
+
+  <!-- Ribbon Tabs -->
+  <rect x="15" y="46" width="950" height="24" fill="#185c37"/>
+  <text x="30" y="62" class="f rib">ファイル</text>
+  <text x="92" y="62" class="f rib">ホーム</text>
+  <text x="144" y="62" class="f rib">挿入</text>
+  <text x="188" y="62" class="f rib">データ</text>
+  <rect x="236" y="48" width="114" height="22" rx="3" fill="#ffffff"/>
+  <text x="248" y="63" class="f" style="font-size:11px;font-weight:700;fill:#185c37;">Monaca Vision</text>
+
+  <!-- Ribbon Toolbar -->
+  <rect x="15" y="70" width="950" height="44" fill="#f8fafc"/>
+  <line x1="14" y1="114" x2="966" y2="114" stroke="#cbd5e1"/>
+  <rect x="28" y="78" width="92" height="28" rx="4" fill="#16a34a"/>
+  <text x="38" y="96" class="f" style="font-size:11px;font-weight:700;fill:#ffffff;">▶ 一括実行</text>
+  <rect x="128" y="78" width="94" height="28" rx="4" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="140" y="96" class="f cell">📷 ライブ画面</text>
+  <rect x="230" y="78" width="102" height="28" rx="4" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="242" y="96" class="f cell">⚙ プロパティ</text>
+  <rect x="340" y="78" width="104" height="28" rx="4" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="352" y="96" class="f cell">📝 コマンド編集</text>
+  <rect x="758" y="78" width="194" height="28" rx="4" fill="#dbeafe" stroke="#93c5fd"/>
+  <text x="770" y="96" class="f" style="font-size:11px;font-weight:600;fill:#1d4ed8;">VBA不要・標準 .xlsx で動作中</text>
+
+  <!-- Sheet Column Headers -->
+  <rect x="15" y="115" width="950" height="22" fill="#f1f5f9"/>
+  <line x1="14" y1="137" x2="966" y2="137" stroke="#cbd5e1"/>
+  <text x="24" y="130" class="f hdr"> </text>
+  <text x="64" y="130" class="f hdr">B</text>
+  <text x="116" y="130" class="f hdr">C</text>
+  <text x="200" y="130" class="f hdr">D</text>
+  <text x="326" y="130" class="f hdr">E</text>
+  <text x="444" y="130" class="f hdr">F</text>
+  <text x="546" y="130" class="f hdr">G</text>
+  <text x="760" y="130" class="f hdr">H 〜 L（エビデンス自動貼付領域）</text>
+
+  <!-- Sequence Table Header Row -->
+  <rect x="44" y="148" width="566" height="26" fill="#e2e8f0" stroke="#94a3b8"/>
+  <text x="54" y="165" class="f hdr">実行</text>
+  <text x="100" y="165" class="f hdr">Wait</text>
+  <text x="148" y="165" class="f hdr">Command</text>
+  <text x="272" y="165" class="f hdr">Result</text>
+  <text x="412" y="165" class="f hdr">Param 1</text>
+  <text x="514" y="165" class="f hdr">Param 2</text>
+
+  <!-- Row 1: Cam_Open -->
+  <rect x="44" y="174" width="566" height="30" fill="#ffffff" stroke="#cbd5e1"/>
+  <rect x="50" y="180" width="38" height="18" rx="3" fill="#2563eb"/>
+  <text x="58" y="193" class="f btn">実行</text>
+  <text x="104" y="193" class="mono cell">100</text>
+  <text x="148" y="193" class="mono cmd">Cam_Open</text>
+  <text x="272" y="193" class="mono ok">OK</text>
+  <text x="412" y="193" class="mono cell">0</text>
+  <text x="514" y="193" class="mono cell">1920x1080</text>
+
+  <!-- Row 2: Vis_ReadBarcode -->
+  <rect x="44" y="204" width="566" height="30" fill="#f8fafc" stroke="#cbd5e1"/>
+  <rect x="50" y="210" width="38" height="18" rx="3" fill="#2563eb"/>
+  <text x="58" y="223" class="f btn">実行</text>
+  <text x="104" y="223" class="mono cell">0</text>
+  <text x="148" y="223" class="mono cmd">Vis_ReadBarcode</text>
+  <text x="272" y="223" class="mono ok">SN-20261201-0042</text>
+  <text x="412" y="223" class="mono cell">ROI_QR</text>
+  <text x="514" y="223" class="mono cell">QR</text>
+
+  <!-- Row 3: Vis_CheckColor -->
+  <rect x="44" y="234" width="566" height="30" fill="#ffffff" stroke="#cbd5e1"/>
+  <rect x="50" y="240" width="38" height="18" rx="3" fill="#2563eb"/>
+  <text x="58" y="253" class="f btn">実行</text>
+  <text x="104" y="253" class="mono cell">200</text>
+  <text x="148" y="253" class="mono cmd">Vis_CheckColor</text>
+  <text x="272" y="253" class="mono ok">OK:GREEN(46.2%)</text>
+  <text x="412" y="253" class="mono cell">ROI_LED</text>
+  <text x="514" y="253" class="mono cell">GREEN</text>
+
+  <!-- Row 4: Vis_Read7Seg -->
+  <rect x="44" y="264" width="566" height="30" fill="#f8fafc" stroke="#cbd5e1"/>
+  <rect x="50" y="270" width="38" height="18" rx="3" fill="#2563eb"/>
+  <text x="58" y="283" class="f btn">実行</text>
+  <text x="104" y="283" class="mono cell">0</text>
+  <text x="148" y="283" class="mono cmd">Vis_Read7Seg</text>
+  <text x="272" y="283" class="mono ok">12.34</text>
+  <text x="412" y="283" class="mono cell">ROI_7SEG</text>
+  <text x="514" y="283" class="mono cell">4,LIGHT</text>
+
+  <!-- Row 5: Vis_CheckPresence -->
+  <rect x="44" y="294" width="566" height="30" fill="#ffffff" stroke="#cbd5e1"/>
+  <rect x="50" y="300" width="38" height="18" rx="3" fill="#2563eb"/>
+  <text x="58" y="313" class="f btn">実行</text>
+  <text x="104" y="313" class="mono cell">0</text>
+  <text x="148" y="313" class="mono cmd">Vis_CheckPresence</text>
+  <text x="272" y="313" class="mono ok">OK:0.96</text>
+  <text x="412" y="313" class="mono cell">ROI_CN1</text>
+  <text x="514" y="313" class="mono cell">cn1.png</text>
+
+  <!-- Row 6: Cam_PasteToCell -->
+  <rect x="44" y="324" width="566" height="30" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.2"/>
+  <rect x="50" y="330" width="38" height="18" rx="3" fill="#16a34a"/>
+  <text x="58" y="343" class="f btn">実行</text>
+  <text x="104" y="343" class="mono cell">0</text>
+  <text x="148" y="343" class="mono cmd">Cam_PasteToCell</text>
+  <text x="272" y="343" class="mono ok">OK</text>
+  <text x="412" y="343" class="mono cell">H5:L15</text>
+  <text x="514" y="343" class="mono cell">ANNOTATED</text>
+
+  <!-- Row 7: Db_InsertRow (Cross Add-In Collaboration) -->
+  <rect x="44" y="354" width="566" height="30" fill="#f0fdf4" stroke="#86efac"/>
+  <rect x="50" y="360" width="38" height="18" rx="3" fill="#0d9488"/>
+  <text x="58" y="373" class="f btn">実行</text>
+  <text x="104" y="373" class="mono cell">0</text>
+  <text x="148" y="373" class="mono" style="font-size:11px;font-weight:600;fill:#0f766e;">Db_InsertRow</text>
+  <text x="272" y="373" class="mono ok">OK:1</text>
+  <text x="412" y="373" class="mono cell">qc_results</text>
+  <text x="514" y="373" class="mono cell">D5:E9</text>
+
+  <!-- Row 8: Cam_Close -->
+  <rect x="44" y="384" width="566" height="30" fill="#ffffff" stroke="#cbd5e1"/>
+  <rect x="50" y="390" width="38" height="18" rx="3" fill="#2563eb"/>
+  <text x="58" y="403" class="f btn">実行</text>
+  <text x="104" y="403" class="mono cell">0</text>
+  <text x="148" y="403" class="mono cmd">Cam_Close</text>
+  <text x="272" y="403" class="mono ok">OK</text>
+  <text x="412" y="403" class="mono cell"></text>
+  <text x="514" y="403" class="mono cell"></text>
+
+  <!-- Arrow from Cam_PasteToCell to Pasted Evidence Image -->
+  <path d="M610,339 C622,339 622,290 636,290" fill="none" stroke="#2563eb" stroke-width="2" stroke-dasharray="4,2"/>
+  <polygon points="636,285 645,290 636,295" fill="#2563eb"/>
+
+  <!-- Right Side: Pasted Evidence Image inside Cells H5:L15 -->
+  <rect x="646" y="148" width="302" height="266" rx="4" fill="#f8fafc" stroke="#3b82f6" stroke-width="1.5"/>
+  <rect x="654" y="156" width="286" height="214" rx="4" fill="#0f172a"/>
+  <!-- Mini PCB + OK Boxes -->
+  <rect x="668" y="170" width="258" height="174" rx="4" fill="#14532d"/>
+  <rect x="680" y="188" width="52" height="52" fill="#ffffff"/>
+  <rect x="676" y="184" width="60" height="60" fill="none" stroke="#22c55e" stroke-width="2"/>
+  <circle cx="776" cy="212" r="10" fill="#4ade80"/>
+  <rect x="760" y="196" width="32" height="32" fill="none" stroke="#22c55e" stroke-width="2"/>
+  <rect x="822" y="190" width="88" height="44" fill="#090d16" stroke="#22c55e" stroke-width="2"/>
+  <text x="832" y="220" class="mono" style="font-size:22px;font-weight:700;fill:#ef4444;">12.34</text>
+  <rect x="662" y="346" width="112" height="18" rx="2" fill="#16a34a"/>
+  <text x="668" y="359" class="f btn">PASS (4/4 OK)</text>
+  <text x="786" y="359" class="mono" style="font-size:9px;fill:#e2e8f0;">2026-12-01 17:45:12.345</text>
+
+  <text x="658" y="390" class="f hdr">貼付オブジェクト: MonacaVision_H5</text>
+  <text x="658" y="406" class="f cell">再実行時は既存画像を自動置換 (COM安全解放)</text>
+
+  <!-- Bottom Summary Banner -->
+  <rect x="44" y="432" width="904" height="56" rx="6" fill="#f0fdf4" stroke="#22c55e"/>
+  <text x="60" y="454" class="f ok">一気通貫フロー完了: QR読取 ➔ LED色判定 ➔ 7セグ数値読取 ➔ コネクタ有無 ➔ エビデンス貼付 ➔ DB自動登録</text>
+  <text x="60" y="474" class="f cell">※ すべて標準 .xlsx のまま動作（VBA マクロ不要）。GpibAddIn / TermAddIn / DBAddIn と同一ワークブックでシームレス連携可能。</text>
+
+  <!-- Excel Sheet Tab Bar -->
+  <path d="M14,500 H966 V520 A8,8 0 0 1 958,528 H22 A8,8 0 0 1 14,520 Z" fill="#f1f5f9"/>
+  <line x1="14" y1="500" x2="966" y2="500" stroke="#cbd5e1"/>
+  <rect x="44" y="500" width="116" height="24" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="58" y="516" class="f hdr" style="fill:#185c37;">出荷検査シート</text>
+  <text x="174" y="516" class="f cell">規格マスタ</text>
+  <text x="250" y="516" class="f cell">履歴ログ</text>
+</svg>

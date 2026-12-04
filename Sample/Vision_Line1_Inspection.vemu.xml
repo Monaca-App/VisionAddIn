@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<VisionEmulatorConfig>
+  <Channel Name="Line1_LED_Cam" Mode="SyntheticHttpMjpeg" Preset="LedIndicatorPanel" BindAddress="127.0.0.1" Port="18080" Width="640" Height="480">
+    <Steps>
+      <Step Name="Step1_GoodGreen" RelativeImagePath="TestImages\01_led_green_ok.png" ExpectedLabel="OK" WorkValue="GREEN" />
+      <Step Name="Step2_BadRed" RelativeImagePath="TestImages\02_led_red_ng.png" ExpectedLabel="NG" WorkValue="RED" />
+      <Step Name="Step3_Meter7Seg" RelativeImagePath="TestImages\03_7seg_1234.png" ExpectedLabel="OK" WorkValue="12.34" />
+      <Step Name="Step4_BarcodeLot" RelativeImagePath="TestImages\04_barcode_lot.png" ExpectedLabel="OK" WorkValue="LOT2026-0001" />
+    </Steps>
+  </Channel>
+</VisionEmulatorConfig>
