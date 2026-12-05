@@ -122,6 +122,10 @@
   <text x="248" y="443" class="f btn">🔄 再スキャン</text>
 
   <!-- Footer -->
+  <text x="44" y="501" class="f lbl" style="font-weight:700;">拡張機能タブ:</text>
+  <rect x="132" y="482" width="250" height="28" rx="4" fill="#ffffff" stroke="#3b82f6"/>
+  <text x="142" y="500" class="f val">Color — 色判定・LED 検査 (選択1件のみ表示)</text>
+  <text x="368" y="500" class="f lbl">▼</text>
   <rect x="694" y="482" width="94" height="30" rx="4" fill="#2563eb"/>
   <text x="731" y="501" class="f hud">OK</text>
   <rect x="798" y="482" width="94" height="30" rx="4" fill="#ffffff" stroke="#94a3b8"/>
