@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 410" width="760" height="410">
+  <defs>
+    <style>
+      .f { font-family: "Segoe UI", "Yu Gothic UI", "Meiryo", sans-serif; }
+      .mono { font-family: Consolas, "Courier New", monospace; }
+      .title { font-size: 12.5px; font-weight: 700; fill: #0f172a; }
+      .sec { font-size: 11.5px; font-weight: 700; fill: #3730a3; }
+      .lbl { font-size: 11px; fill: #475569; }
+      .val { font-size: 11px; font-weight: 600; fill: #0f172a; }
+      .btn { font-size: 11px; font-weight: 600; fill: #1e293b; }
+    </style>
+    <filter id="sh" x="-2%" y="-2%" width="104%" height="106%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+  <rect width="760" height="410" fill="#eef2f6"/>
+  <rect x="14" y="12" width="732" height="386" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" filter="url(#sh)"/>
+  <path d="M22,12 H738 A8,8 0 0 1 746,20 V44 H14 V20 A8,8 0 0 1 22,12 Z" fill="#f1f5f9"/>
+  <line x1="14" y1="44" x2="746" y2="44" stroke="#cbd5e1"/>
+  <text x="28" y="32" class="f title">Vision プロパティ設定 — [7Seg] 拡張（7 セグメント数値読取）</text>
+  <text x="726" y="32" class="f lbl">✕</text>
+
+  <rect x="28" y="54" width="150" height="26" rx="4" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text x="40" y="71" class="f lbl">1. カメラ・ROI 設定</text>
+  <rect x="182" y="54" width="136" height="26" rx="4" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text x="194" y="71" class="f lbl">2. 判定・出力設定</text>
+  <rect x="322" y="54" width="134" height="26" rx="4" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text x="334" y="71" class="f lbl">3. アドオン管理</text>
+  <rect x="460" y="54" width="128" height="26" rx="4" fill="#ffffff" stroke="#4f46e5" stroke-width="1.5"/>
+  <text x="478" y="71" class="f val" style="fill:#3730a3;">[7Seg] 拡張</text>
+
+  <rect x="28" y="79" width="704" height="266" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+
+  <rect x="44" y="94" width="672" height="114" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="58" y="114" class="f sec">[7seg] 拡張機能固有情報（IVisionFeatureUiExtension 動的提供）</text>
+  <line x1="44" y1="122" x2="716" y2="122" stroke="#e2e8f0"/>
+  <text x="60" y="142" class="f lbl">表示名: <tspan class="val">7 セグメント数値読取</tspan>   /   機能 ID: <tspan class="mono val">7seg</tspan></text>
+  <text x="60" y="162" class="f lbl">ライセンスファイル: <tspan class="mono val">VisionAddIn_7Seg.License</tspan></text>
+  <text x="60" y="182" class="f lbl">提供マクロコマンド: <tspan class="mono val">Vis_Read7Seg</tspan></text>
+  <text x="60" y="200" class="f lbl" style="fill:#3730a3;">計測器・デジタルパネルメータの 7 セグメント表示桁と小数点を自動認識して数値化</text>
+
+  <rect x="44" y="220" width="672" height="110" rx="6" fill="#eef2ff" stroke="#818cf8"/>
+  <text x="58" y="242" class="f sec">判定・評価パラメータ（拡張機能側実装）</text>
+  <line x1="44" y1="250" x2="716" y2="250" stroke="#c7d2fe"/>
+  <rect x="60" y="264" width="14" height="14" rx="2" fill="#4f46e5"/>
+  <text x="63" y="275" class="f" style="font-size:10px;fill:#ffffff;">✓</text>
+  <text x="80" y="275" class="f val">オフライン精度評価対象に含める（VisionEmulator 連動）</text>
+  <text x="60" y="308" class="f lbl">合格スコア閾値 (%):</text>
+  <rect x="196" y="292" width="90" height="24" rx="4" fill="#ffffff" stroke="#6366f1"/>
+  <text x="206" y="308" class="mono val">80</text>
+  <text x="304" y="308" class="f lbl">※ 設定はチャネル別 FeatureOptions 辞書へ非破壊保存</text>
+
+  <rect x="520" y="356" width="114" height="28" rx="4" fill="#4f46e5"/>
+  <text x="577" y="374" text-anchor="middle" class="f" style="font-size:11.5px;font-weight:700;fill:#ffffff;">OK (設定反映)</text>
+  <rect x="642" y="356" width="90" height="28" rx="4" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="687" y="374" text-anchor="middle" class="f btn">キャンセル</text>
+</svg>

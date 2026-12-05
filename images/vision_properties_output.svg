@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 540" width="920" height="540">
+  <defs>
+    <style>
+      .f { font-family: "Segoe UI", "Yu Gothic UI", "Meiryo", sans-serif; }
+      .mono { font-family: Consolas, "Courier New", monospace; }
+      .title { font-size: 13px; font-weight: 600; fill: #0f172a; }
+      .sec { font-size: 12px; font-weight: 700; fill: #1e293b; }
+      .lbl { font-size: 11px; fill: #334155; }
+      .val { font-size: 11px; font-weight: 600; fill: #0f172a; }
+      .tab { font-size: 11px; fill: #475569; }
+      .taba { font-size: 11px; font-weight: 700; fill: #1d4ed8; }
+      .btn { font-size: 11px; font-weight: 600; fill: #1e293b; }
+      .hud { font-size: 11px; font-weight: 700; fill: #ffffff; }
+    </style>
+    <filter id="sh" x="-2%" y="-2%" width="104%" height="106%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="920" height="540" fill="#eef2f6"/>
+  <rect x="16" y="14" width="888" height="512" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" filter="url(#sh)"/>
+
+  <!-- Title Bar -->
+  <path d="M24,14 H896 A8,8 0 0 1 904,22 V46 H16 V22 A8,8 0 0 1 24,14 Z" fill="#f1f5f9"/>
+  <line x1="16" y1="46" x2="904" y2="46" stroke="#cbd5e1"/>
+  <text x="32" y="34" class="f title">プロパティ設定 — VisionAddIn（判定・エビデンス出力設定タブ）</text>
+  <text x="880" y="34" class="f lbl">✕</text>
+
+  <!-- Tabs -->
+  <rect x="28" y="56" width="110" height="28" rx="4" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="42" y="74" class="f tab">カメラ・入力</text>
+  <rect x="142" y="56" width="146" height="28" rx="4" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="154" y="74" class="f tab">ROI・色しきい値</text>
+  <rect x="292" y="56" width="110" height="29" rx="4" fill="#ffffff" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="308" y="74" class="f taba">判定・出力</text>
+  <rect x="406" y="56" width="144" height="28" rx="4" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="418" y="74" class="f tab">アドオン・ライセンス</text>
+
+  <!-- Panel -->
+  <rect x="28" y="84" width="864" height="384" rx="4" fill="#ffffff" stroke="#cbd5e1"/>
+
+  <!-- Left: Annotation & Evidence Output -->
+  <rect x="42" y="98" width="414" height="356" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="56" y="120" class="f sec">1. アノテーション描画 ＆ エビデンス画像保存設定</text>
+  <line x1="42" y1="128" x2="456" y2="128" stroke="#e2e8f0"/>
+
+  <rect x="56" y="142" width="14" height="14" rx="2" fill="#2563eb"/>
+  <text x="59" y="153" class="f" style="font-size:10px;fill:#ffffff;">✓</text>
+  <text x="78" y="153" class="f val">判定枠（OK=緑 / NG=赤）・スコア・読取値を重畳描画</text>
+
+  <rect x="56" y="168" width="14" height="14" rx="2" fill="#2563eb"/>
+  <text x="59" y="179" class="f" style="font-size:10px;fill:#ffffff;">✓</text>
+  <text x="78" y="179" class="f val">ミリ秒タイムスタンプ（YYYY-MM-DD HH:mm:ss.fff）を重畳</text>
+
+  <text x="56" y="210" class="f lbl">画像保存形式 / 品質</text>
+  <rect x="176" y="195" width="124" height="24" rx="3" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="184" y="211" class="f val">PNG (可逆)  ▾</text>
+  <rect x="308" y="195" width="132" height="24" rx="3" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="318" y="211" class="f val">線幅: 2 px  ▾</text>
+
+  <text x="56" y="246" class="f lbl">保存先フォルダ</text>
+  <rect x="176" y="231" width="214" height="24" rx="3" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="184" y="247" class="mono val">.\Evidence\{yyyyMMdd}\</text>
+  <rect x="396" y="231" width="44" height="24" rx="3" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="406" y="247" class="f lbl">参照</text>
+
+  <text x="56" y="280" class="f lbl">ファイル命名規則</text>
+  <rect x="176" y="265" width="264" height="24" rx="3" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="184" y="281" class="mono val">{Serial}_{Result}_{HHmmss_fff}.png</text>
+
+  <rect x="56" y="308" width="384" height="60" rx="5" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="68" y="328" class="f val" style="fill:#1d4ed8;">NG 時自動保全ポリシー</text>
+  <text x="68" y="346" class="f lbl">NG 判定時は RAW 元画像＋アノテーション画像の 2 枚を同時保存</text>
+  <text x="68" y="360" class="f lbl">（不良解析および再テスト画像セットへの転用を容易化）</text>
+
+  <text x="56" y="398" class="f lbl">ディスク自動ローテーション（保持日数）</text>
+  <rect x="276" y="383" width="90" height="24" rx="3" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="292" y="399" class="mono val">90 日  ▾</text>
+
+  <!-- Right: Excel Paste Settings -->
+  <rect x="468" y="98" width="410" height="356" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="482" y="120" class="f sec">2. Excel シート貼付 ＆ COM 安全解放設定（Cam_PasteToCell）</text>
+  <line x1="468" y1="128" x2="878" y2="128" stroke="#e2e8f0"/>
+
+  <text x="482" y="152" class="f lbl">既定の貼付対象</text>
+  <rect x="596" y="137" width="266" height="24" rx="3" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="604" y="153" class="f val">ANNOTATED（合否枠・タイムスタンプ付） ▾</text>
+
+  <text x="482" y="186" class="f lbl">セルフィット方式</text>
+  <rect x="596" y="171" width="266" height="24" rx="3" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="604" y="187" class="f val">FIT（アスペクト比維持・中央配置） ▾</text>
+
+  <rect x="482" y="212" width="14" height="14" rx="2" fill="#2563eb"/>
+  <text x="485" y="223" class="f" style="font-size:10px;fill:#ffffff;">✓</text>
+  <text x="504" y="223" class="f val">同一セル範囲への再実行時は既存画像を自動置換</text>
+  <text x="504" y="239" class="mono lbl">オブジェクト命名: MonacaVision_{CellAddr}（重複肥大化防止）</text>
+
+  <rect x="482" y="260" width="14" height="14" rx="2" fill="#2563eb"/>
+  <text x="485" y="271" class="f" style="font-size:10px;fill:#ffffff;">✓</text>
+  <text x="504" y="271" class="f val">貼付画像の最大幅を 1280px へ自動リサイズ（.xlsx 軽量化）</text>
+
+  <!-- Mini Paste Layout Preview -->
+  <rect x="482" y="294" width="380" height="144" rx="5" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="494" y="314" class="f val">セル貼付プレビュー（余白 4px / アスペクト比維持）</text>
+  <rect x="496" y="324" width="352" height="102" fill="#f8fafc" stroke="#94a3b8" stroke-dasharray="4,2"/>
+  <rect x="554" y="332" width="236" height="86" rx="3" fill="#0f172a" stroke="#22c55e" stroke-width="2"/>
+  <text x="614" y="378" class="mono" style="font-size:12px;font-weight:700;fill:#4ade80;">PASS (4/4 OK)</text>
+  <text x="604" y="398" class="mono" style="font-size:9.5px;fill:#cbd5e1;">2026-12-01 17:45:12.345</text>
+
+  <!-- Footer -->
+  <rect x="694" y="482" width="94" height="30" rx="4" fill="#2563eb"/>
+  <text x="731" y="501" class="f hud">OK</text>
+  <rect x="798" y="482" width="94" height="30" rx="4" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="816" y="501" class="f btn">キャンセル</text>
+</svg>

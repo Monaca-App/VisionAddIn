@@ -80,4 +80,4 @@ Excel 上部の **「アドイン」** タブへ、共通 **「ツール」** �
 ## 5. 設定自動保存・除外キャッシュ・COM 参照解放
 
 * **COM 参照の即時解放**: 画像貼付（`Shapes.AddPicture`）を含むすべての Excel COM オブジェクトは処理終了時に即時解放されるため、Excel 終了後にバックグラウンドプロセスが残存しません。
-* **他アドインとの協調**: [GpibAddIn](../GpibAddIn/Excelアドイン取扱説明書.Md)・[TermAddIn](https://github.com/Monaca-App/TermAddIn/blob/main/Manual/Excelアドイン取扱説明書.Md)・[DBAddIn](https://github.com/Monaca-App/DBAddIn/blob/main/Manual/Excelアドイン取扱説明書.Md) と同一ブック内で併用できます。
+* **他アドインとの協調**: [GpibAddIn](https://github.com/Monaca-App/GpibAddIn/blob/main/Manual/Excelアドイン取扱説明書.Md)・[TermAddIn](https://github.com/Monaca-App/TermAddIn/blob/main/Manual/Excelアドイン取扱説明書.Md)・[DBAddIn](https://github.com/Monaca-App/DBAddIn/blob/main/Manual/Excelアドイン取扱説明書.Md) と同一ブック内で併用できます。

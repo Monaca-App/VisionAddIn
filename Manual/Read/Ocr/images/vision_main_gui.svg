@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 600" width="980" height="600">
+  <defs>
+    <style>
+      .f { font-family: "Segoe UI", "Yu Gothic UI", "Meiryo", sans-serif; }
+      .mono { font-family: Consolas, "Courier New", monospace; }
+      .title { font-size: 13px; font-weight: 600; fill: #1e293b; }
+      .menu { font-size: 12px; fill: #334155; }
+      .btn { font-size: 11px; font-weight: 600; fill: #1e293b; }
+      .lbl { font-size: 11px; fill: #475569; }
+      .val { font-size: 11px; font-weight: 600; fill: #0f172a; }
+      .ok { font-size: 11px; font-weight: 700; fill: #15803d; }
+      .hud { font-size: 11px; font-weight: 700; fill: #ffffff; }
+      .status { font-size: 11px; fill: #334155; }
+    </style>
+    <filter id="shadow" x="-2%" y="-2%" width="104%" height="106%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="980" height="600" fill="#eef2f6"/>
+
+  <!-- Main Window Frame -->
+  <rect x="14" y="12" width="952" height="576" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" filter="url(#shadow)"/>
+
+  <!-- Title Bar -->
+  <path d="M22,12 H958 A8,8 0 0 1 966,20 V44 H14 V20 A8,8 0 0 1 22,12 Z" fill="#f1f5f9"/>
+  <line x1="14" y1="44" x2="966" y2="44" stroke="#cbd5e1" stroke-width="1"/>
+  <circle cx="32" cy="28" r="8" fill="#2563eb"/>
+  <circle cx="32" cy="28" r="3.5" fill="#ffffff"/>
+  <text x="48" y="32" class="f title">Monaca Vision — 検査工程・外観自動化  [UVC: USB HD Camera (0) / 1920x1080]</text>
+  <!-- Window Controls -->
+  <text x="900" y="32" class="f menu">—</text>
+  <rect x="920" y="22" width="10" height="10" fill="none" stroke="#475569" stroke-width="1.2"/>
+  <text x="944" y="32" class="f menu">✕</text>
+
+  <!-- Menu Bar (Monaca シリーズ共通「設定(S)」: 設定(S)... / 設定エラー履歴(H)...) -->
+  <rect x="15" y="45" width="950" height="24" fill="#ffffff"/>
+  <line x1="14" y1="69" x2="966" y2="69" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="28" y="61" class="f menu">ファイル(F)</text>
+  <text x="100" y="61" class="f menu">カメラ(C)</text>
+  <text x="164" y="61" class="f menu">検査(I)</text>
+  <text x="218" y="61" class="f menu">設定(S)</text>
+  <text x="274" y="61" class="f menu">ヘルプ(H)</text>
+  <text x="692" y="61" class="f" style="font-size:10px;fill:#64748b;">設定(S) ➔ 共通設定(言語切替) / 設定エラー履歴</text>
+
+  <!-- Tool Bar (Monaca Term 統一 32x32 立体アイコン専用 + ホバーツールポップアップ + 右端実行中 LED) -->
+  <rect x="15" y="70" width="950" height="36" fill="#f8fafc"/>
+  <line x1="14" y1="106" x2="966" y2="106" stroke="#cbd5e1" stroke-width="1"/>
+  <!-- 1. 終了 (Exit.png) -->
+  <rect x="24" y="73" width="30" height="30" rx="5" fill="#16a34a" stroke="#15803d"/>
+  <path d="M31,80 H38 V96 H31 M36,88 H46 M43,84 L47,88 L43,92" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="60" y1="76" x2="60" y2="100" stroke="#cbd5e1"/>
+  <!-- 2. 開く (LogStart.png) / 保存 (LogEnd.png) -->
+  <rect x="66" y="73" width="30" height="30" rx="5" fill="#fef3c7" stroke="#d97706"/>
+  <path d="M72,82 H79 L81,84 H90 V96 H72 Z" fill="#f59e0b" stroke="#b45309" stroke-width="1.2"/>
+  <rect x="102" y="73" width="30" height="30" rx="5" fill="#e2e8f0" stroke="#94a3b8"/>
+  <path d="M108,82 H115 L117,84 H126 V96 H108 Z" fill="#94a3b8" stroke="#64748b" stroke-width="1.2"/>
+  <line x1="138" y1="76" x2="138" y2="100" stroke="#cbd5e1"/>
+  <!-- 3. 接続 (Connect.png) / 切断 (Detach.png) -->
+  <rect x="144" y="73" width="30" height="30" rx="5" fill="#dbeafe" stroke="#2563eb"/>
+  <ellipse cx="159" cy="88" rx="10" ry="5" fill="#1d4ed8"/>
+  <circle cx="159" cy="88" r="2.5" fill="#93c5fd"/>
+  <rect x="180" y="73" width="30" height="30" rx="5" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <ellipse cx="195" cy="88" rx="10" ry="5" fill="#94a3b8"/>
+  <line x1="191" y1="81" x2="199" y2="95" stroke="#ffffff" stroke-width="2"/>
+  <line x1="216" y1="76" x2="216" y2="100" stroke="#cbd5e1"/>
+  <!-- 4. 編集 (Edit.png) / 実行 (Run.png) / プロパティ (Property.png) -->
+  <rect x="222" y="73" width="30" height="30" rx="5" fill="#eff6ff" stroke="#3b82f6"/>
+  <rect x="227" y="79" width="18" height="14" rx="2" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.4"/>
+  <line x1="238" y1="95" x2="248" y2="85" stroke="#f59e0b" stroke-width="2.4" stroke-linecap="round"/>
+  <rect x="258" y="73" width="30" height="30" rx="5" fill="#f1f5f9" stroke="#64748b"/>
+  <circle cx="271" cy="88" r="8" fill="#cbd5e1" stroke="#475569" stroke-width="1.5"/>
+  <polygon points="271,83 282,88 271,93" fill="#16a34a" stroke="#15803d" stroke-width="1"/>
+  <rect x="294" y="73" width="30" height="30" rx="5" fill="#f1f5f9" stroke="#94a3b8"/>
+  <circle cx="309" cy="88" r="8" fill="#cbd5e1" stroke="#64748b" stroke-width="1.8"/>
+  <circle cx="309" cy="88" r="3" fill="#f8fafc"/>
+  <line x1="330" y1="76" x2="330" y2="100" stroke="#cbd5e1"/>
+  <!-- 5. OK / NG テスト -->
+  <circle cx="348" cy="88" r="11" fill="#22c55e" stroke="#15803d" stroke-width="1.4"/>
+  <circle cx="345" cy="84" r="3.5" fill="#bbf7d0" opacity="0.7"/>
+  <circle cx="378" cy="88" r="11" fill="#ef4444" stroke="#b91c1c" stroke-width="1.4"/>
+  <circle cx="375" cy="84" r="3.5" fill="#fecaca" opacity="0.7"/>
+  <!-- ツールポップアップ案内ラベル -->
+  <rect x="404" y="77" width="320" height="22" rx="4" fill="#fffbeb" stroke="#fcd34d"/>
+  <text x="414" y="92" class="f" style="font-size:10px;fill:#92400e;">32×32 シリーズ共通立体アイコン（ホバーでツールポップアップ表示）</text>
+  <!-- 6. 右端：実行中 LED (LED_G.png 稼働中 / LED_R.png 待機) -->
+  <text x="846" y="92" class="f" style="font-size:10px;font-weight:600;fill:#15803d;">実行中 LED:</text>
+  <circle cx="932" cy="88" r="12" fill="#22c55e" stroke="#15803d" stroke-width="1.6"/>
+  <circle cx="928" cy="84" r="4" fill="#dcfce7" opacity="0.8"/>
+
+  <!-- Left Pane: Live Camera Preview -->
+  <rect x="24" y="116" width="612" height="432" rx="6" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+
+  <!-- Simulated PCB / Inspection Target inside Preview -->
+  <rect x="56" y="154" width="548" height="352" rx="8" fill="#14532d" stroke="#166534" stroke-width="2"/>
+  <!-- PCB traces -->
+  <path d="M90,220 H250 V310 H400" fill="none" stroke="#15803d" stroke-width="3"/>
+  <path d="M120,420 H340 V360 H520" fill="none" stroke="#15803d" stroke-width="3"/>
+  <circle cx="80" cy="176" r="6" fill="#d97706" stroke="#fcd34d" stroke-width="2"/>
+  <circle cx="580" cy="176" r="6" fill="#d97706" stroke="#fcd34d" stroke-width="2"/>
+  <circle cx="80" cy="482" r="6" fill="#d97706" stroke="#fcd34d" stroke-width="2"/>
+  <circle cx="580" cy="482" r="6" fill="#d97706" stroke="#fcd34d" stroke-width="2"/>
+
+  <!-- QR Label on PCB -->
+  <rect x="96" y="196" width="114" height="114" rx="3" fill="#ffffff"/>
+  <rect x="106" y="206" width="28" height="28" fill="#0f172a"/>
+  <rect x="111" y="211" width="18" height="18" fill="#ffffff"/>
+  <rect x="115" y="215" width="10" height="10" fill="#0f172a"/>
+  <rect x="172" y="206" width="28" height="28" fill="#0f172a"/>
+  <rect x="177" y="211" width="18" height="18" fill="#ffffff"/>
+  <rect x="181" y="215" width="10" height="10" fill="#0f172a"/>
+  <rect x="106" y="272" width="28" height="28" fill="#0f172a"/>
+  <rect x="111" y="277" width="18" height="18" fill="#ffffff"/>
+  <rect x="115" y="281" width="10" height="10" fill="#0f172a"/>
+  <rect x="142" y="212" width="10" height="10" fill="#0f172a"/>
+  <rect x="156" y="226" width="10" height="10" fill="#0f172a"/>
+  <rect x="142" y="242" width="18" height="18" fill="#0f172a"/>
+  <rect x="166" y="250" width="14" height="14" fill="#0f172a"/>
+  <rect x="148" y="272" width="12" height="12" fill="#0f172a"/>
+  <rect x="174" y="278" width="18" height="18" fill="#0f172a"/>
+  <text x="108" y="324" class="mono" style="font-size:10px;fill:#e2e8f0;">SN-20261201-0042</text>
+
+  <!-- Green Power LED (ON) & Red Error LED (OFF) -->
+  <rect x="268" y="204" width="120" height="72" rx="4" fill="#1e293b" stroke="#475569"/>
+  <circle cx="304" cy="236" r="14" fill="#22c55e" opacity="0.35"/>
+  <circle cx="304" cy="236" r="9" fill="#4ade80" stroke="#bbf7d0" stroke-width="1.5"/>
+  <text x="292" y="266" class="mono" style="font-size:10px;fill:#cbd5e1;">PWR</text>
+  <circle cx="356" cy="236" r="9" fill="#450a0a" stroke="#7f1d1d" stroke-width="1.5"/>
+  <text x="344" y="266" class="mono" style="font-size:10px;fill:#cbd5e1;">ERR</text>
+
+  <!-- 7-Segment Display -->
+  <rect x="416" y="198" width="152" height="82" rx="4" fill="#090d16" stroke="#64748b" stroke-width="1.5"/>
+  <text x="434" y="254" class="mono" style="font-size:40px;font-weight:700;fill:#ef4444;letter-spacing:2px;">12.34</text>
+  <text x="546" y="271" class="mono" style="font-size:10px;fill:#94a3b8;">V</text>
+
+  <!-- IC & Connector -->
+  <rect x="268" y="346" width="134" height="92" rx="4" fill="#1e293b" stroke="#475569"/>
+  <text x="296" y="396" class="mono" style="font-size:11px;fill:#94a3b8;">MCU-QFP64</text>
+  <rect x="444" y="356" width="118" height="72" rx="3" fill="#334155" stroke="#94a3b8"/>
+  <text x="466" y="396" class="mono" style="font-size:11px;fill:#e2e8f0;">CN1 LOCKED</text>
+
+  <!-- ROI Overlay Boxes (Green = OK) -->
+  <!-- ROI_QR -->
+  <rect x="86" y="186" width="134" height="144" fill="none" stroke="#22c55e" stroke-width="2.2" stroke-dasharray="6,3"/>
+  <rect x="86" y="166" width="174" height="20" rx="2" fill="#16a34a"/>
+  <text x="92" y="180" class="f hud">ROI_QR : OK (SN-...0042)</text>
+
+  <!-- ROI_LED_PWR -->
+  <rect x="282" y="212" width="46" height="46" fill="none" stroke="#22c55e" stroke-width="2.2"/>
+  <rect x="268" y="186" width="142" height="20" rx="2" fill="#16a34a"/>
+  <text x="274" y="200" class="f hud">ROI_LED : OK GREEN</text>
+
+  <!-- ROI_7SEG -->
+  <rect x="412" y="194" width="160" height="90" fill="none" stroke="#22c55e" stroke-width="2.2"/>
+  <rect x="412" y="174" width="148" height="20" rx="2" fill="#16a34a"/>
+  <text x="418" y="188" class="f hud">ROI_7SEG : OK (12.34)</text>
+
+  <!-- ROI_CN1 -->
+  <rect x="438" y="350" width="130" height="84" fill="none" stroke="#22c55e" stroke-width="2.2"/>
+  <rect x="438" y="330" width="148" height="20" rx="2" fill="#16a34a"/>
+  <text x="444" y="344" class="f hud">ROI_CN1 : OK (0.96)</text>
+
+  <!-- HUD Top/Bottom Overlay inside Preview -->
+  <rect x="34" y="124" width="172" height="22" rx="3" fill="#0f172a" fill-opacity="0.82"/>
+  <text x="42" y="139" class="mono" style="font-size:11px;fill:#4ade80;">● LIVE  30.0 fps  18.4 ms</text>
+  <rect x="422" y="518" width="204" height="22" rx="3" fill="#0f172a" fill-opacity="0.85"/>
+  <text x="430" y="533" class="mono" style="font-size:11px;fill:#f8fafc;">2026-12-01 17:45:12.345</text>
+
+  <!-- Right Pane: ROI List & Live Inspection Results -->
+  <rect x="646" y="116" width="310" height="432" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="660" y="138" class="f title">リアルタイム判定結果 / ROI 一覧</text>
+  <line x1="646" y1="148" x2="956" y2="148" stroke="#e2e8f0" stroke-width="1"/>
+
+  <!-- Overall Result Banner -->
+  <rect x="660" y="158" width="282" height="42" rx="6" fill="#dcfce7" stroke="#22c55e" stroke-width="1.5"/>
+  <text x="676" y="185" class="f" style="font-size:18px;font-weight:700;fill:#15803d;">総合判定: PASS (OK)</text>
+  <text x="862" y="184" class="mono" style="font-size:11px;fill:#166534;">4 / 4 合格</text>
+
+  <!-- ROI Result Cards -->
+  <rect x="660" y="212" width="282" height="62" rx="5" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="672" y="230" class="f val">1. ROI_QR  (Vis_ReadBarcode)</text>
+  <rect x="892" y="218" width="40" height="18" rx="3" fill="#dcfce7"/>
+  <text x="903" y="231" class="f ok">OK</text>
+  <text x="672" y="248" class="mono" style="font-size:11px;fill:#0f172a;">読取値: SN-20261201-0042</text>
+  <text x="672" y="264" class="f lbl">形式: QR Code / 処理時間: 4.2 ms</text>
+
+  <rect x="660" y="282" width="282" height="62" rx="5" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="672" y="300" class="f val">2. ROI_LED  (Vis_CheckColor)</text>
+  <rect x="892" y="288" width="40" height="18" rx="3" fill="#dcfce7"/>
+  <text x="903" y="301" class="f ok">OK</text>
+  <text x="672" y="318" class="mono" style="font-size:11px;fill:#0f172a;">判定色: GREEN (占有率 46.2%)</text>
+  <text x="672" y="334" class="f lbl">期待: GREEN >= 15.0% / 点灯安定</text>
+
+  <rect x="660" y="352" width="282" height="62" rx="5" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="672" y="370" class="f val">3. ROI_7SEG  (Vis_Read7Seg)</text>
+  <rect x="892" y="358" width="40" height="18" rx="3" fill="#dcfce7"/>
+  <text x="903" y="371" class="f ok">OK</text>
+  <text x="672" y="388" class="mono" style="font-size:11px;fill:#0f172a;">読取数値: 12.34 (規格 12.0〜12.5)</text>
+  <text x="672" y="404" class="f lbl">桁数: 4桁 / 小数点: 自動検出</text>
+
+  <rect x="660" y="422" width="282" height="62" rx="5" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="672" y="440" class="f val">4. ROI_CN1  (Vis_CheckPresence)</text>
+  <rect x="892" y="428" width="40" height="18" rx="3" fill="#dcfce7"/>
+  <text x="903" y="441" class="f ok">OK</text>
+  <text x="672" y="458" class="mono" style="font-size:11px;fill:#0f172a;">一致スコア: 0.96 (しきい値 0.80)</text>
+  <text x="672" y="474" class="f lbl">テンプレート: cn1_locked.png</text>
+
+  <!-- Action Buttons -->
+  <rect x="660" y="498" width="136" height="34" rx="5" fill="#2563eb"/>
+  <text x="674" y="519" class="f hud">Excel セルへ貼付</text>
+  <rect x="806" y="498" width="136" height="34" rx="5" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="822" y="519" class="f btn">エビデンス保存</text>
+
+  <!-- Status Bar -->
+  <path d="M14,558 H966 V580 A8,8 0 0 1 958,588 H22 A8,8 0 0 1 14,580 Z" fill="#f1f5f9"/>
+  <line x1="14" y1="558" x2="966" y2="558" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="26" y="577" class="f status">状態: 待機中 (Excel 連携準備完了)  |  入力: UVC USB HD Camera  |  ライセンス: 正規認証済 (VisionAddIn.License)</text>
+</svg>
