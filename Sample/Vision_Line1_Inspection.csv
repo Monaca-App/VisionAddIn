@@ -1,12 +1,13 @@
 ﻿COMMAND, "Vision_Line1_Inspection", "RESULT"
-; 検査工程・外観自動化一気通貫サンプル（テスト画像フォルダ入力対応）
-,PARAM, IMG_DIR, Text, "テスト画像フォルダ", "FILE:.\TestImages"
-,SEQUENCE, 010, Cam_Open, "$IMG_DIR$", "640x480", "Line1_Cam"
+; 検査工程・外観自動化一気通貫サンプル（基準画像取得・ライブ映像取得・検査判定対応）
+,PARAM, IMG_SRC, Text, "入力ソース (URL/FILE)", "http://127.0.0.1:18080/snapshot.png"
+,SEQUENCE, 010, Cam_Open, "$IMG_SRC$", "640x480", "Line1_Cam"
 ,SEQUENCE, 020, Cam_SetROI, "ROI_LED1", "0.25,0.25,0.50,0.50"
-,SEQUENCE, 030, Cam_SetROI, "ROI_QR", "0.10,0.20,0.80,0.60"
-,SEQUENCE, 040, Cam_Capture, "FRAME_1"
-,SEQUENCE, 050, Vis_CheckColor, "ROI_LED1", "GREEN", "15", "500"
-,SEQUENCE, 060, Vis_ReadBarcode, "ROI_QR", "QR", "3000"
-,SEQUENCE, 070, Cam_PasteToCell, "G10:K20", "ANNOTATED", "FIT"
-,SEQUENCE, 080, Cam_Close
-,SEQUENCE, 090, Exit
+,SEQUENCE, 030, Cam_CaptureRef, "REF_1", ".\ref_master.png"
+,SEQUENCE, 040, Cam_CaptureLive, "LIVE_1"
+,SEQUENCE, 050, Vis_JudgeRef, "REF_1", "ALL", "5", "20,10"
+,SEQUENCE, 060, Vis_CheckColor, "ROI_LED1", "GREEN", "15", "50"
+,SEQUENCE, 070, Vis_ReadBarcode, "ROI_LED1", "QR"
+,SEQUENCE, 080, Cam_PasteToCell, "G24:K34", "ANNOTATED", "FIT"
+,SEQUENCE, 090, Cam_Close
+,SEQUENCE, 100, Exit

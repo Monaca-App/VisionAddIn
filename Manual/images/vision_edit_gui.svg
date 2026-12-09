@@ -29,12 +29,15 @@
   <!-- 背景 -->
   <rect x="0" y="0" width="940" height="510" fill="#F8FAFC" rx="10" />
 
-  <!-- Visionコマンドパラメータ編集ウィンドウ (CommonStandardEditForm 標準 552 x 452, ControlBox=false) -->
+  <!-- Visionコマンドパラメータ編集ウィンドウ (CommonStandardEditForm 標準 552 x 452, ControlBox=true) -->
   <g transform="translate(24, 28)" filter="url(#winShadow)">
     <rect x="0" y="0" width="552" height="452" rx="6" fill="#F3F4F6" stroke="#94A3B8" stroke-width="1.5" />
     <path d="M 0 6 Q 0 0 6 0 L 546 0 Q 552 0 552 6 L 552 30 L 0 30 Z" fill="url(#titleGrad)" />
     <text x="14" y="20" class="ui" font-size="13" font-weight="700" fill="#FFFFFF">Vision コマンドパラメータ編集</text>
-    <text x="410" y="20" class="ui" font-size="10.5" fill="#BFDBFE">※左端「終了」で閉じる設計</text>
+    <!-- ControlBox = true -->
+    <text x="492" y="20" class="ui" font-size="12" fill="#E2E8F0">—</text>
+    <rect x="510" y="10" width="9" height="9" fill="none" stroke="#E2E8F0" stroke-width="1.2" />
+    <text x="530" y="20" class="ui" font-size="12" fill="#FFFFFF">✕</text>
 
     <!-- 上段バー (ツールバー5要素: 閉じる | 再読込 コピー | 実行 全表示切替 + 右側コマンド選択コンボ) -->
     <rect x="1" y="30" width="550" height="40" fill="url(#toolGrad)" stroke="#CBD5E1" stroke-width="1" />
@@ -95,7 +98,7 @@
 
     <g transform="translate(26, 160)">
       <rect x="0" y="0" width="154" height="24" class="lbl-3d" />
-      <text x="8" y="16" class="ui" font-size="11.5" fill="#0F172A">色相許容 (±deg)</text>
+      <text x="8" y="16" class="ui" font-size="11.5" fill="#0F172A">最小占有率%</text>
       <rect x="182" y="0" width="276" height="24" class="cbo-box" />
       <text x="190" y="16" class="mono" font-size="11.5" fill="#0F172A">15</text>
       <polygon points="444,10 452,10 448,15" fill="#475569" />
@@ -103,11 +106,11 @@
 
     <g transform="translate(26, 190)">
       <rect x="0" y="0" width="154" height="24" class="lbl-3d" />
-      <text x="8" y="16" class="ui" font-size="11.5" fill="#0F172A">最小ピクセル数</text>
+      <text x="8" y="16" class="ui" font-size="11.5" fill="#0F172A">点滅監視 ms</text>
       <rect x="161" y="5" width="14" height="14" rx="2" fill="#2563EB" />
       <path d="M 164 12 L 167 15 L 172 8" fill="none" stroke="#FFFFFF" stroke-width="1.8" />
       <rect x="182" y="0" width="276" height="24" class="cbo-box" />
-      <text x="190" y="16" class="mono" font-size="11.5" fill="#0F172A">500</text>
+      <text x="190" y="16" class="mono" font-size="11.5" fill="#0F172A">0</text>
       <polygon points="444,10 452,10 448,15" fill="#475569" />
     </g>
 
@@ -136,16 +139,16 @@
 
   <!-- 右側解説ボックス -->
   <rect x="598" y="28" width="320" height="452" class="callout-box" />
-  <text x="614" y="52" class="callout-title">① 上部ツールバー（全7要素・標準共通）</text>
-  <text x="614" y="70" class="callout-txt">・終了（扉）：編集値を保持して画面を閉じる</text>
-  <text x="614" y="88" class="callout-txt">・新規／追加：結果表示枠の内容を新規保存・追記</text>
-  <text x="614" y="106" class="callout-txt">・実行▶／▼：単発テスト実行・メニューから選択</text>
-  <text x="614" y="124" class="callout-txt">・停止■：撮像・ウェイト処理の強制中断</text>
-  <text x="614" y="142" class="callout-txt">・鍵アイコン：Hide（非公開）コマンドの表示切替</text>
+  <text x="614" y="52" class="callout-title">① 上部ツールバー（全5要素・実実装準拠）</text>
+  <text x="614" y="70" class="callout-txt">・閉じる（扉）：編集値を保持して画面を閉じる</text>
+  <text x="614" y="88" class="callout-txt">・再読込：最新コマンド定義・ROI候補を再読込</text>
+  <text x="614" y="106" class="callout-txt">・TSV コピー：編集行をクリップボードへコピー</text>
+  <text x="614" y="124" class="callout-txt">・実行▶：IAnalysisEngine 経由で単発テスト実行</text>
+  <text x="614" y="142" class="callout-txt">・全表示切替：非公開/全コマンドの表示切替</text>
 
   <text x="614" y="176" class="callout-title">② コマンド選択コンボボックス</text>
   <text x="614" y="194" class="callout-txt">・プロパティ「ファイル (シーケンス)」登録 CSV</text>
-  <text x="614" y="210" class="callout-txt">  および標準 13 Vision コマンドから選択できます。</text>
+  <text x="614" y="210" class="callout-txt">  および標準 16 Vision コマンドから選択できます。</text>
 
   <text x="614" y="242" class="callout-title">③ パラメータ入力枠（5段スロット）</text>
   <text x="614" y="260" class="callout-txt">・左枠にパラメータ表示名、右枠に直接入力と</text>
@@ -158,7 +161,7 @@
 
   <text x="614" y="400" class="callout-title">⑤ 単発実行 結果プレビュー枠</text>
   <text x="614" y="418" class="callout-txt">・結果格納先キーの表示名と判定データを確認可能。</text>
-  <text x="614" y="436" class="callout-txt">※誤操作防止のため右上「×」ボタンは非表示です。</text>
+  <text x="614" y="436" class="callout-txt">※ControlBox = true（右上「×」または閉じるで終了）。</text>
 
   <!-- 番号バッジ -->
   <g>

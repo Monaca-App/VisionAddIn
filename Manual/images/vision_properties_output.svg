@@ -41,75 +41,59 @@
   <!-- Panel -->
   <rect x="28" y="84" width="864" height="384" rx="4" fill="#ffffff" stroke="#cbd5e1"/>
 
-  <!-- Left: Annotation & Evidence Output -->
-  <rect x="42" y="98" width="414" height="356" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
-  <text x="56" y="120" class="f sec">1. アノテーション描画 ＆ エビデンス画像保存設定</text>
-  <line x1="42" y1="128" x2="456" y2="128" stroke="#e2e8f0"/>
+  <!-- Settings Card -->
+  <rect x="48" y="98" width="824" height="202" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="64" y="120" class="f sec">判定・エビデンス出力設定（実 UI 項目）</text>
+  <line x1="48" y1="130" x2="872" y2="130" stroke="#e2e8f0"/>
 
-  <rect x="56" y="142" width="14" height="14" rx="2" fill="#2563eb"/>
-  <text x="59" y="153" class="f" style="font-size:10px;fill:#ffffff;">✓</text>
-  <text x="78" y="153" class="f val">判定枠（OK=緑 / NG=赤）・スコア・読取値を重畳描画</text>
+  <!-- 1. Annotation Overlay Checkbox -->
+  <rect x="68" y="144" width="16" height="16" rx="3" fill="#2563eb"/>
+  <text x="72" y="156" class="f" style="font-size:11px;fill:#ffffff;">✓</text>
+  <text x="94" y="157" class="f val">判定結果アノテーション（OK/NG 枠・ROI名・判定値）を画像へ重畳描画する</text>
 
-  <rect x="56" y="168" width="14" height="14" rx="2" fill="#2563eb"/>
-  <text x="59" y="179" class="f" style="font-size:10px;fill:#ffffff;">✓</text>
-  <text x="78" y="179" class="f val">ミリ秒タイムスタンプ（YYYY-MM-DD HH:mm:ss.fff）を重畳</text>
+  <!-- 2. Excel Paste Mode ComboBox (FIT / FILL) -->
+  <text x="68" y="192" class="f lbl">Excel 貼付モード (Cam_PasteToCell):</text>
+  <rect x="284" y="175" width="260" height="26" rx="4" fill="#ffffff" stroke="#3b82f6"/>
+  <text x="296" y="193" class="f val">FIT（アスペクト比維持・セル枠内に収容）</text>
+  <text x="528" y="193" class="f lbl">▼</text>
+  <text x="562" y="192" class="f lbl">選択肢: FIT / FILL</text>
 
-  <text x="56" y="210" class="f lbl">画像保存形式 / 品質</text>
-  <rect x="176" y="195" width="124" height="24" rx="3" fill="#ffffff" stroke="#94a3b8"/>
-  <text x="184" y="211" class="f val">PNG (可逆)  ▾</text>
-  <rect x="308" y="195" width="132" height="24" rx="3" fill="#ffffff" stroke="#94a3b8"/>
-  <text x="318" y="211" class="f val">線幅: 2 px  ▾</text>
+  <!-- 3. NG Auto-Save Checkbox -->
+  <rect x="68" y="218" width="16" height="16" rx="3" fill="#2563eb"/>
+  <text x="72" y="230" class="f" style="font-size:11px;fill:#ffffff;">✓</text>
+  <text x="94" y="231" class="f val">NG 発生時に元画像 (RAW) / 判定画像 (ANNOTATED) を自動保存</text>
 
-  <text x="56" y="246" class="f lbl">保存先フォルダ</text>
-  <rect x="176" y="231" width="214" height="24" rx="3" fill="#ffffff" stroke="#94a3b8"/>
-  <text x="184" y="247" class="mono val">.\Evidence\{yyyyMMdd}\</text>
-  <rect x="396" y="231" width="44" height="24" rx="3" fill="#ffffff" stroke="#94a3b8"/>
-  <text x="406" y="247" class="f lbl">参照</text>
+  <!-- 4. NG Save Folder Path + Browse Button -->
+  <text x="68" y="268" class="f lbl">NG 保存先フォルダ:</text>
+  <rect x="196" y="251" width="560" height="26" rx="4" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="206" y="269" class="mono lbl">C:\MonacaLog\VisionNG</text>
+  <rect x="766" y="251" width="88" height="26" rx="4" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="810" y="268" text-anchor="middle" class="f btn">参照...</text>
 
-  <text x="56" y="280" class="f lbl">ファイル命名規則</text>
-  <rect x="176" y="265" width="264" height="24" rx="3" fill="#ffffff" stroke="#94a3b8"/>
-  <text x="184" y="281" class="mono val">{Serial}_{Result}_{HHmmss_fff}.png</text>
+  <!-- Visual Preview & Specification Box -->
+  <rect x="48" y="310" width="824" height="146" rx="6" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="64" y="332" class="f sec" style="fill:#1d4ed8;">Cam_PasteToCell 出力動作プレビュー（FIT / FILL ＆ 既存図形自動置換）</text>
 
-  <rect x="56" y="308" width="384" height="60" rx="5" fill="#eff6ff" stroke="#93c5fd"/>
-  <text x="68" y="328" class="f val" style="fill:#1d4ed8;">NG 時自動保全ポリシー</text>
-  <text x="68" y="346" class="f lbl">NG 判定時は RAW 元画像＋アノテーション画像の 2 枚を同時保存</text>
-  <text x="68" y="360" class="f lbl">（不良解析および再テスト画像セットへの転用を容易化）</text>
+  <!-- FIT Preview -->
+  <rect x="68" y="344" width="376" height="100" rx="4" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="80" y="362" class="f val">FIT（既定）: アスペクト比維持・中央配置</text>
+  <rect x="82" y="370" width="348" height="64" fill="#f8fafc" stroke="#94a3b8" stroke-dasharray="4,2"/>
+  <rect x="148" y="375" width="216" height="54" rx="3" fill="#0f172a" stroke="#22c55e" stroke-width="2"/>
+  <text x="256" y="400" text-anchor="middle" class="mono" style="font-size:11px;font-weight:700;fill:#4ade80;">PASS (4/4 OK)</text>
+  <text x="256" y="418" text-anchor="middle" class="mono" style="font-size:9px;fill:#cbd5e1;">MonacaVision_H5_L15</text>
 
-  <text x="56" y="398" class="f lbl">ディスク自動ローテーション（保持日数）</text>
-  <rect x="276" y="383" width="90" height="24" rx="3" fill="#ffffff" stroke="#94a3b8"/>
-  <text x="292" y="399" class="mono val">90 日  ▾</text>
-
-  <!-- Right: Excel Paste Settings -->
-  <rect x="468" y="98" width="410" height="356" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
-  <text x="482" y="120" class="f sec">2. Excel シート貼付 ＆ COM 安全解放設定（Cam_PasteToCell）</text>
-  <line x1="468" y1="128" x2="878" y2="128" stroke="#e2e8f0"/>
-
-  <text x="482" y="152" class="f lbl">既定の貼付対象</text>
-  <rect x="596" y="137" width="266" height="24" rx="3" fill="#ffffff" stroke="#94a3b8"/>
-  <text x="604" y="153" class="f val">ANNOTATED（合否枠・タイムスタンプ付） ▾</text>
-
-  <text x="482" y="186" class="f lbl">セルフィット方式</text>
-  <rect x="596" y="171" width="266" height="24" rx="3" fill="#ffffff" stroke="#94a3b8"/>
-  <text x="604" y="187" class="f val">FIT（アスペクト比維持・中央配置） ▾</text>
-
-  <rect x="482" y="212" width="14" height="14" rx="2" fill="#2563eb"/>
-  <text x="485" y="223" class="f" style="font-size:10px;fill:#ffffff;">✓</text>
-  <text x="504" y="223" class="f val">同一セル範囲への再実行時は既存画像を自動置換</text>
-  <text x="504" y="239" class="mono lbl">オブジェクト命名: MonacaVision_{CellAddr}（重複肥大化防止）</text>
-
-  <rect x="482" y="260" width="14" height="14" rx="2" fill="#2563eb"/>
-  <text x="485" y="271" class="f" style="font-size:10px;fill:#ffffff;">✓</text>
-  <text x="504" y="271" class="f val">貼付画像の最大幅を 1280px へ自動リサイズ（.xlsx 軽量化）</text>
-
-  <!-- Mini Paste Layout Preview -->
-  <rect x="482" y="294" width="380" height="144" rx="5" fill="#ffffff" stroke="#cbd5e1"/>
-  <text x="494" y="314" class="f val">セル貼付プレビュー（余白 4px / アスペクト比維持）</text>
-  <rect x="496" y="324" width="352" height="102" fill="#f8fafc" stroke="#94a3b8" stroke-dasharray="4,2"/>
-  <rect x="554" y="332" width="236" height="86" rx="3" fill="#0f172a" stroke="#22c55e" stroke-width="2"/>
-  <text x="614" y="378" class="mono" style="font-size:12px;font-weight:700;fill:#4ade80;">PASS (4/4 OK)</text>
-  <text x="604" y="398" class="mono" style="font-size:9.5px;fill:#cbd5e1;">2026-12-01 17:45:12.345</text>
+  <!-- FILL Preview -->
+  <rect x="468" y="344" width="384" height="100" rx="4" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="480" y="362" class="f val">FILL: 対象セル範囲全体へフィット貼付</text>
+  <rect x="482" y="370" width="356" height="64" rx="3" fill="#0f172a" stroke="#22c55e" stroke-width="2"/>
+  <text x="660" y="400" text-anchor="middle" class="mono" style="font-size:11px;font-weight:700;fill:#4ade80;">PASS (4/4 OK) — セル範囲全面表示</text>
+  <text x="660" y="418" text-anchor="middle" class="f" style="font-size:9.5px;fill:#cbd5e1;">※ 同一セル範囲へ再貼付時は既存図形を自動置換</text>
 
   <!-- Footer -->
+  <text x="44" y="501" class="f lbl" style="font-weight:700;">拡張機能タブ:</text>
+  <rect x="132" y="482" width="250" height="28" rx="4" fill="#ffffff" stroke="#3b82f6"/>
+  <text x="142" y="500" class="f val">Color — 色判定・LED 検査 (選択1件のみ表示)</text>
+  <text x="368" y="500" class="f lbl">▼</text>
   <rect x="694" y="482" width="94" height="30" rx="4" fill="#2563eb"/>
   <text x="731" y="501" class="f hud">OK</text>
   <rect x="798" y="482" width="94" height="30" rx="4" fill="#ffffff" stroke="#94a3b8"/>

@@ -78,7 +78,10 @@
 
   <!-- Dialog Footer -->
   <line x1="16" y1="496" x2="904" y2="496" stroke="#e2e8f0"/>
-  <text x="32" y="524" class="f lbl">※ [OK] は前面タブの変更内容を Setting.xml へ保存し、コマンド編集画面へ即時反映します。</text>
+  <text x="32" y="525" class="f lbl" style="font-weight:700;">拡張機能タブ:</text>
+  <rect x="120" y="506" width="260" height="28" rx="4" fill="#ffffff" stroke="#3b82f6"/>
+  <text x="130" y="524" class="f val">Color — 色判定・LED 検査 (選択1件のみ表示)</text>
+  <text x="366" y="524" class="f lbl">▼</text>
   <rect x="708" y="506" width="88" height="30" rx="5" fill="#2563eb"/>
   <text x="742" y="525" class="f btnp">OK</text>
   <rect x="804" y="506" width="88" height="30" rx="5" fill="#f1f5f9" stroke="#94a3b8"/>

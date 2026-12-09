@@ -21,14 +21,18 @@
   <text x="28" y="32" class="f title">Vision プロパティ設定 — [7Seg] 拡張（7 セグメント数値読取）</text>
   <text x="726" y="32" class="f lbl">✕</text>
 
-  <rect x="28" y="54" width="150" height="26" rx="4" fill="#f1f5f9" stroke="#cbd5e1"/>
-  <text x="40" y="71" class="f lbl">1. カメラ・ROI 設定</text>
-  <rect x="182" y="54" width="136" height="26" rx="4" fill="#f1f5f9" stroke="#cbd5e1"/>
-  <text x="194" y="71" class="f lbl">2. 判定・出力設定</text>
-  <rect x="322" y="54" width="134" height="26" rx="4" fill="#f1f5f9" stroke="#cbd5e1"/>
-  <text x="334" y="71" class="f lbl">3. アドオン管理</text>
-  <rect x="460" y="54" width="128" height="26" rx="4" fill="#ffffff" stroke="#4f46e5" stroke-width="1.5"/>
-  <text x="478" y="71" class="f val" style="fill:#3730a3;">[7Seg] 拡張</text>
+  <!-- 4 基本タブ + 拡張タブ (5タブ構成) -->
+  <rect x="28" y="54" width="132" height="26" rx="4" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text x="36" y="71" class="f lbl" style="font-size:10px;">ファイル (シーケンス)</text>
+  <rect x="164" y="54" width="144" height="26" rx="4" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text x="172" y="71" class="f lbl" style="font-size:10px;">カメラ・光学ロック・ROI</text>
+  <rect x="312" y="54" width="136" height="26" rx="4" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text x="320" y="71" class="f lbl" style="font-size:10px;">判定・エビデンス出力</text>
+  <rect x="452" y="54" width="132" height="26" rx="4" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text x="460" y="71" class="f lbl" style="font-size:10px;">アドオン・ライセンス</text>
+  <rect x="588" y="53" width="144" height="27" rx="4" fill="#ffffff" stroke="#4f46e5" stroke-width="1.5"/>
+  <rect x="589" y="53" width="142" height="3" rx="1.5" fill="#4f46e5"/>
+  <text x="660" y="71" text-anchor="middle" class="f val" style="fill:#3730a3;">[7Seg] 拡張</text>
 
   <rect x="28" y="79" width="704" height="266" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
 
@@ -41,16 +45,17 @@
   <text x="60" y="200" class="f lbl" style="fill:#3730a3;">計測器・デジタルパネルメータの 7 セグメント表示桁と小数点を自動認識して数値化</text>
 
   <rect x="44" y="220" width="672" height="110" rx="6" fill="#eef2ff" stroke="#818cf8"/>
-  <text x="58" y="242" class="f sec">判定・評価パラメータ（拡張機能側実装）</text>
+  <text x="58" y="242" class="f sec">機能説明 ＆ シーケンス利用ガイド（VisionAddIn 本体タブ）</text>
   <line x1="44" y1="250" x2="716" y2="250" stroke="#c7d2fe"/>
-  <rect x="60" y="264" width="14" height="14" rx="2" fill="#4f46e5"/>
-  <text x="63" y="275" class="f" style="font-size:10px;fill:#ffffff;">✓</text>
-  <text x="80" y="275" class="f val">オフライン精度評価対象に含める（VisionEmulator 連動）</text>
-  <text x="60" y="308" class="f lbl">合格スコア閾値 (%):</text>
-  <rect x="196" y="292" width="90" height="24" rx="4" fill="#ffffff" stroke="#6366f1"/>
-  <text x="206" y="308" class="mono val">80</text>
-  <text x="304" y="308" class="f lbl">※ 設定はチャネル別 FeatureOptions 辞書へ非破壊保存</text>
+  <text x="60" y="272" class="f lbl">・Excel シーケンスから <tspan class="mono val">V1:Vis_Read7Seg</tspan> を呼び出し、指定 ROI の 7 セグ数値を抽出します。</text>
+  <text x="60" y="294" class="f lbl">・ROI 座標は「カメラ・光学ロック・ROI」タブで登録した正規化 ROI 名を参照します。</text>
+  <text x="60" y="316" class="f lbl">・オフライン精度評価・合格スコア閾値の設定は VisionEmulator 側タブで管理します。</text>
 
+  <!-- Footer -->
+  <text x="28" y="374" class="f lbl" style="font-weight:700;">拡張機能タブ:</text>
+  <rect x="110" y="357" width="240" height="26" rx="4" fill="#ffffff" stroke="#4f46e5"/>
+  <text x="120" y="374" class="f val">7Seg — 7 セグメント数値読取</text>
+  <text x="336" y="374" class="f lbl">▼</text>
   <rect x="520" y="356" width="114" height="28" rx="4" fill="#4f46e5"/>
   <text x="577" y="374" text-anchor="middle" class="f" style="font-size:11.5px;font-weight:700;fill:#ffffff;">OK (設定反映)</text>
   <rect x="642" y="356" width="90" height="28" rx="4" fill="#ffffff" stroke="#cbd5e1"/>

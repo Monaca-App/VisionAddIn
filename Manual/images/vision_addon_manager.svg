@@ -45,82 +45,58 @@
   <rect x="28" y="84" width="864" height="384" rx="4" fill="#ffffff" stroke="#cbd5e1"/>
   <text x="44" y="108" class="f sec">動的ロード済み 検査機能アドオン ＆ ライセンス認証ステータス（IVisionFeatureAddon）</text>
 
-  <!-- Header -->
+  <!-- Header (実 6 列: 機能ID / 検査機能・提供コマンド / アドオンDLL / DLL状態 / ライセンスファイル / 認証状態) -->
   <rect x="44" y="118" width="832" height="24" fill="#f1f5f9" stroke="#cbd5e1"/>
-  <text x="54" y="134" class="f val">本体 / アドオン名</text>
-  <text x="204" y="134" class="f val">同梱コマンド</text>
-  <text x="378" y="134" class="f val">DLL 導入</text>
-  <text x="462" y="134" class="f val">正規ライセンスファイル</text>
-  <text x="668" y="134" class="f val">認証ステータス</text>
-  <text x="794" y="134" class="f val">有効期限</text>
+  <text x="52" y="134" class="f val">機能ID</text>
+  <text x="122" y="134" class="f val">検査機能・提供コマンド</text>
+  <text x="358" y="134" class="f val">アドオンDLL</text>
+  <text x="524" y="134" class="f val">DLL状態</text>
+  <text x="594" y="134" class="f val">ライセンスファイル</text>
+  <text x="778" y="134" class="f val">認証状態</text>
 
-  <!-- Rows -->
+  <!-- Rows (本体 8コマンド + 拡張 7種) -->
   <rect x="44" y="142" width="832" height="26" fill="#eff6ff" stroke="#e2e8f0"/>
-  <text x="54" y="159" class="mono val" style="fill:#1d4ed8;">VisionAddIn (本体)</text>
-  <text x="204" y="159" class="mono lbl">Cam_* (5コマンド)</text>
-  <rect x="378" y="147" width="54" height="16" rx="3" fill="#dcfce7"/><text x="388" y="159" class="f ok">導入済</text>
-  <text x="462" y="159" class="mono lbl">VisionAddIn.License</text>
-  <rect x="668" y="147" width="76" height="16" rx="3" fill="#dcfce7"/><text x="678" y="159" class="f ok">✔ 正規有効</text>
-  <text x="794" y="159" class="mono lbl">永久 (一括)</text>
+  <text x="52" y="159" class="mono val" style="fill:#1d4ed8;">Core</text>
+  <text x="122" y="159" class="mono lbl">本体: Cam_* (7種) + Vis_JudgeRef</text>
+  <text x="358" y="159" class="mono lbl">(本体内蔵 / 8コマンド)</text>
+  <rect x="524" y="147" width="54" height="16" rx="3" fill="#dcfce7"/><text x="534" y="159" class="f ok">導入済</text>
+  <text x="594" y="159" class="mono lbl">VisionAddIn.License</text>
+  <rect x="778" y="147" width="76" height="16" rx="3" fill="#dcfce7"/><text x="788" y="159" class="f ok">✔ 正規有効</text>
 
   <rect x="44" y="168" width="832" height="26" fill="#ffffff" stroke="#e2e8f0"/>
-  <text x="54" y="185" class="mono val">VisionAddIn_Barcode</text>
-  <text x="204" y="185" class="mono lbl">Vis_ReadBarcode</text>
-  <rect x="378" y="173" width="54" height="16" rx="3" fill="#dcfce7"/><text x="388" y="185" class="f ok">導入済</text>
-  <text x="462" y="185" class="mono lbl">VisionAddIn_Barcode.License</text>
-  <rect x="668" y="173" width="76" height="16" rx="3" fill="#dcfce7"/><text x="678" y="185" class="f ok">✔ 正規有効</text>
-  <text x="794" y="185" class="mono lbl">永久 (一括)</text>
+  <text x="52" y="185" class="mono val">Barcode</text>
+  <text x="122" y="185" class="mono lbl">バーコード読取: Vis_ReadBarcode</text>
+  <text x="358" y="185" class="mono lbl">VisionAnalysis.Barcode.dll</text>
+  <rect x="524" y="173" width="54" height="16" rx="3" fill="#dcfce7"/><text x="534" y="185" class="f ok">導入済</text>
+  <text x="594" y="185" class="mono lbl">VisionAddIn_Barcode.License</text>
+  <rect x="778" y="173" width="76" height="16" rx="3" fill="#dcfce7"/><text x="788" y="185" class="f ok">✔ 正規有効</text>
 
   <rect x="44" y="194" width="832" height="26" fill="#f8fafc" stroke="#e2e8f0"/>
-  <text x="54" y="211" class="mono val">VisionAddIn_Color</text>
-  <text x="204" y="211" class="mono lbl">Vis_CheckColor</text>
-  <rect x="378" y="199" width="54" height="16" rx="3" fill="#dcfce7"/><text x="388" y="211" class="f ok">導入済</text>
-  <text x="462" y="211" class="mono lbl">VisionAddIn_Color.License</text>
-  <rect x="668" y="199" width="76" height="16" rx="3" fill="#dcfce7"/><text x="678" y="211" class="f ok">✔ 正規有効</text>
-  <text x="794" y="211" class="mono lbl">2027-11-30</text>
+  <text x="52" y="211" class="mono val">Color</text>
+  <text x="122" y="211" class="mono lbl">色・LED判定: Vis_CheckColor</text>
+  <text x="358" y="211" class="mono lbl">VisionAnalysis.Color.dll</text>
+  <rect x="524" y="199" width="54" height="16" rx="3" fill="#dcfce7"/><text x="534" y="211" class="f ok">導入済</text>
+  <text x="594" y="211" class="mono lbl">VisionAddIn_Color.License</text>
+  <rect x="778" y="199" width="76" height="16" rx="3" fill="#dcfce7"/><text x="788" y="211" class="f ok">✔ 正規有効</text>
 
   <rect x="44" y="220" width="832" height="26" fill="#ffffff" stroke="#e2e8f0"/>
-  <text x="54" y="237" class="mono val">VisionAddIn_Inspect</text>
-  <text x="204" y="237" class="mono lbl">Vis_CheckPresence/Diff</text>
-  <rect x="378" y="225" width="54" height="16" rx="3" fill="#dcfce7"/><text x="388" y="237" class="f ok">導入済</text>
-  <text x="462" y="237" class="mono lbl">VisionAddIn_Inspect.License</text>
-  <rect x="668" y="225" width="108" height="16" rx="3" fill="#fef3c7"/><text x="676" y="237" class="f tr">⏱ 10分試用中</text>
-  <text x="794" y="237" class="mono lbl">残り 09:15</text>
+  <text x="52" y="237" class="mono val">Inspect</text>
+  <text x="122" y="237" class="mono lbl">外観検査: Vis_CheckPresence/DiffCheck</text>
+  <text x="358" y="237" class="mono lbl">VisionAnalysis.Inspect.dll</text>
+  <rect x="524" y="225" width="54" height="16" rx="3" fill="#dcfce7"/><text x="534" y="237" class="f ok">導入済</text>
+  <text x="594" y="237" class="mono lbl">VisionAddIn_Inspect.License</text>
+  <rect x="778" y="225" width="88" height="16" rx="3" fill="#fef3c7"/><text x="784" y="237" class="f tr">⏱ 10分試用中</text>
 
-  <rect x="44" y="246" width="832" height="26" fill="#f8fafc" stroke="#e2e8f0"/>
-  <text x="54" y="263" class="mono lbl">VisionAddIn_7Seg</text>
-  <text x="204" y="263" class="mono lbl">Vis_Read7Seg</text>
-  <rect x="378" y="251" width="54" height="16" rx="3" fill="#f1f5f9"/><text x="388" y="263" class="f no">未導入</text>
-  <text x="462" y="263" class="mono lbl">VisionAddIn_7Seg.License</text>
-  <text x="674" y="263" class="f no">―</text>
-  <text x="794" y="263" class="f no">―</text>
-
-  <rect x="44" y="272" width="832" height="26" fill="#ffffff" stroke="#e2e8f0"/>
-  <text x="54" y="289" class="mono lbl">VisionAddIn_Ocr / Measure</text>
-  <text x="204" y="289" class="mono lbl">Vis_Ocr / Vis_MeasureDim</text>
-  <rect x="378" y="277" width="54" height="16" rx="3" fill="#f1f5f9"/><text x="388" y="289" class="f no">未導入</text>
-  <text x="462" y="289" class="mono lbl">VisionAddIn_&lt;Feature&gt;.License</text>
-  <text x="674" y="289" class="f no">―</text>
-  <text x="794" y="289" class="f no">―</text>
-
-  <rect x="44" y="298" width="832" height="26" fill="#f8fafc" stroke="#e2e8f0"/>
-  <text x="54" y="315" class="mono lbl">VisionAddIn_AI</text>
-  <text x="204" y="315" class="mono lbl">Vis_OnnxInfer (ONNX)</text>
-  <rect x="378" y="303" width="54" height="16" rx="3" fill="#f1f5f9"/><text x="388" y="315" class="f no">未導入</text>
-  <text x="462" y="315" class="mono lbl">VisionAddIn_AI.License</text>
-  <text x="674" y="315" class="f no">―</text>
-  <text x="794" y="315" class="f no">―</text>
+  <!-- 動的ロード対象外の空白エリア（未配置 DLL は一覧へ表示されない） -->
+  <rect x="44" y="246" width="832" height="104" fill="#fafafa" stroke="#e2e8f0"/>
+  <text x="460" y="294" text-anchor="middle" class="f lbl" style="fill:#64748b;">※ 実行フォルダに配置され動的ロードされた VisionAnalysis.*.dll のみ一覧表示されます（未導入 DLL の固定行は表示されません）</text>
+  <text x="460" y="314" text-anchor="middle" class="mono lbl" style="fill:#94a3b8;font-size:10px;">（例: 7Seg / Ocr / Measure / AI の DLL を配置すると起動時に自動検出され上記一覧へ追加）</text>
 
   <!-- Info Box -->
-  <rect x="44" y="346" width="832" height="62" rx="5" fill="#eff6ff" stroke="#93c5fd"/>
-  <text x="58" y="366" class="f val" style="fill:#1d4ed8;">機能別選択購入モデル（重い依存ライブラリを個別 DLL へ完全分離）</text>
-  <text x="58" y="384" class="f lbl">※ 必要な検査機能だけを導入可能。未保有アドオンは 10 分試用超過後に "NOP" スルー（保有済アドオンは継続動作）。</text>
-  <text x="58" y="400" class="f lbl">※ すべてのアドオンは ISequenceGrammarProvider を実装し、SeqAnalyzer による事前構文＆ライセンス検証に対応。</text>
-
-  <rect x="44" y="424" width="176" height="30" rx="4" fill="#2563eb"/>
-  <text x="58" y="443" class="f hud">📂 ライセンスフォルダを開く</text>
-  <rect x="230" y="424" width="136" height="30" rx="4" fill="#ffffff" stroke="#94a3b8"/>
-  <text x="248" y="443" class="f btn">🔄 再スキャン</text>
+  <rect x="44" y="366" width="832" height="82" rx="5" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="58" y="388" class="f val" style="fill:#1d4ed8;">機能別選択購入モデル（重い依存ライブラリを個別 DLL へ完全分離）</text>
+  <text x="58" y="408" class="f lbl">※ 必要な検査機能だけを導入可能。未保有アドオンは 10 分試用超過後に "NOP" スルー（保有済アドオンは継続動作）。</text>
+  <text x="58" y="426" class="f lbl">※ すべてのアドオンは ISequenceGrammarProvider を実装し、SeqAnalyzer による事前構文＆ライセンス検証に対応。</text>
 
   <!-- Footer -->
   <text x="44" y="501" class="f lbl" style="font-weight:700;">拡張機能タブ:</text>
