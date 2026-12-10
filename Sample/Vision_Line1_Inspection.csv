@@ -1,6 +1,12 @@
-ï»¿COMMAND, "Vision_Line1_Inspection", "RESULT"
-; æ¤œæŸ»å·¥ç¨‹ãƒ»å¤–è¦³è‡ªå‹•åŒ–ä¸€æ°—é€šè²«ã‚µãƒ³ãƒ—ãƒ«ï¼ˆåŸºæº–ç”»åƒå–å¾—ãƒ»ãƒ©ã‚¤ãƒ–æ˜ åƒå–å¾—ãƒ»æ¤œæŸ»åˆ¤å®šå¯¾å¿œï¼‰
-,PARAM, IMG_SRC, Text, "å…¥åŠ›ã‚½ãƒ¼ã‚¹ (URL/FILE)", "http://127.0.0.1:18080/snapshot.png"
+; ==============================================================================
+; Vision Macro Script: Vision_Line1_Inspection
+; ¶¬AI: Antigravity (Gemini 4 Carbon (Medium))
+; ==============================================================================
+
+COMMAND, "Vision_Line1_Inspection", "RESULT"
+; ŒŸ¸H’öEŠOŠÏ©“®‰»ˆê‹C’ÊŠÑƒTƒ“ƒvƒ‹iŠî€‰æ‘œæ“¾Eƒ‰ƒCƒu‰f‘œæ“¾EŒŸ¸”»’è‘Î‰j
+,PARAM, IMG_SRC, Text, "“ü—Íƒ\[ƒX (URL/FILE)", "http://127.0.0.1:18080/snapshot.png"
+
 ,SEQUENCE, 010, Cam_Open, "$IMG_SRC$", "640x480", "Line1_Cam"
 ,SEQUENCE, 020, Cam_SetROI, "ROI_LED1", "0.25,0.25,0.50,0.50"
 ,SEQUENCE, 030, Cam_CaptureRef, "REF_1", ".\ref_master.png"

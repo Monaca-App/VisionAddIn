@@ -1,0 +1,109 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 370" width="980" height="370" font-family="Meiryo, 'Yu Gothic UI', sans-serif">
+  <defs>
+    <linearGradient id="hdrGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#16a34a"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+    <marker id="arrowHead" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#16a34a"/>
+    </marker>
+  </defs>
+
+  <!-- 背景 -->
+  <rect x="0" y="0" width="980" height="370" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <!-- ヘッダバー -->
+  <rect x="0" y="0" width="980" height="58" rx="12" fill="url(#hdrGrad)"/>
+  <rect x="0" y="42" width="980" height="16" fill="url(#hdrGrad)"/>
+  <text x="24" y="27" fill="#ffffff" font-size="16" font-weight="bold">Color（LED 点灯色・点滅判定）初心者向けクイックスタート</text>
+  <text x="24" y="47" fill="#e2e8f0" font-size="11.5">カメラ接続から LED 6色自動判定・Excel 成績書への証跡貼付まで最短 4 ステップ</text>
+
+  <!-- Step 1 カード -->
+  <g filter="url(#cardShadow)">
+    <rect x="18" y="76" width="212" height="274" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+  </g>
+  <rect x="18" y="76" width="212" height="34" rx="10" fill="#dcfce7"/>
+  <rect x="18" y="98" width="212" height="12" fill="#dcfce7"/>
+  <rect x="28" y="84" width="52" height="18" rx="9" fill="#16a34a"/>
+  <text x="54" y="97" fill="#ffffff" font-size="10.5" font-weight="bold" text-anchor="middle">STEP 1</text>
+  <text x="88" y="97" fill="#0f172a" font-size="12" font-weight="bold">カメラ / 画像接続</text>
+  <rect x="30" y="122" width="188" height="126" rx="8" fill="#0f172a"/>
+  <rect x="52" y="144" width="76" height="52" rx="6" fill="#334155" stroke="#94a3b8"/><circle cx="90" cy="170" r="16" fill="#0f172a" stroke="#38bdf8" stroke-width="3"/><circle cx="90" cy="170" r="6" fill="#38bdf8"/><rect x="140" y="150" width="66" height="40" rx="5" fill="#1e293b" stroke="#64748b"/><text x="173" y="168" fill="#fbbf24" font-size="9.5" font-weight="bold" text-anchor="middle">AE/AWB</text><text x="173" y="182" fill="#ffffff" font-size="9.5" text-anchor="middle">🔒 LOCK</text><text x="124" y="230" fill="#94a3b8" font-size="10" text-anchor="middle">UVC / MJPEG / FILE:</text>
+  <text x="30" y="272" fill="#1e293b" font-size="11.5" font-weight="bold">AE・AWB を手動固定する</text>
+  <text x="30" y="292" fill="#475569" font-size="10.5">露出を下げるとLED色が鮮明に</text>
+  <text x="30" y="334" fill="#16a34a" font-size="10" font-weight="bold">※ カメラなしでも FILE: / Emulator でOK</text>
+
+  <!-- 矢印 1->2 -->
+  <line x1="234" y1="212" x2="256" y2="212" stroke="#16a34a" stroke-width="2.5" marker-end="url(#arrowHead)"/>
+
+  <!-- Step 2 カード -->
+  <g filter="url(#cardShadow)">
+    <rect x="262" y="76" width="212" height="274" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+  </g>
+  <rect x="262" y="76" width="212" height="34" rx="10" fill="#dcfce7"/>
+  <rect x="262" y="98" width="212" height="12" fill="#dcfce7"/>
+  <rect x="272" y="84" width="52" height="18" rx="9" fill="#16a34a"/>
+  <text x="298" y="97" fill="#ffffff" font-size="10.5" font-weight="bold" text-anchor="middle">STEP 2</text>
+  <text x="332" y="97" fill="#0f172a" font-size="12" font-weight="bold">LED に ROI 枠設定</text>
+  <rect x="274" y="122" width="188" height="126" rx="8" fill="#0f172a"/>
+  <circle cx="318" cy="176" r="16" fill="#22c55e"/><circle cx="368" cy="176" r="16" fill="#ef4444" opacity="0.35"/><circle cx="418" cy="176" r="16" fill="#3b82f6" opacity="0.35"/><rect x="296" y="152" width="44" height="48" fill="none" stroke="#4ade80" stroke-width="2" stroke-dasharray="4,2"/><text x="318" y="146" fill="#4ade80" font-size="9.5" font-weight="bold" text-anchor="middle">ROI_LED1</text><text x="368" y="226" fill="#cbd5e1" font-size="9.5" text-anchor="middle">6色 + AUTO 自動検出対応</text>
+  <text x="274" y="272" fill="#1e293b" font-size="11.5" font-weight="bold">発光部を囲み ROI 名を登録</text>
+  <text x="274" y="292" fill="#475569" font-size="10.5">RED/GREEN/BLUE/YELLOW/WHITE/OFF</text>
+  <text x="274" y="334" fill="#059669" font-size="10" font-weight="bold">✓ 複数 ROI をいくつでも登録可能</text>
+
+  <!-- 矢印 2->3 -->
+  <line x1="478" y1="212" x2="500" y2="212" stroke="#16a34a" stroke-width="2.5" marker-end="url(#arrowHead)"/>
+
+  <!-- Step 3 カード -->
+  <g filter="url(#cardShadow)">
+    <rect x="506" y="76" width="212" height="274" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+  </g>
+  <rect x="506" y="76" width="212" height="34" rx="10" fill="#dcfce7"/>
+  <rect x="506" y="98" width="212" height="12" fill="#dcfce7"/>
+  <rect x="516" y="84" width="52" height="18" rx="9" fill="#16a34a"/>
+  <text x="542" y="97" fill="#ffffff" font-size="10.5" font-weight="bold" text-anchor="middle">STEP 3</text>
+  <text x="576" y="97" fill="#0f172a" font-size="12" font-weight="bold">コマンドを実行</text>
+  <!-- Excel シート風コマンド枠 -->
+  <rect x="518" y="122" width="188" height="126" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+  <rect x="518" y="122" width="188" height="22" rx="8" fill="#166534"/>
+  <rect x="518" y="136" width="188" height="8" fill="#166534"/>
+  <text x="528" y="137" fill="#ffffff" font-size="10" font-weight="bold">Excel シーケンス（1 行追記）</text>
+  <rect x="526" y="152" width="172" height="24" rx="4" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="533" y="168" fill="#0f172a" font-size="11" font-weight="bold" font-family="Consolas, monospace">Vis_CheckColor</text>
+  <rect x="526" y="182" width="172" height="30" rx="4" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="533" y="201" fill="#1e3a8a" font-size="10" font-family="Consolas, monospace">"ROI_LED1","GREEN","15"</text>
+  <rect x="562" y="220" width="100" height="22" rx="11" fill="#2563eb"/>
+  <text x="612" y="235" fill="#ffffff" font-size="10.5" font-weight="bold" text-anchor="middle">▶ START 実行</text>
+  <text x="518" y="272" fill="#1e293b" font-size="11.5" font-weight="bold">コマンド 1 行で自動実行</text>
+  <text x="518" y="292" fill="#475569" font-size="10.5">期待色と最小占有率%を指定</text>
+  <text x="518" y="334" fill="#2563eb" font-size="10" font-weight="bold">✓ プログラミング・VBA 一切不要</text>
+
+  <!-- 矢印 3->4 -->
+  <line x1="722" y1="212" x2="744" y2="212" stroke="#16a34a" stroke-width="2.5" marker-end="url(#arrowHead)"/>
+
+  <!-- Step 4 カード -->
+  <g filter="url(#cardShadow)">
+    <rect x="750" y="76" width="212" height="274" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+  </g>
+  <rect x="750" y="76" width="212" height="34" rx="10" fill="#dcfce7"/>
+  <rect x="750" y="98" width="212" height="12" fill="#dcfce7"/>
+  <rect x="760" y="84" width="52" height="18" rx="9" fill="#16a34a"/>
+  <text x="786" y="97" fill="#ffffff" font-size="10.5" font-weight="bold" text-anchor="middle">STEP 4</text>
+  <text x="820" y="97" fill="#0f172a" font-size="12" font-weight="bold">結果と証跡を確認</text>
+  <!-- 結果セル＋証跡貼付イメージ -->
+  <rect x="762" y="122" width="188" height="126" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="772" y="140" fill="#475569" font-size="9.5" font-weight="bold">良品（正常）セル出力例</text>
+  <rect x="772" y="146" width="168" height="24" rx="4" fill="#dcfce7" stroke="#22c55e"/>
+  <text x="780" y="162" fill="#166534" font-size="10.5" font-weight="bold" font-family="Consolas, monospace">OK:GREEN(42.5%)</text>
+  <text x="772" y="186" fill="#475569" font-size="9.5" font-weight="bold">不良（異常）セル出力例</text>
+  <rect x="772" y="192" width="168" height="24" rx="4" fill="#fee2e2" stroke="#ef4444"/>
+  <text x="780" y="208" fill="#991b1b" font-size="10.5" font-weight="bold" font-family="Consolas, monospace">NG:OFF(98.2%)</text>
+  <rect x="772" y="222" width="168" height="20" rx="4" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text x="856" y="236" fill="#334155" font-size="9.5" text-anchor="middle">📷 Cam_PasteToCell で画像貼付</text>
+  <text x="762" y="272" fill="#1e293b" font-size="11.5" font-weight="bold">結果＋証跡画像を自動記録</text>
+  <text x="762" y="292" fill="#475569" font-size="10.5">画素占有率(%)で客観判定</text>
+  <text x="762" y="334" fill="#059669" font-size="10" font-weight="bold">✓ そのまま検査成績書が完成！</text>
+</svg>
