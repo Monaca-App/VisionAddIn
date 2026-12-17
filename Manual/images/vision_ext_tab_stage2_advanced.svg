@@ -1,0 +1,109 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 660" width="960" height="660">
+  <defs>
+    <style>
+      .f { font-family: "Segoe UI", "Yu Gothic UI", "Meiryo", sans-serif; }
+      .mono { font-family: Consolas, "Courier New", monospace; }
+      .title { font-size: 13px; font-weight: 700; fill: #0f172a; }
+      .sec { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+      .lbl { font-size: 11px; fill: #334155; }
+      .val { font-size: 11px; font-weight: 600; fill: #0f172a; }
+      .tag { font-size: 10.5px; font-weight: 700; fill: #ffffff; }
+      .sub { font-size: 10px; fill: #475569; }
+    </style>
+    <filter id="sh" x="-2%" y="-2%" width="104%" height="106%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="960" height="660" fill="#eef2f6"/>
+  <rect x="16" y="14" width="928" height="632" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" filter="url(#sh)"/>
+
+  <!-- Title Bar -->
+  <path d="M24,14 H936 A8,8 0 0 1 944,22 V44 H16 V22 A8,8 0 0 1 24,14 Z" fill="#f1f5f9"/>
+  <line x1="16" y1="44" x2="944" y2="44" stroke="#cbd5e1"/>
+  <text x="30" y="33" class="f title">全 7 拡張タブ共通構成【詳細設定を展開した状態（詳細調整＋推奨デフォルトへ戻す）】</text>
+
+  <!-- Tabs -->
+  <rect x="28" y="54" width="92" height="25" rx="4" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="74" y="70" text-anchor="middle" class="f sub">基本 4 タブ</text>
+  <rect x="124" y="53" width="106" height="27" rx="4" fill="#ffffff" stroke="#0284c7" stroke-width="1.8"/>
+  <rect x="125" y="53" width="104" height="3" fill="#0284c7"/>
+  <text x="177" y="70" text-anchor="middle" class="f val" style="fill:#0369a1;">[Color] 拡張</text>
+  <rect x="234" y="54" width="108" height="25" rx="4" fill="#e0f2fe" stroke="#7dd3fc"/>
+  <text x="288" y="70" text-anchor="middle" class="f sub" style="fill:#0369a1;">[Inspect] 拡張</text>
+  <rect x="346" y="54" width="114" height="25" rx="4" fill="#e0f2fe" stroke="#7dd3fc"/>
+  <text x="403" y="70" text-anchor="middle" class="f sub" style="fill:#0369a1;">[Measure] 拡張</text>
+  <rect x="464" y="54" width="98" height="25" rx="4" fill="#e0f2fe" stroke="#7dd3fc"/>
+  <text x="513" y="70" text-anchor="middle" class="f sub" style="fill:#0369a1;">[7Seg] 拡張</text>
+  <rect x="566" y="54" width="114" height="25" rx="4" fill="#e0f2fe" stroke="#7dd3fc"/>
+  <text x="623" y="70" text-anchor="middle" class="f sub" style="fill:#0369a1;">[Barcode] 拡張</text>
+  <rect x="684" y="54" width="94" height="25" rx="4" fill="#e0f2fe" stroke="#7dd3fc"/>
+  <text x="731" y="70" text-anchor="middle" class="f sub" style="fill:#0369a1;">[Ocr] 拡張</text>
+  <rect x="782" y="54" width="100" height="25" rx="4" fill="#f3e8ff" stroke="#c084fc"/>
+  <text x="832" y="70" text-anchor="middle" class="f sub" style="fill:#6b21a8;">[AI] 拡張 (併用可)</text>
+
+  <!-- Tab Body -->
+  <rect x="28" y="79" width="904" height="492" rx="4" fill="#ffffff" stroke="#cbd5e1"/>
+
+  <!-- Compact Top Action + Stage 1 Summary -->
+  <rect x="42" y="92" width="876" height="92" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="56" y="111" class="f val" style="fill:#0369a1;">上部アクションバー ＋ 基本設定（常時表示）</text>
+  <text x="56" y="133" class="f lbl">対象 ROI: LED_Main  |  ▶ この設定で 1 回試し判定  |  📋 Excel 用コマンド書式をコピー</text>
+  <text x="56" y="155" class="f lbl">期待色パレット: <tspan class="mono val">GREEN</tspan>   |   最小占有率 (%): <tspan class="mono val">15</tspan>   |   🎨 スポイトで画像から色取得...</text>
+  <text x="56" y="174" class="f sub" style="fill:#15803d;">試し判定 [Vis_CheckColor]: OK:GREEN (44.2%)   (2.1 ms)</text>
+
+  <!-- Stage 2 Expanded Toggle Header + Reset Button -->
+  <rect x="42" y="196" width="250" height="30" rx="5" fill="#e0e7ff" stroke="#4f46e5" stroke-width="1.6"/>
+  <text x="56" y="215" class="f val" style="fill:#312e81;">▼ 詳細設定</text>
+  <rect x="302" y="196" width="166" height="30" rx="5" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"/>
+  <text x="385" y="215" text-anchor="middle" class="f val" style="fill:#9a3412;">推奨デフォルトへ戻す</text>
+  <rect x="478" y="196" width="440" height="30" rx="5" fill="#ffedd5" stroke="#fb923c"/>
+  <text x="492" y="215" class="f" style="font-size:10px;font-weight:700;fill:#9a3412;">← 押下で第 1・第 2 段階の全項目を標準デフォルト値へ一括復帰</text>
+
+  <!-- Stage 2 Expanded GroupBox (grpAdv) -->
+  <rect x="42" y="236" width="876" height="134" rx="6" fill="#fafbfd" stroke="#4f46e5" stroke-width="1.8"/>
+  <rect x="54" y="227" width="246" height="18" rx="3" fill="#4f46e5"/>
+  <text x="64" y="240" class="f tag">詳細設定</text>
+
+  <text x="60" y="268" class="f lbl">カスタム HSV 範囲:</text>
+  <rect x="196" y="252" width="260" height="24" rx="4" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="206" y="268" class="mono val">AUTO</text>
+  <text x="470" y="268" class="f sub">（スポイト採取時は実測 HSV 範囲が自動入力されます）</text>
+
+  <text x="60" y="302" class="f lbl">点滅監視時間 (ms):</text>
+  <rect x="196" y="286" width="100" height="24" rx="4" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="246" y="302" text-anchor="middle" class="mono val">0</text>
+  <text x="308" y="302" class="f sub">（0〜10000 ms ／ 0 = 点滅監視なし・単発フレーム判定）</text>
+
+  <text x="60" y="336" class="f lbl">サンプリング回数:</text>
+  <rect x="196" y="320" width="100" height="24" rx="4" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="246" y="336" text-anchor="middle" class="mono val">1</text>
+  <text x="308" y="336" class="f sub">（1〜20 回 ／ ノイズ低減のための複数回サンプリング）</text>
+
+  <!-- Reference Grid of Stage 2 Expert Items for All 7 Extensions -->
+  <rect x="42" y="384" width="876" height="156" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="56" y="403" class="f sec">全 7 拡張タブの「詳細設定」展開時パラメータ一覧</text>
+  <text x="56" y="424" class="f sub">• <tspan class="val">Color</tspan>: カスタム HSV 範囲 (AUTO) / 点滅監視時間 (0〜10000 ms) / サンプリング回数 (1〜20)</text>
+  <text x="56" y="442" class="f sub">• <tspan class="val">Inspect</tspan>: 照合エンジン (Auto / 内蔵 NCC / AbsDiff) / 許容露出差 (15) / 許容位置ズレ (8 px) / 平滑化カーネル (3)</text>
+  <text x="56" y="460" class="f sub">• <tspan class="val">Measure</tspan>: エッジしきい値 / サブピクセル補間 / ノイズ除去 / 公差上下限</text>
+  <text x="56" y="478" class="f sub">• <tspan class="val">7Seg</tspan>: 傾き補正角度 / セグメント二値化しきい値 / 桁間マージン</text>
+  <text x="56" y="496" class="f sub">• <tspan class="val">Barcode</tspan>: タイムアウト (ms) / 回転リトライ / コントラスト強調</text>
+  <text x="56" y="514" class="f sub">• <tspan class="val">Ocr</tspan>: カスタム正規表現 / tessdata パス / PSM モード / 二値化方式</text>
+  <text x="56" y="532" class="f sub">• <tspan class="val">AI</tspan>: 異常クラス名 / 入力リサイズ / CPU スレッド数 / 内蔵フォールバック制御</text>
+
+  <!-- Addon Meta Footer -->
+  <text x="44" y="558" class="f sub">アドオン: Color (色・LED 点灯検査)  |  コマンド: Vis_CheckColor  |  ライセンス: VisionAddIn_Color.License</text>
+
+  <!-- Footer Buttons -->
+  <rect x="708" y="580" width="106" height="28" rx="4" fill="#2563eb"/>
+  <text x="761" y="598" text-anchor="middle" class="f tag">OK</text>
+  <rect x="822" y="580" width="106" height="28" rx="4" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="875" y="598" text-anchor="middle" class="f val">キャンセル</text>
+
+  <!-- Bottom Status Bar -->
+  <path d="M16,618 H944 V638 A8,8 0 0 1 936,646 H24 A8,8 0 0 1 16,638 Z" fill="#f1f5f9"/>
+  <line x1="16" y1="618" x2="944" y2="618" stroke="#cbd5e1"/>
+  <text x="28" y="636" class="f lbl">プロファイル: Default.xml  |  登録 ROI: 2 件</text>
+  <text x="610" y="636" class="f val" style="fill:#0369a1;">有効拡張: [併用] color, inspect  (検出アドオン: 7 種)</text>
+</svg>

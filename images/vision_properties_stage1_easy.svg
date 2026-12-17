@@ -1,0 +1,150 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 610" width="960" height="610">
+  <defs>
+    <style>
+      .f { font-family: "Segoe UI", "Yu Gothic UI", "Meiryo", sans-serif; }
+      .mono { font-family: Consolas, "Courier New", monospace; }
+      .title { font-size: 13px; font-weight: 700; fill: #0f172a; }
+      .sec { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+      .lbl { font-size: 11px; fill: #334155; }
+      .val { font-size: 11px; font-weight: 600; fill: #0f172a; }
+      .tag { font-size: 10.5px; font-weight: 700; fill: #ffffff; }
+      .sub { font-size: 10px; fill: #475569; }
+    </style>
+    <filter id="sh" x="-2%" y="-2%" width="104%" height="106%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="960" height="610" fill="#eef2f6"/>
+  <rect x="16" y="14" width="928" height="582" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" filter="url(#sh)"/>
+
+  <!-- Title Bar -->
+  <path d="M24,14 H936 A8,8 0 0 1 944,22 V44 H16 V22 A8,8 0 0 1 24,14 Z" fill="#f1f5f9"/>
+  <line x1="16" y1="44" x2="944" y2="44" stroke="#cbd5e1"/>
+  <text x="30" y="33" class="f title">プロパティ設定 — カメラ・光学ロック【基本設定（常時表示／詳細設定折りたたみ状態）】</text>
+
+  <!-- Top Extension Activation Bar -->
+  <rect x="17" y="45" width="926" height="58" fill="#f8fafc"/>
+  <line x1="16" y1="103" x2="944" y2="103" stroke="#cbd5e1"/>
+  <text x="30" y="66" class="f val" style="fill:#7c3aed;">有効拡張:</text>
+  <rect x="102" y="54" width="13" height="13" rx="2" fill="#ffffff" stroke="#7c3aed" stroke-width="1.3"/>
+  <text x="121" y="65" class="f lbl">AI（ONNX 異常検知 — 他拡張と併用可）</text>
+  <text x="30" y="92" class="f val" style="fill:#0284c7;">併用拡張:</text>
+  <rect x="102" y="80" width="13" height="13" rx="2" fill="#0284c7"/><text x="105" y="90" class="f tag" style="font-size:9px;">✓</text>
+  <text x="121" y="91" class="f val">Color</text>
+  <rect x="176" y="80" width="13" height="13" rx="2" fill="#0284c7"/><text x="179" y="90" class="f tag" style="font-size:9px;">✓</text>
+  <text x="195" y="91" class="f val">Inspect</text>
+  <rect x="258" y="80" width="13" height="13" rx="2" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="277" y="91" class="f lbl">Measure</text>
+  <rect x="348" y="80" width="13" height="13" rx="2" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="367" y="91" class="f lbl">7Seg</text>
+  <rect x="418" y="80" width="13" height="13" rx="2" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="437" y="91" class="f lbl">Barcode</text>
+  <rect x="504" y="80" width="13" height="13" rx="2" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="523" y="91" class="f lbl">Ocr</text>
+
+  <!-- Tabs -->
+  <rect x="28" y="112" width="112" height="26" rx="4" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="84" y="129" text-anchor="middle" class="f lbl">ファイル</text>
+  <rect x="144" y="111" width="144" height="28" rx="4" fill="#ffffff" stroke="#0284c7" stroke-width="1.8"/>
+  <rect x="145" y="111" width="142" height="3" fill="#0284c7"/>
+  <text x="216" y="129" text-anchor="middle" class="f val" style="fill:#0369a1;">カメラ・光学ロック</text>
+  <rect x="292" y="112" width="102" height="26" rx="4" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="343" y="129" text-anchor="middle" class="f lbl">判定・出力</text>
+  <rect x="398" y="112" width="130" height="26" rx="4" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="463" y="129" text-anchor="middle" class="f lbl">ライセンス・DLL 診断</text>
+  <rect x="532" y="112" width="104" height="26" rx="4" fill="#e0f2fe" stroke="#7dd3fc"/>
+  <text x="584" y="129" text-anchor="middle" class="f val" style="fill:#0369a1;">[Color] 拡張</text>
+  <rect x="640" y="112" width="110" height="26" rx="4" fill="#e0f2fe" stroke="#7dd3fc"/>
+  <text x="695" y="129" text-anchor="middle" class="f val" style="fill:#0369a1;">[Inspect] 拡張</text>
+
+  <!-- Tab Body -->
+  <rect x="28" y="138" width="904" height="384" rx="4" fill="#ffffff" stroke="#cbd5e1"/>
+
+  <!-- Profile Row -->
+  <text x="44" y="164" class="f lbl">プロファイル:</text>
+  <rect x="122" y="148" width="276" height="24" rx="4" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="132" y="164" class="mono val">Default</text>
+  <text x="382" y="164" class="f sub">▼</text>
+  <rect x="406" y="148" width="84" height="24" rx="4" fill="#f8fafc" stroke="#94a3b8"/>
+  <text x="448" y="164" text-anchor="middle" class="f lbl">新規作成...</text>
+  <rect x="496" y="148" width="58" height="24" rx="4" fill="#f8fafc" stroke="#94a3b8"/>
+  <text x="525" y="164" text-anchor="middle" class="f lbl">削除</text>
+  <rect x="560" y="148" width="128" height="24" rx="4" fill="#f8fafc" stroke="#94a3b8"/>
+  <text x="624" y="164" text-anchor="middle" class="f lbl">📁 フォルダを開く</text>
+  <rect x="694" y="148" width="154" height="24" rx="4" fill="#f0f9ff" stroke="#7dd3fc" stroke-width="1.2"/>
+  <text x="771" y="164" text-anchor="middle" class="f val" style="fill:#0369a1;">📋 実機移行ガイド...</text>
+
+  <!-- Stage 1 GroupBox (Always Visible) -->
+  <rect x="42" y="184" width="876" height="236" rx="6" fill="#f8fafc" stroke="#0284c7" stroke-width="1.6"/>
+  <rect x="54" y="175" width="430" height="18" rx="3" fill="#0284c7"/>
+  <text x="64" y="188" class="f tag">基本設定（入力ソース自動検出・光学プリセット・接続テスト）</text>
+
+  <!-- Left controls in Stage 1 -->
+  <text x="56" y="216" class="f lbl">入力ソース:</text>
+  <rect x="142" y="200" width="224" height="24" rx="4" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="150" y="216" class="f val">MJPEG (HTTP ストリーム)</text>
+  <text x="352" y="216" class="f sub">▼</text>
+  <rect x="372" y="200" width="96" height="24" rx="4" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="420" y="216" text-anchor="middle" class="f val">🔄 自動検出</text>
+  <rect x="474" y="200" width="66" height="24" rx="4" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="507" y="216" text-anchor="middle" class="f lbl">参照...</text>
+
+  <text x="56" y="248" class="f lbl">パス / URL:</text>
+  <rect x="142" y="232" width="398" height="24" rx="4" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="150" y="248" class="mono val">http://127.0.0.1:18080/snapshot.png</text>
+  <text x="526" y="248" class="f sub">▼</text>
+
+  <text x="56" y="282" class="f val">光学プリセット:</text>
+  <rect x="142" y="266" width="114" height="26" rx="4" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.5"/>
+  <text x="199" y="283" text-anchor="middle" class="f val" style="fill:#0369a1;">標準固定 (既定)</text>
+  <rect x="262" y="266" width="102" height="26" rx="4" fill="#ffffff" stroke="#93c5fd"/>
+  <text x="313" y="283" text-anchor="middle" class="f val" style="fill:#1e40af;">LED 点灯向け</text>
+  <rect x="370" y="266" width="106" height="26" rx="4" fill="#ffffff" stroke="#93c5fd"/>
+  <text x="423" y="283" text-anchor="middle" class="f val" style="fill:#1e40af;">金属・反射向け</text>
+  <rect x="142" y="298" width="114" height="26" rx="4" fill="#ffffff" stroke="#93c5fd"/>
+  <text x="199" y="315" text-anchor="middle" class="f val" style="fill:#1e40af;">7Seg・暗所向け</text>
+  <text x="268" y="315" class="f sub">※ AE/AWB/AF 自動ロック＋標準値 (-6EV / 5000K / 0dB)</text>
+
+  <!-- Connection Test Button -->
+  <rect x="56" y="338" width="234" height="32" rx="5" fill="#dcfce7" stroke="#16a34a" stroke-width="1.4"/>
+  <text x="173" y="358" text-anchor="middle" class="f val" style="fill:#15803d;">▶ 接続テスト ＆ ミニプレビュー</text>
+  <text x="56" y="392" class="f sub">接続 OK: 640×480 px (MJPEG) — このフレームで拡張タブの試し判定も可能</text>
+
+  <!-- Right Mini Preview -->
+  <rect x="556" y="200" width="346" height="202" rx="5" fill="#0f172a" stroke="#334155"/>
+  <circle cx="642" cy="300" r="30" fill="#22c55e"/>
+  <circle cx="716" cy="300" r="30" fill="#22c55e"/>
+  <circle cx="790" cy="300" r="30" fill="#334155" stroke="#475569"/>
+  <circle cx="854" cy="300" r="24" fill="#22c55e"/>
+  <text x="568" y="220" class="f tag" style="fill:#93c5fd;">ミニプレビュー (1 フレーム取得結果)</text>
+  <text x="568" y="392" class="mono" style="font-size:10px;fill:#a7f3d0;">AE=Lock / AWB=Lock / AF=Lock</text>
+
+  <!-- Stage 2 Collapsed Header Bar -->
+  <rect x="42" y="432" width="486" height="30" rx="5" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4" stroke-dasharray="4,2"/>
+  <text x="56" y="451" class="f val" style="fill:#1e293b;">▶ 詳細設定（露出・色温度・焦点・ゲイン・解像度）</text>
+  <rect x="536" y="432" width="166" height="30" rx="5" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="619" y="451" text-anchor="middle" class="f val">推奨デフォルトへ戻す</text>
+
+  <!-- Callout badge for Stage 2 Collapsed -->
+  <rect x="712" y="430" width="206" height="34" rx="5" fill="#fef3c7" stroke="#f59e0b"/>
+  <text x="815" y="445" text-anchor="middle" class="f" style="font-size:10px;font-weight:700;fill:#92400e;">既定は折りたたみ（初心者保護）</text>
+  <text x="815" y="459" text-anchor="middle" class="f" style="font-size:9.5px;fill:#92400e;">クリックで第 2 段階を展開 ➔</text>
+
+  <!-- Guide note -->
+  <text x="44" y="486" class="f sub">※ ROI の登録・移動／リサイズ・削除はメイン画面ツールバーの「ROI ▼」から行えます。</text>
+  <text x="44" y="504" class="f sub">※ プロファイル保存先: C:\Users\&lt;User&gt;\Desktop\Monaca\Vision\&lt;プロファイル名&gt;.xml</text>
+
+  <!-- Footer Buttons -->
+  <rect x="708" y="530" width="106" height="28" rx="4" fill="#2563eb"/>
+  <text x="761" y="548" text-anchor="middle" class="f tag">OK</text>
+  <rect x="822" y="530" width="106" height="28" rx="4" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="875" y="548" text-anchor="middle" class="f val">キャンセル</text>
+
+  <!-- Bottom Status Bar -->
+  <path d="M16,568 H944 V588 A8,8 0 0 1 936,596 H24 A8,8 0 0 1 16,588 Z" fill="#f1f5f9"/>
+  <line x1="16" y1="568" x2="944" y2="568" stroke="#cbd5e1"/>
+  <text x="28" y="586" class="f lbl">プロファイル: Default.xml  |  登録 ROI: 2 件</text>
+  <text x="610" y="586" class="f val" style="fill:#0369a1;">有効拡張: [併用] color, inspect  (検出アドオン: 7 種)</text>
+</svg>

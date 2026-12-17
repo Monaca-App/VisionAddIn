@@ -1,0 +1,19 @@
+; ==============================================================================
+; Vision Macro Script: Vision_NgReplay_Tuning_Sample
+; 生成AI: Antigravity (Gemini 4 Carbon (Medium))
+; 対象機能: V-1 NG画像フォルダ一括リプレイ ＆ しきい値シミュレーション
+; ==============================================================================
+
+COMMAND, "Vision_NgReplay_Tuning_Sample", "RESULT"
+; OK/NG 混在テスト画像フォルダ（20枚）の基準登録・比較検証サンプル
+,PARAM, IMG_SRC, Text, "テスト画像フォルダ", "FILE:.\TestImages_OkNg20"
+,PARAM, DIFF_TH, Number, "画素差分率しきい値(%)", "10"
+
+,SEQUENCE, 010, Cam_Open, "$IMG_SRC$", "320x240", "ReplayCam"
+,SEQUENCE, 020, Cam_SetROI, "ROI_LED", "0.20,0.20,0.60,0.60"
+,SEQUENCE, 030, Cam_CaptureRef, "REF_OK", ".\ref_replay_master.png"
+,SEQUENCE, 040, Cam_CaptureLive, "LIVE_CHK"
+,SEQUENCE, 050, Vis_JudgeRef, "REF_OK", "ROI_LED", "$DIFF_TH$", "25,10"
+,SEQUENCE, 060, Cam_PasteToCell, "G24:K34", "ANNOTATED", "FIT"
+,SEQUENCE, 070, Cam_Close, "ReplayCam"
+,SEQUENCE, 080, Exit

@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+﻿<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 410" width="760" height="410">
   <defs>
     <style>
@@ -25,7 +25,7 @@
   <rect x="28" y="54" width="132" height="26" rx="4" fill="#f1f5f9" stroke="#cbd5e1"/>
   <text x="36" y="71" class="f lbl" style="font-size:10px;">ファイル (シーケンス)</text>
   <rect x="164" y="54" width="144" height="26" rx="4" fill="#f1f5f9" stroke="#cbd5e1"/>
-  <text x="172" y="71" class="f lbl" style="font-size:10px;">カメラ・光学ロック・ROI</text>
+  <text x="172" y="71" class="f lbl" style="font-size:10px;">カメラ・光学ロック</text>
   <rect x="312" y="54" width="136" height="26" rx="4" fill="#f1f5f9" stroke="#cbd5e1"/>
   <text x="320" y="71" class="f lbl" style="font-size:10px;">判定・エビデンス出力</text>
   <rect x="452" y="54" width="132" height="26" rx="4" fill="#f1f5f9" stroke="#cbd5e1"/>
@@ -48,7 +48,7 @@
   <text x="58" y="242" class="f sec">機能説明 ＆ シーケンス利用ガイド（VisionAddIn 本体タブ）</text>
   <line x1="44" y1="250" x2="716" y2="250" stroke="#c7d2fe"/>
   <text x="60" y="272" class="f lbl">・Excel シーケンスから <tspan class="mono val">V1:Vis_Ocr</tspan> を呼び出し、ROI 内の印字テキストを認識します。</text>
-  <text x="60" y="294" class="f lbl">・ROI 座標は「カメラ・光学ロック・ROI」タブで登録した正規化 ROI 名を参照します。</text>
+  <text x="60" y="294" class="f lbl">・ROI 座標はメイン画面ツールバー「ROI ▼」で登録した正規化 ROI 名を参照します。</text>
   <text x="60" y="316" class="f lbl">・オフライン精度評価・合格スコア閾値の設定は VisionEmulator 側タブで管理します。</text>
 
   <!-- Footer -->

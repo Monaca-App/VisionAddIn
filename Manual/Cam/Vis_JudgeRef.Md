@@ -93,7 +93,7 @@ sequenceDiagram
 ## 🧪 ユニットテスト仕様
 
 * **テストランナー**: `Vision.Tests.exe`（`RunReferenceLiveJudgeTest`）
-* **検証結果出力**: 標準出力へ `ALL_VISIONADDIN_TESTS_PASSED=5` を出力
+* **検証結果出力**: 標準出力へ `ALL_VISIONADDIN_TESTS_PASSED=11` を出力
 
 | No | テストカテゴリ | テスト条件（入力値） | 期待される結果（出力値） | 検証の目的 / 観点 |
 | :---: | :--- | :--- | :--- | :--- |

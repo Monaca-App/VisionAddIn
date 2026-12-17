@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+﻿<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 560" width="920" height="560">
   <defs>
     <style>
@@ -25,7 +25,7 @@
   <!-- Dialog Title Bar -->
   <path d="M24,14 H896 A8,8 0 0 1 904,22 V46 H16 V22 A8,8 0 0 1 24,14 Z" fill="#f1f5f9"/>
   <line x1="16" y1="46" x2="904" y2="46" stroke="#cbd5e1"/>
-  <text x="32" y="34" class="f title">プロパティ設定 — VisionAddIn（カメラ・光学ロック・ROI 設定タブ）</text>
+  <text x="32" y="34" class="f title">プロパティ設定 — VisionAddIn（カメラ・光学ロック設定タブ）</text>
   <text x="880" y="34" class="f lbl">✕</text>
 
   <!-- Tabs (共通 4 タブ: 第 2 タブアクティブ) -->
@@ -33,7 +33,7 @@
   <text x="40" y="74" class="f tab">ファイル (シーケンス)</text>
   <rect x="198" y="55" width="170" height="30" rx="4" fill="#ffffff" stroke="#2563eb" stroke-width="1.6"/>
   <rect x="199" y="55" width="168" height="3" rx="1.5" fill="#2563eb"/>
-  <text x="210" y="75" class="f taba">カメラ・光学ロック・ROI</text>
+  <text x="210" y="75" class="f taba">カメラ・光学ロック</text>
   <rect x="372" y="56" width="164" height="28" rx="4" fill="#f8fafc" stroke="#cbd5e1"/>
   <text x="384" y="74" class="f tab">判定・エビデンス出力</text>
   <rect x="540" y="56" width="154" height="28" rx="4" fill="#f8fafc" stroke="#cbd5e1"/>
@@ -92,75 +92,25 @@
   <text x="68" y="434" class="f lbl" style="font-size:10px;">• 静止画または HTTP MJPEG 選択時は物理カメラ未接続で全コマンド検証可能。</text>
   <text x="68" y="450" class="f lbl" style="font-size:10px;">• [OK] で実行中メモリへ即時反映（Setting.xml へは設定保存時に永続化）。</text>
 
-  <!-- Right Column: ROI Add/Delete Buttons + 6-Column DataGridView -->
+  <!-- Right Column: ROI Operation Unified Guide (Main Window ROI ▼) -->
   <rect x="426" y="98" width="452" height="376" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
-  <text x="440" y="120" class="f sec">2. 登録 ROI 管理（追加 / 削除 ＆ 6 列グリッド）</text>
+  <text x="440" y="120" class="f sec">2. ROI 登録・個別選択・削除の操作場所</text>
   <line x1="426" y1="128" x2="878" y2="128" stroke="#e2e8f0"/>
 
-  <!-- ROI Add / Delete / Drag ROI Buttons -->
-  <rect x="440" y="138" width="90" height="26" rx="4" fill="#2563eb"/>
-  <text x="485" y="155" text-anchor="middle" class="f" style="font-size:11px;font-weight:700;fill:#ffffff;">＋ ROI 追加</text>
-  <rect x="536" y="138" width="90" height="26" rx="4" fill="#fef2f2" stroke="#fca5a5"/>
-  <text x="581" y="155" text-anchor="middle" class="f btn" style="fill:#b91c1c;">－ ROI 削除</text>
-  <rect x="634" y="138" width="160" height="26" rx="4" fill="#eff6ff" stroke="#3b82f6"/>
-  <text x="714" y="155" text-anchor="middle" class="f btn" style="fill:#1d4ed8;">ドラッグ ROI / HSV...</text>
+  <rect x="444" y="146" width="416" height="156" rx="6" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.2"/>
+  <text x="460" y="172" class="f sec" style="fill:#0369a1;">メイン画面ツールバー「ROI ▼」へ一元化されました</text>
+  <text x="460" y="198" class="f lbl">• ROI ボタン本体クリック ➔ プレビュー上のマウスドラッグで ROI 登録</text>
+  <text x="460" y="220" class="f lbl">• ▼ プルダウンメニュー ➔ 全 ROI 表示 / 個別・単独 ROI 選択</text>
+  <text x="460" y="242" class="f lbl">• 各 ROI サブメニュー ➔ 範囲ドラッグ再設定 / 名前変更 / 個別削除</text>
+  <text x="460" y="264" class="f lbl">• 一括操作 ➔ 選択中 ROI を削除 / すべての ROI を削除</text>
+  <text x="460" y="286" class="f lbl">• 右側結果グリッド行クリックでも単独選択、ダブルクリックで全表示</text>
 
-  <!-- 6-Column ROI DataGridView -->
-  <rect x="440" y="174" width="424" height="284" rx="4" fill="#ffffff" stroke="#94a3b8"/>
-  <rect x="440" y="174" width="424" height="24" fill="#e2e8f0" stroke="#94a3b8"/>
-  <text x="448" y="190" class="f val">ROI名</text>
-  <text x="536" y="190" class="f val">X</text>
-  <text x="584" y="190" class="f val">Y</text>
-  <text x="632" y="190" class="f val">W</text>
-  <text x="680" y="190" class="f val">H</text>
-  <text x="728" y="190" class="f val">正規化</text>
-
-  <!-- Row 1 -->
-  <rect x="441" y="198" width="422" height="28" fill="#eff6ff"/>
-  <line x1="440" y1="226" x2="864" y2="226" stroke="#e2e8f0"/>
-  <text x="448" y="216" class="mono val" style="fill:#1d4ed8;">ROI_QR</text>
-  <text x="532" y="216" class="mono lbl">0.12</text>
-  <text x="580" y="216" class="mono lbl">0.20</text>
-  <text x="628" y="216" class="mono lbl">0.22</text>
-  <text x="676" y="216" class="mono lbl">0.30</text>
-  <text x="728" y="216" class="mono lbl">✓ (0.0〜1.0)</text>
-
-  <!-- Row 2 -->
-  <rect x="441" y="226" width="422" height="28" fill="#ffffff"/>
-  <line x1="440" y1="254" x2="864" y2="254" stroke="#e2e8f0"/>
-  <text x="448" y="244" class="mono val">ROI_LED</text>
-  <text x="532" y="244" class="mono lbl">0.42</text>
-  <text x="580" y="244" class="mono lbl">0.22</text>
-  <text x="628" y="244" class="mono lbl">0.08</text>
-  <text x="676" y="244" class="mono lbl">0.12</text>
-  <text x="728" y="244" class="mono lbl">✓ (0.0〜1.0)</text>
-
-  <!-- Row 3 -->
-  <rect x="441" y="254" width="422" height="28" fill="#f8fafc"/>
-  <line x1="440" y1="282" x2="864" y2="282" stroke="#e2e8f0"/>
-  <text x="448" y="272" class="mono val">ROI_7SEG</text>
-  <text x="532" y="272" class="mono lbl">0.62</text>
-  <text x="580" y="272" class="mono lbl">0.20</text>
-  <text x="628" y="272" class="mono lbl">0.24</text>
-  <text x="676" y="272" class="mono lbl">0.18</text>
-  <text x="728" y="272" class="mono lbl">✓ (0.0〜1.0)</text>
-
-  <!-- Row 4 -->
-  <rect x="441" y="282" width="422" height="28" fill="#ffffff"/>
-  <line x1="440" y1="310" x2="864" y2="310" stroke="#e2e8f0"/>
-  <text x="448" y="300" class="mono val">ROI_CN1</text>
-  <text x="532" y="300" class="mono lbl">0.65</text>
-  <text x="580" y="300" class="mono lbl">0.54</text>
-  <text x="628" y="300" class="mono lbl">0.20</text>
-  <text x="676" y="300" class="mono lbl">0.16</text>
-  <text x="728" y="300" class="mono lbl">✓ (0.0〜1.0)</text>
-
-  <!-- Vertical column dividers -->
-  <line x1="526" y1="174" x2="526" y2="458" stroke="#cbd5e1"/>
-  <line x1="574" y1="174" x2="574" y2="458" stroke="#cbd5e1"/>
-  <line x1="622" y1="174" x2="622" y2="458" stroke="#cbd5e1"/>
-  <line x1="670" y1="174" x2="670" y2="458" stroke="#cbd5e1"/>
-  <line x1="720" y1="174" x2="720" y2="458" stroke="#cbd5e1"/>
+  <rect x="444" y="320" width="416" height="130" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="460" y="346" class="f val" style="fill:#1e293b;">本タブの役割（カメラ入力・光学ロック専用）</text>
+  <text x="460" y="370" class="f lbl">• 入力ソース（UVC / FILE / HTTP-MJPEG / RTSP / GenICam）の切替</text>
+  <text x="460" y="392" class="f lbl">• AE（露出）/ AWB（色温度）/ AF（焦点）/ ゲインの手動固定</text>
+  <text x="460" y="414" class="f lbl">• 重複する ROI 登録・削除 UI を廃止し、設定ミスを防止</text>
+  <text x="460" y="436" class="f lbl">• 登録済み ROI は拡張機能タブへ自動連携されます</text>
 
   <!-- Footer -->
   <text x="36" y="521" class="f lbl" style="font-weight:700;">拡張機能タブ:</text>

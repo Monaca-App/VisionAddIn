@@ -1,0 +1,19 @@
+; ==============================================================================
+; Vision Macro Script: Vision_IlluminationDrift_Sample
+; 生成AI: Antigravity (Gemini 4 Carbon (Medium))
+; 対象機能: V-4 照明・露出ドリフト監視（経時劣化アラート）
+; ==============================================================================
+
+COMMAND, "Vision_IlluminationDrift_Sample", "RESULT"
+; 段階的に輝度低下するテスト画像 5 枚で照明劣化・レンズ汚れアラートを再現するサンプル
+,PARAM, IMG_SRC, Text, "輝度変化テスト画像フォルダ", "FILE:.\TestImages_Drift5"
+,PARAM, EXP_DELTA, Number, "露出差許容値(Y)", "20"
+
+,SEQUENCE, 010, Cam_Open, "$IMG_SRC$", "320x240", "DriftCam"
+,SEQUENCE, 020, Cam_SetROI, "ROI_WORK", "0.20,0.20,0.60,0.60"
+,SEQUENCE, 030, Cam_CaptureRef, "REF_DRIFT", ".\ref_drift_master.png"
+,SEQUENCE, 040, Cam_CaptureLive, "LIVE_DRIFT"
+,SEQUENCE, 050, Vis_JudgeRef, "REF_DRIFT", "ROI_WORK", "5", "$EXP_DELTA$,10"
+,SEQUENCE, 060, Cam_PasteToCell, "G24:K34", "ANNOTATED", "FIT"
+,SEQUENCE, 070, Cam_Close, "DriftCam"
+,SEQUENCE, 080, Exit

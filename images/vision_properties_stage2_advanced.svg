@@ -1,0 +1,136 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 660" width="960" height="660">
+  <defs>
+    <style>
+      .f { font-family: "Segoe UI", "Yu Gothic UI", "Meiryo", sans-serif; }
+      .mono { font-family: Consolas, "Courier New", monospace; }
+      .title { font-size: 13px; font-weight: 700; fill: #0f172a; }
+      .sec { font-size: 11.5px; font-weight: 700; fill: #0f172a; }
+      .lbl { font-size: 11px; fill: #334155; }
+      .val { font-size: 11px; font-weight: 600; fill: #0f172a; }
+      .tag { font-size: 10.5px; font-weight: 700; fill: #ffffff; }
+      .sub { font-size: 10px; fill: #475569; }
+    </style>
+    <filter id="sh" x="-2%" y="-2%" width="104%" height="106%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="960" height="660" fill="#eef2f6"/>
+  <rect x="16" y="14" width="928" height="632" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" filter="url(#sh)"/>
+
+  <!-- Title Bar -->
+  <path d="M24,14 H936 A8,8 0 0 1 944,22 V44 H16 V22 A8,8 0 0 1 24,14 Z" fill="#f1f5f9"/>
+  <line x1="16" y1="44" x2="944" y2="44" stroke="#cbd5e1"/>
+  <text x="30" y="33" class="f title">プロパティ設定 — カメラ・光学ロック【詳細設定を展開した状態（詳細調整＋デフォルト復帰）】</text>
+
+  <!-- Compact Header + Tabs -->
+  <rect x="17" y="45" width="926" height="34" fill="#f8fafc"/>
+  <line x1="16" y1="79" x2="944" y2="79" stroke="#cbd5e1"/>
+  <text x="30" y="66" class="f sub">有効拡張: ☑ Color  ☑ Inspect  ☐ Measure  ☐ 7Seg  ☐ Barcode  ☐ Ocr  ☐ AI（全 7 種併用可）</text>
+
+  <rect x="28" y="88" width="112" height="24" rx="4" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="84" y="104" text-anchor="middle" class="f lbl">ファイル</text>
+  <rect x="144" y="87" width="144" height="26" rx="4" fill="#ffffff" stroke="#0284c7" stroke-width="1.8"/>
+  <rect x="145" y="87" width="142" height="3" fill="#0284c7"/>
+  <text x="216" y="104" text-anchor="middle" class="f val" style="fill:#0369a1;">カメラ・光学ロック</text>
+  <rect x="292" y="88" width="102" height="24" rx="4" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="343" y="104" text-anchor="middle" class="f lbl">判定・出力</text>
+  <rect x="398" y="88" width="130" height="24" rx="4" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="463" y="104" text-anchor="middle" class="f lbl">ライセンス・DLL 診断</text>
+
+  <!-- Tab Body -->
+  <rect x="28" y="112" width="904" height="460" rx="4" fill="#ffffff" stroke="#cbd5e1"/>
+
+  <!-- Stage 1 Compact Summary -->
+  <rect x="42" y="124" width="876" height="122" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="56" y="143" class="f val" style="fill:#0369a1;">基本設定（常時表示）</text>
+  <text x="56" y="166" class="f lbl">プロファイル: Default.xml  |  入力ソース: MJPEG (HTTP ストリーム)  |  URL: http://127.0.0.1:18080/snapshot.png</text>
+  <text x="56" y="190" class="f lbl">光学プリセット:</text>
+  <rect x="144" y="175" width="104" height="22" rx="4" fill="#e0f2fe" stroke="#0284c7"/>
+  <text x="196" y="190" text-anchor="middle" class="f val" style="font-size:10px;fill:#0369a1;">標準固定 (既定)</text>
+  <rect x="254" y="175" width="94" height="22" rx="4" fill="#ffffff" stroke="#93c5fd"/>
+  <text x="301" y="190" text-anchor="middle" class="f sub">LED 点灯向け</text>
+  <rect x="354" y="175" width="96" height="22" rx="4" fill="#ffffff" stroke="#93c5fd"/>
+  <text x="402" y="190" text-anchor="middle" class="f sub">金属・反射向け</text>
+  <rect x="456" y="175" width="98" height="22" rx="4" fill="#ffffff" stroke="#93c5fd"/>
+  <text x="505" y="190" text-anchor="middle" class="f sub">7Seg・暗所向け</text>
+  <rect x="56" y="206" width="210" height="28" rx="4" fill="#dcfce7" stroke="#16a34a"/>
+  <text x="161" y="224" text-anchor="middle" class="f val" style="fill:#15803d;">▶ 接続テスト ＆ ミニプレビュー</text>
+  <rect x="690" y="136" width="212" height="98" rx="4" fill="#0f172a" stroke="#334155"/>
+  <circle cx="742" cy="185" r="18" fill="#22c55e"/>
+  <circle cx="786" cy="185" r="18" fill="#22c55e"/>
+  <circle cx="830" cy="185" r="18" fill="#334155"/>
+  <circle cx="870" cy="185" r="14" fill="#22c55e"/>
+
+  <!-- Stage 2 Toggle Button (Expanded) + Reset Button -->
+  <rect x="42" y="258" width="486" height="30" rx="5" fill="#e0e7ff" stroke="#4f46e5" stroke-width="1.6"/>
+  <text x="56" y="277" class="f val" style="fill:#312e81;">▼ 詳細設定（露出・色温度・焦点・ゲイン・解像度）</text>
+  <rect x="536" y="258" width="166" height="30" rx="5" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"/>
+  <text x="619" y="277" text-anchor="middle" class="f val" style="fill:#9a3412;">推奨デフォルトへ戻す</text>
+  <rect x="712" y="258" width="206" height="30" rx="5" fill="#ffedd5" stroke="#fb923c"/>
+  <text x="815" y="277" text-anchor="middle" class="f" style="font-size:10px;font-weight:700;fill:#9a3412;">← 標準固定値へ一括復帰</text>
+
+  <!-- Stage 2 Expanded Panel (_pnlOpticsAdvanced) -->
+  <rect x="42" y="296" width="876" height="258" rx="6" fill="#fafbfd" stroke="#4f46e5" stroke-width="1.8"/>
+
+  <!-- Row 1: AE / Exposure -->
+  <rect x="60" y="316" width="14" height="14" rx="2" fill="#ffffff" stroke="#64748b"/>
+  <text x="82" y="328" class="f lbl">自動露出 (AE) を有効にする（推奨: OFF=手動固定）</text>
+  <text x="396" y="328" class="f val">露出:</text>
+  <line x1="458" y1="324" x2="738" y2="324" stroke="#cbd5e1" stroke-width="5" stroke-linecap="round"/>
+  <line x1="458" y1="324" x2="608" y2="324" stroke="#4f46e5" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="608" cy="324" r="7" fill="#4f46e5"/>
+  <text x="756" y="328" class="mono val">-6 EV</text>
+  <text x="816" y="328" class="f sub">(-13〜0 EV)</text>
+
+  <!-- Row 2: AWB / Color Temp -->
+  <rect x="60" y="362" width="14" height="14" rx="2" fill="#ffffff" stroke="#64748b"/>
+  <text x="82" y="374" class="f lbl">自動ホワイトバランス (AWB) を有効にする（推奨: OFF）</text>
+  <text x="396" y="374" class="f val">色温度:</text>
+  <line x1="458" y1="370" x2="738" y2="370" stroke="#cbd5e1" stroke-width="5" stroke-linecap="round"/>
+  <line x1="458" y1="370" x2="588" y2="370" stroke="#4f46e5" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="588" cy="370" r="7" fill="#4f46e5"/>
+  <text x="756" y="374" class="mono val">5000 K</text>
+  <text x="816" y="374" class="f sub">(2800〜7500 K)</text>
+
+  <!-- Row 3: AF / Focus -->
+  <rect x="60" y="408" width="14" height="14" rx="2" fill="#ffffff" stroke="#64748b"/>
+  <text x="82" y="420" class="f lbl">オートフォーカス (AF) を有効にする（推奨: OFF）</text>
+  <text x="396" y="420" class="f val">焦点:</text>
+  <line x1="458" y1="416" x2="738" y2="416" stroke="#cbd5e1" stroke-width="5" stroke-linecap="round"/>
+  <line x1="458" y1="416" x2="598" y2="416" stroke="#4f46e5" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="598" cy="416" r="7" fill="#4f46e5"/>
+  <text x="756" y="420" class="mono val">0.50</text>
+  <text x="816" y="420" class="f sub">(0.00〜1.00)</text>
+
+  <!-- Row 4: Gain -->
+  <text x="60" y="466" class="f sub">※ 暗所や高シャッター速度時のみゲインを上げてください</text>
+  <text x="396" y="466" class="f val">ゲイン:</text>
+  <line x1="458" y1="462" x2="738" y2="462" stroke="#cbd5e1" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="458" cy="462" r="7" fill="#4f46e5"/>
+  <text x="756" y="466" class="mono val">0 dB</text>
+  <text x="816" y="466" class="f sub">(0〜24 dB)</text>
+
+  <!-- Row 5: Preferred Resolution -->
+  <line x1="56" y1="490" x2="902" y2="490" stroke="#e2e8f0"/>
+  <text x="60" y="520" class="f val">希望解像度 (0=自動):</text>
+  <rect x="206" y="504" width="84" height="24" rx="4" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="248" y="520" text-anchor="middle" class="mono val">0</text>
+  <text x="302" y="520" class="f val">×</text>
+  <rect x="320" y="504" width="84" height="24" rx="4" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="362" y="520" text-anchor="middle" class="mono val">0</text>
+  <text x="418" y="520" class="f sub">（最大 3840 × 2160 px ／ 16 px 刻み）</text>
+
+  <!-- Footer Buttons -->
+  <rect x="708" y="580" width="106" height="28" rx="4" fill="#2563eb"/>
+  <text x="761" y="598" text-anchor="middle" class="f tag">OK</text>
+  <rect x="822" y="580" width="106" height="28" rx="4" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="875" y="598" text-anchor="middle" class="f val">キャンセル</text>
+
+  <!-- Bottom Status Bar -->
+  <path d="M16,618 H944 V638 A8,8 0 0 1 936,646 H24 A8,8 0 0 1 16,638 Z" fill="#f1f5f9"/>
+  <line x1="16" y1="618" x2="944" y2="618" stroke="#cbd5e1"/>
+  <text x="28" y="636" class="f lbl">プロファイル: Default.xml  |  登録 ROI: 2 件</text>
+  <text x="610" y="636" class="f val" style="fill:#0369a1;">有効拡張: [併用] color, inspect  (検出アドオン: 7 種)</text>
+</svg>

@@ -101,11 +101,11 @@ flowchart TD
 
 ## 🖥️ GUI 画面の構成と操作方法
 
-### 1. ライブプレビュー＆リアルタイム判定メイン画面
+### 1. ライブプレビュー＆ドラッグ ROI 登録・リアルタイム判定メイン画面
 
 ![VisionAddIn メイン画面イメージ](./Manual/images/vision_main_gui.svg)
 
-### 2. カメラ設定・ROI チューニング・エビデンス出力・アドオン管理
+### 2. カメラ設定・光学ロック・エビデンス出力・アドオン管理
 
 ![プロパティ設定画面イメージ](./Manual/images/vision_properties_roi.svg)
 
@@ -136,6 +136,118 @@ flowchart TD
 * **10 分間の期間限定試用モード**: ライセンス未配置または無効な状態でも、起動から **10 分間（600 秒）** は本体および未保有アドオンの全コマンドを動作確認できます（10 分超過後は未保有機能のコマンド実行のみスルーし結果セルへ `"NOP"` を転記）。
 * **完全なファイル互換性**: 試用環境やノート PC で作成した `.xlsx` シーケンスシートは、ライセンス有りの本番検査 PC へ移行するだけでそのまま制限なく実行できます。
 * **価格・決済窓口**: 正式リリースに合わせて本ページおよび各機能アドオンページへ掲載予定です。
+
+---
+
+## ❓ よくある質問（Q&A）
+
+### Q1. ROI（検査範囲）はどうやって登録・変更・削除しますか？
+**A.** **メイン画面上で直接マウス操作**できます（プロパティ画面での重複操作は廃止しメイン画面へ一本化しています）。メイン画面上の **ROI ボタン** を押して映像上をドラッグすると登録でき、四隅ハンドルでリサイズ、ROI プルダウンから選択して **`Delete` キー** で即座に削除できます。また、個別 ROI を選択すると **専用の ROI プロパティ画面** が自動ポップアップし、4 種類の判定モード（明るさ・コントラスト／LED 点灯・色／RGB 色範囲／枠表示のみ）としきい値をリアルタイムにきめ細かく設定できます。
+
+### Q2. ROI はいくつまで登録できますか？どこに保存されますか？
+**A.** 実用上の上限なく複数登録でき（名前付き管理）、選択中の **カメラプロファイル XML（`Desktop\Monaca\Vision\<プロファイル名>.xml`）** に保存されます。`Setting.xml` には選択中のカメラプロファイル名だけが記録されるため、機種ごとに ROI セットを丸ごと切り替えられます。
+
+### Q3. 拡張機能バーのチェックボックスは複数同時に ON にできますか？
+**A.** はい。**全 7 拡張（`Color` / `Inspect` / `Measure` / `7Seg` / `Barcode` / `Ocr` / `AI`）をすべて自由に併用**できます（例：`Barcode` でシリアルを読み取りつつ `AI` で外観検査を行うなど）。画面上部の「有効拡張:」バーから必要な拡張を ON にし、下部ステータスバーで有効な拡張一覧を確認できます。
+
+### Q4. 本番ラインを止めずに、NG 画像を使ってしきい値を調整できますか？
+**A.** はい。**NG 画像フォルダ一括リプレイ ＆ しきい値シミュレーション（`VisionNgReplayDialog`）** を使えば、過去の OK/NG 画像フォルダを読み込み、しきい値スライダーを動かしながら **見逃し（FN）／過検出（FP）件数** と差分画像をリアルタイムに比較して最適値を追い込めます。
+
+### Q5. 高解像度カメラ画像を Excel 成績書に貼ると、小さな傷や LED 消灯が見えづらいです。
+**A.** `Cam_PasteToCell` コマンドの貼付オプションに **`CROP_ROI`**（指定 ROI 周辺を拡大）または **`ZOOM_NG`**（直前に NG 判定された ROI 周辺を自動拡大クロップ）を指定してください。全体画像と並べて貼ることで不良箇所が一目で確認できます。
+
+### Q6. 1 つの製品を上面カメラと側面カメラの 2 台で同時検査できますか？
+**A.** はい。Excel の Vision リボンにある **`シーケンス配置`** ボタンから **「かんたん検査シート作成ウィザード」** を起動し、**「マルチカメラ並列（`V1`＋`V2` 統合合否）」** にチェックを入れると、`V1`（例：`CamTop.xml`）と `V2`（例：`CamSide.xml`）を `--profile=` 指定で並列運用する定型シーケンスを自動生成できます。
+
+### Q7. しばらく運用していると照明劣化や汚れで誤判定が増えないか心配です。
+**A.** **照明・露出ドリフト監視（`VisionIlluminationDriftMonitor`）** が基準輝度・コントラストからの乖離を継続記録し、規定ドリフト幅を超えると「照明劣化・レンズ汚れの可能性」を警告します。照明交換後はメニューから基準値をリセットしてください。
+
+### Q8. `VisionAddIn` と `VisionEmulator` の役割の違いは？
+**A.** **`VisionAddIn` が検査本番を実行するアプリ**、**`VisionEmulator` はカメラや不良ワーク・光学異常（露出変動・ピンぼけ・ノイズ等）を模擬配信するテスト用アプリ**です。実機切替時はカメラソースを差し替えるだけで、シーケンスや ROI 定義はそのまま使えます。
+
+---
+
+## 📦 同梱サンプルセットのご案内（実機カメラ不要）
+
+インストール先の `Monaca Sample\VisionAddIn\`（リポジトリ：`Apr\Vision\VisionAddIn\Sample\`）には、既存の標準ライン検査サンプル（`Vision_Line1_Inspection`）に加え、量産運用・チューニング支援機能（`V-1`〜`V-4`）を実機カメラなしで即座に体験できる **新規サンプル 4 セット（`.csv`・`.xlsx`・`_prompt.md`・テスト画像／プロファイル XML）** を収録しています。
+
+| 対応機能 | サンプル名 | 主な体験・検証内容 |
+| :---: | :--- | :--- |
+| **`V-1`** | `Vision_NgReplay_Tuning_Sample` | OK 10 枚・NG 10 枚のテスト画像フォルダ（`TestImages_OkNg20\`）を一括リプレイし、しきい値スライダーで FN / FP 件数を最適化 |
+| **`V-2`** | `Vision_RoiZoomReport_Sample` | 全体アノテーション画像（`ANNOTATED`）と NG ROI 周辺拡大画像（`ZOOM_NG` / `CROP_ROI`）を並べた Excel 成績書出力（`TestImages_RoiZoom\`） |
+| **`V-3`** | `Vision_MultiCam_Sync_Sample` | `CamTop.xml`（`V1` 上面カメラ）＋ `CamSide.xml`（`V2` 側面カメラ）による 2 視点マルチカメラ同期撮像・統合合否判定 |
+| **`V-4`** | `Vision_IlluminationDrift_Sample` | 輝度段階低下テスト画像 5 枚（`TestImages_Drift5\`）による照明・露出ドリフト警告の発報確認と基準リセット |
+
+---
+
+## 🚀 インストール・セットアップ手順
+
+<a href="https://github.com/Monaca-App/VisionAddIn/raw/main/Setup/VisionAddIn_Setup.zip" title="クリックするとセットアッププログラム一式をダウンロードします">
+  <img src="images/Monaca_app_get.jpg" width="140" alt="プログラム（入手）" />
+</a>
+
+> 上記の **「プログラム（入手）」アイコン** をクリックすると、セットアッププログラム一式（[`VisionAddIn_Setup.zip`](https://github.com/Monaca-App/VisionAddIn/raw/main/Setup/VisionAddIn_Setup.zip)）が直接ダウンロードされます。全 7 Vision 拡張の一括導入パック（[`VisionAnalysis_Setup.zip`](https://github.com/Monaca-App/VisionAddIn/raw/main/Setup/VisionAnalysis_Setup.zip)）と併せてご利用ください。
+
+### インストーラー構成（`VisionAddIn_Setup.zip` / `VisionAnalysis_Setup.zip`）
+
+| 導入順 | 配布 ZIP / フォルダ | インストーラーファイル | 役割 |
+| :---: | :--- | :--- | :--- |
+| **① 先に実行** | [`VisionAddIn_Setup.zip`](https://github.com/Monaca-App/VisionAddIn/raw/main/Setup/VisionAddIn_Setup.zip) 内 `Vision/` | `setup.exe` / `Vision.Setup.msi` | Vision 本体アプリ（`Vision.exe`）・共通基盤・HTML 取扱説明書を導入します。 |
+| **② 次に実行** | [`VisionAddIn_Setup.zip`](https://github.com/Monaca-App/VisionAddIn/raw/main/Setup/VisionAddIn_Setup.zip) 内 `VisionAddIn/` | `setup.exe` / `VisionAddIn.Setup.msi` | Excel VSTO アドイン本体（`Monaca.Vision.AddIn`）を導入し、Excel へ自動登録します。 |
+| **③ 一括導入（推奨）** | [`VisionAnalysis_Setup.zip`](https://github.com/Monaca-App/VisionAddIn/raw/main/Setup/VisionAnalysis_Setup.zip) 内 `VisionAnalysis.All/` | `setup.exe` / `VisionAnalysis.All.Setup.msi` | 全 7 種の画像検査・読取・AI 拡張 DLL および各サンプル資材を一括導入します。 |
+| **③ 個別導入（任意）** | 各拡張 ZIP (`Setup/VisionAddIn_*_Setup.zip`) | `VisionAnalysis.*.Setup.msi` / `setup.exe` | 必要な検査・読取拡張のみを個別に導入する場合に使用します（[Color](https://github.com/Monaca-App/VisionAddIn_Color) / [Inspect](https://github.com/Monaca-App/VisionAddIn_Inspect) / [Measure](https://github.com/Monaca-App/VisionAddIn_Measure) / [Barcode](https://github.com/Monaca-App/VisionAddIn_Barcode) / [7Seg](https://github.com/Monaca-App/VisionAddIn_7Seg) / [Ocr](https://github.com/Monaca-App/VisionAddIn_Ocr) / [AI](https://github.com/Monaca-App/VisionAddIn_AI)）。 |
+
+### 導入ステップ
+
+1. **① 本体（`Vision.Setup`）のインストール**:
+   * ダウンロードした **`VisionAddIn_Setup.zip`** を展開し、 **`Vision/`** フォルダ内の **`setup.exe`** （または **`Vision.Setup.msi`** ）を実行します。
+   * ※ 管理者権限（UAC 承認）が必要です。既定のインストール先は `C:\Program Files (x86)\Monaca_App_Store\Monaca Common\` です。
+2. **② Excel アドイン（`VisionAddIn.Setup`）のインストール**:
+   * **Microsoft Excel をすべて終了** した後、 **`VisionAddIn/`** フォルダ内の **`setup.exe`** （または **`VisionAddIn.Setup.msi`** ）を実行します。
+3. **③ 画像検査・読取拡張のインストール（一括パックまたは個別導入）**:
+   * **全 7 拡張を一括導入する場合（推奨）**: **[`VisionAnalysis_Setup.zip`](https://github.com/Monaca-App/VisionAddIn/raw/main/Setup/VisionAnalysis_Setup.zip)** を展開し、 **`VisionAnalysis.All/`** フォルダ内の **`setup.exe`** （または **`VisionAnalysis.All.Setup.msi`** ）を実行します。
+   * **必要な機能のみ個別導入する場合**: 各拡張ページから `VisionAddIn_<Ext>_Setup.zip` をダウンロード・展開して実行します。
+4. **動作確認**:
+   * **Microsoft Excel** を起動し、上部リボンの **「アドイン」タブ** 内に **「Vision制御」** グループが追加されていることを確認します。
+
+### ⚠️ インストール時に認証・セキュリティメッセージが表示される場合
+* **Microsoft Defender SmartScreen（「Windows によって PC が保護されました」）**: 画面内の **「詳細情報」** → **「実行」** をクリックしてください。
+* **ダウンロードファイルのブロック**: ファイルのプロパティ（「全般」タブ下部）で **「許可する」** （または「ブロックの解除」）にチェックを入れて適用してください。
+
+### アンインストール手順
+* Windows の「設定」>「アプリ」>「インストールされているアプリ」から、① **`Monaca VisionAnalysis.All`** （または個別 **`Monaca VisionAnalysis.<Ext>`** ）、② **`Monaca VisionAddIn`** 、③ **`Monaca Vision`** の順にアンインストールしてください。
+
+---
+
+## 💳 ライセンス・購入プラン（本体 ＋ 機能別個別ライセンス）
+
+> [!NOTE]
+> **試用動作およびライセンス体系について**  
+> ライセンス未配置・無効時でも、Excel アドイン（`VisionAddIn`）・`Vision.exe` 単体起動ともに起動から **10 分間（600 秒）** は全コマンドを動作確認できます（10 分超過後は未保有機能のコマンド実行のみスルーし結果セルへ `"NOP"` を転記、`Vision.exe` は操作ロック）。  
+> 本体カメラ・撮像基盤（`VisionAddIn`）および各検査・読取・AI 拡張について、用途に合わせて **一括購入（買い切り）またはサブスクリプション（月額・週額）** から選択できます。メールアドレスの誤入力によるライセンス不着を防ぐため、 **事前のメールアドレス確認** を行った上で、 **Stripe** による安全なオンライン決済へご案内いたします（表記価格はすべて税別です）。
+
+### 📦 本体および対象エクステンション・ライセンス一覧（全 8 ターゲット）
+
+| グループ | 製品 / エクステンション名 | 主な機能 | 対応ライセンスファイル | 価格プラン（一括 / 月額 / 週額・税別） | お申込み |
+| :---: | :--- | :--- | :--- | :---: | :---: |
+| **本体** | **`VisionAddIn`（本体）** | カメラ撮像・ROI 管理・Excel 画像貼付・マルチカメラ | `VisionAddIn.License` | **¥49,000** / ¥4,400 / ¥1,500 | [👉 購入手続きへ](https://stripe-license-generator.y-nakai-5a3.workers.dev/?target=vision) |
+| **Inspect** | **[VisionAddIn_Color](https://github.com/Monaca-App/VisionAddIn_Color)** | LED 点灯色・消灯・点滅 HSV 判定 (`Vis_CheckColor`) | `VisionAddIn_Color.License` | **¥32,000** / ¥3,000 / ¥1,000 | [👉 購入手続きへ](https://stripe-license-generator.y-nakai-5a3.workers.dev/?target=vision_color) |
+| **Inspect** | **[VisionAddIn_Inspect](https://github.com/Monaca-App/VisionAddIn_Inspect)** | 部品有無・テンプレート一致・差分検査 (`Vis_CheckPresence` / `Vis_DiffCheck`) | `VisionAddIn_Inspect.License` | **¥98,000** / ¥8,800 / ¥3,000 | [👉 購入手続きへ](https://stripe-license-generator.y-nakai-5a3.workers.dev/?target=vision_inspect) |
+| **Inspect** | **[VisionAddIn_Measure](https://github.com/Monaca-App/VisionAddIn_Measure)** | ワーク寸法・面積・傾き非接触計測 (`Vis_MeasureDim`) | `VisionAddIn_Measure.License` | **¥98,000** / ¥8,800 / ¥3,000 | [👉 購入手続きへ](https://stripe-license-generator.y-nakai-5a3.workers.dev/?target=vision_measure) |
+| **Read** | **[VisionAddIn_Barcode](https://github.com/Monaca-App/VisionAddIn_Barcode)** | QR・DataMatrix・1D バーコード読取 (`Vis_ReadBarcode`) | `VisionAddIn_Barcode.License` | **¥49,000** / ¥4,400 / ¥1,500 | [👉 購入手続きへ](https://stripe-license-generator.y-nakai-5a3.workers.dev/?target=vision_barcode) |
+| **Read** | **[VisionAddIn_7Seg](https://github.com/Monaca-App/VisionAddIn_7Seg)** | 7 セグメントデジタル表示器数値読取 (`Vis_Read7Seg`) | `VisionAddIn_7Seg.License` | **¥49,000** / ¥4,400 / ¥1,500 | [👉 購入手続きへ](https://stripe-license-generator.y-nakai-5a3.workers.dev/?target=vision_7seg) |
+| **Read** | **[VisionAddIn_Ocr](https://github.com/Monaca-App/VisionAddIn_Ocr)** | 液晶・銘板・ロット印字 OCR 読取 (`Vis_Ocr`) | `VisionAddIn_Ocr.License` | **¥98,000** / ¥8,800 / ¥3,000 | [👉 購入手続きへ](https://stripe-license-generator.y-nakai-5a3.workers.dev/?target=vision_ocr) |
+| **AI** | **[VisionAddIn_AI](https://github.com/Monaca-App/VisionAddIn_AI)** | ONNX 外観 AI 推論・異常検知 (`Vis_OnnxInfer`) | `VisionAddIn_AI.License` | **¥196,000** / ¥17,600 / ¥6,000 | [👉 購入手続きへ](https://stripe-license-generator.y-nakai-5a3.workers.dev/?target=vision_ai) |
+
+### 📋 ご購入・ライセンス発行の流れ
+1. **メールアドレス確認**: 各製品のリンクから、ライセンスファイルを受信するメールアドレスを入力して送信します。
+2. **決済案内メールの受信**: 送信用メールアドレス **「sales@monaca-app-store.com」** より決済リンクのご案内メールが即時届きます。
+3. **Stripe 決済**: ご希望プランのボタンをクリックし、カード情報とともにご利用 PC の **「PC名（`PC_Name`）」** および **「ユーザー名（`User_Name`）」** を入力して決済を完了します。
+4. **ライセンス自動配信・配置**: 届いた暗号署名入りライセンスファイル（例: `VisionAddIn.License`, `VisionAddIn_Color.License` 等）を `%USERPROFILE%\Desktop\Monaca\License\`（または `%USERPROFILE%\Desktop\Monaca\`）へ配置すると制限が解除されます。
+
+* ※ **PC_Name / User_Name の確認方法**: コマンドプロンプトまたは PowerShell で `whoami` を実行し、表示される `PC名\ユーザー名` の左辺を `PC_Name`、右辺を `User_Name` としてご入力ください（1 ユーザー / 1 PC ノードロック方式）。
+* ※ サブスクリプションプランは自動更新しません。更新時は再度申し込んでください。
+* ※ 試用環境やノート PC で作成した `.xlsx` シーケンスシートは、ライセンス有りの本番検査 PC へ移行するだけでそのまま制限なく実行できます。
 
 ---
 

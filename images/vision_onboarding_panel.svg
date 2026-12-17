@@ -1,0 +1,148 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 580" width="960" height="580">
+  <defs>
+    <style>
+      .f { font-family: "Segoe UI", "Yu Gothic UI", "Meiryo", sans-serif; }
+      .mono { font-family: Consolas, "Courier New", monospace; }
+      .title { font-size: 13px; font-weight: 700; fill: #0f172a; }
+      .menu { font-size: 11px; fill: #1e293b; }
+      .lbl { font-size: 11px; fill: #334155; }
+      .val { font-size: 11px; font-weight: 600; fill: #0f172a; }
+      .tag { font-size: 10.5px; font-weight: 700; fill: #ffffff; }
+      .note { font-size: 10.5px; font-weight: 600; fill: #9a3412; }
+      .sub { font-size: 10px; fill: #475569; }
+    </style>
+    <filter id="sh" x="-2%" y="-2%" width="104%" height="106%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.14"/>
+    </filter>
+    <filter id="cardSh" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#020617" flood-opacity="0.38"/>
+    </filter>
+  </defs>
+
+  <rect width="960" height="580" fill="#eef2f6"/>
+  <rect x="14" y="12" width="932" height="556" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" filter="url(#sh)"/>
+
+  <!-- Title Bar -->
+  <path d="M22,12 H938 A8,8 0 0 1 946,20 V40 H14 V20 A8,8 0 0 1 22,12 Z" fill="#f1f5f9"/>
+  <line x1="14" y1="40" x2="946" y2="40" stroke="#cbd5e1"/>
+  <text x="28" y="30" class="f title">[V1] Monaca Vision — 起動直後のオンボーディングパネル（初回ガイド表示・非表示切替）</text>
+
+  <!-- Menu Bar -->
+  <rect x="15" y="41" width="930" height="24" fill="#ffffff"/>
+  <line x1="14" y1="65" x2="946" y2="65" stroke="#e2e8f0"/>
+  <text x="26" y="57" class="f menu">ファイル(F)</text>
+  <text x="98" y="57" class="f menu">カメラ(C)</text>
+  <text x="164" y="57" class="f menu">検査(I)</text>
+  <text x="218" y="57" class="f menu">設定(S)</text>
+  <rect x="270" y="43" width="66" height="20" rx="3" fill="#dbeafe" stroke="#60a5fa"/>
+  <text x="278" y="57" class="f menu" style="font-weight:700;fill:#1d4ed8;">ヘルプ(H)</text>
+
+  <!-- Toolbar -->
+  <rect x="15" y="66" width="930" height="38" fill="#f8fafc"/>
+  <line x1="14" y1="104" x2="946" y2="104" stroke="#cbd5e1"/>
+  <rect x="24" y="72" width="44" height="26" rx="4" fill="#e2e8f0" stroke="#94a3b8"/>
+  <text x="46" y="89" text-anchor="middle" class="f val">終了</text>
+  <rect x="74" y="72" width="62" height="26" rx="4" fill="#fef3c7" stroke="#d97706"/>
+  <text x="105" y="89" text-anchor="middle" class="f val" style="fill:#92400e;">フォルダ</text>
+  <rect x="142" y="72" width="60" height="26" rx="4" fill="#e2e8f0" stroke="#94a3b8"/>
+  <text x="172" y="89" text-anchor="middle" class="f val">保存</text>
+  <rect x="208" y="72" width="84" height="26" rx="4" fill="#dcfce7" stroke="#16a34a"/>
+  <text x="250" y="89" text-anchor="middle" class="f val" style="fill:#15803d;">ライブ開始</text>
+  <rect x="298" y="72" width="76" height="26" rx="4" fill="#f1f5f9" stroke="#94a3b8"/>
+  <text x="336" y="89" text-anchor="middle" class="f val">プロパティ</text>
+  <rect x="380" y="72" width="76" height="26" rx="4" fill="#eff6ff" stroke="#3b82f6"/>
+  <text x="418" y="89" text-anchor="middle" class="f val" style="fill:#1d4ed8;">ROI (0) ▼</text>
+  <text x="466" y="89" class="f lbl">プロファイル:</text>
+  <rect x="536" y="72" width="112" height="26" rx="4" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="546" y="89" class="f val">Default</text>
+  <text x="634" y="89" class="f lbl">▼</text>
+  <rect x="656" y="72" width="54" height="26" rx="4" fill="#f1f5f9" stroke="#94a3b8"/>
+  <text x="683" y="89" text-anchor="middle" class="f val">編集</text>
+  <rect x="716" y="72" width="66" height="26" rx="4" fill="#dcfce7" stroke="#16a34a"/>
+  <text x="749" y="89" text-anchor="middle" class="f val" style="fill:#15803d;">実行 ▼</text>
+  <circle cx="924" cy="85" r="9" fill="#ef4444" stroke="#b91c1c" stroke-width="1.5"/>
+
+  <!-- Left Pane: Live Preview Area (Dark Slate) -->
+  <rect x="24" y="114" width="582" height="418" rx="6" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+  <text x="36" y="132" class="f" style="font-size:10.5px;fill:#94a3b8;">ライブプレビュー（未撮像・画像未読込時の待機状態）</text>
+
+  <!-- Centered Onboarding Card (_onboardingCard: 440x252 scaled) -->
+  <rect x="95" y="168" width="440" height="260" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" filter="url(#cardSh)"/>
+
+  <!-- Card Header: Title + × 非表示 Button -->
+  <text x="113" y="198" class="f" style="font-size:14px;font-weight:700;fill:#0f172a;">まずは映像を取り込みましょう</text>
+  <rect x="442" y="179" width="76" height="26" rx="4" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="480" y="196" text-anchor="middle" class="f" style="font-size:11px;font-weight:600;fill:#475569;">× 非表示</text>
+
+  <!-- Card Description -->
+  <text x="315" y="226" text-anchor="middle" class="f" style="font-size:11px;fill:#475569;">以下のいずれかを選ぶと、すぐにライブプレビューと ROI 検査を始められます。</text>
+
+  <!-- Button 1: テスト画像フォルダを開く -->
+  <rect x="113" y="244" width="404" height="42" rx="5" fill="#e0f2fe" stroke="#7dd3fc" stroke-width="1.5"/>
+  <text x="315" y="270" text-anchor="middle" class="f" style="font-size:12.5px;font-weight:700;fill:#0369a1;">📁  テスト画像フォルダを開く</text>
+
+  <!-- Button 2: カメラ / HTTP ストリームへ接続（自動検出） -->
+  <rect x="113" y="296" width="404" height="42" rx="5" fill="#dcfce7" stroke="#86efac" stroke-width="1.5"/>
+  <text x="315" y="322" text-anchor="middle" class="f" style="font-size:12.5px;font-weight:700;fill:#15803d;">🎥  カメラ / HTTP ストリームへ接続（自動検出）</text>
+
+  <!-- Button 3: カメラ設定を開く -->
+  <rect x="113" y="348" width="404" height="42" rx="5" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="315" y="374" text-anchor="middle" class="f" style="font-size:12.5px;font-weight:700;fill:#1e293b;">⚙  カメラ設定を開く（USB / RTSP / 光学ロック）</text>
+
+  <!-- Auto-hide note inside preview -->
+  <rect x="44" y="444" width="542" height="76" rx="5" fill="#1e293b" stroke="#475569" stroke-dasharray="4,3"/>
+  <text x="58" y="463" class="f" style="font-size:10.5px;font-weight:700;fill:#fde68a;">自動表示・非表示の動作条件</text>
+  <text x="58" y="480" class="f" style="font-size:9.5px;fill:#e2e8f0;">• カメラプロファイルに有効な接続先が既に設定されている場合は自動非表示（ヘルプ(H) ➔ 初回ガイドを表示(G) で再表示可）。</text>
+  <text x="58" y="495" class="f" style="font-size:9.5px;fill:#e2e8f0;">• 1 フレームでも映像を取り込むか、ROI ドラッグ登録モードを ON にすると自動で非表示になります。</text>
+  <text x="58" y="510" class="f" style="font-size:9.5px;fill:#e2e8f0;">• 右上の「× 非表示」を押すと次回起動時も非表示を維持します（Setting.xml: UX / GuideDismissed）。</text>
+
+  <!-- Right Pane: READY Standby State -->
+  <rect x="618" y="114" width="318" height="418" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+  <rect x="628" y="124" width="298" height="46" rx="5" fill="#e2e8f0" stroke="#cbd5e1"/>
+  <text x="777" y="153" text-anchor="middle" class="f" style="font-size:17px;font-weight:700;fill:#334155;">READY</text>
+  <text x="632" y="188" class="f sub">待機中 — 映像ソースを取り込むと判定結果を表示します</text>
+
+  <rect x="628" y="198" width="298" height="176" rx="4" fill="#ffffff" stroke="#cbd5e1"/>
+  <rect x="628" y="198" width="298" height="24" fill="#e2e8f0"/>
+  <text x="638" y="214" class="f val">ROI</text>
+  <text x="706" y="214" class="f val">範囲</text>
+  <text x="772" y="214" class="f val">判定</text>
+  <text x="822" y="214" class="f val">詳細</text>
+  <text x="777" y="295" text-anchor="middle" class="f sub">（未撮像）</text>
+
+  <!-- Callout Box on Right Pane: Re-show Guide -->
+  <rect x="628" y="388" width="298" height="86" rx="5" fill="#ffedd5" stroke="#fb923c" stroke-width="1.3"/>
+  <text x="640" y="407" class="f note">💡 再表示・非表示の切り替え方法</text>
+  <text x="640" y="425" class="f" style="font-size:10.5px;fill:#7c2d12;">メニューバーの <tspan font-weight="700">ヘルプ(H)</tspan> ➔ <tspan font-weight="700">初回ガイドを表示(G)</tspan></text>
+  <text x="640" y="442" class="f" style="font-size:10px;fill:#7c2d12;">チェック ON でいつでもオンボーディングパネルを再表示できます。</text>
+  <text x="640" y="459" class="f" style="font-size:10px;fill:#7c2d12;">（パネル右上の「× 非表示」とチェック状態が完全連動）</text>
+
+  <!-- Right Bottom Buttons -->
+  <rect x="628" y="486" width="144" height="32" rx="4" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="700" y="506" text-anchor="middle" class="f val">Excel 貼付用コピー</text>
+  <rect x="780" y="486" width="146" height="32" rx="4" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="853" y="506" text-anchor="middle" class="f val">Cam_SetROI 引数コピー</text>
+
+  <!-- Open Help Menu Dropdown Overlay -->
+  <rect x="270" y="64" width="212" height="92" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" filter="url(#sh)"/>
+  <text x="296" y="84" class="f menu">取扱説明書(M)</text>
+  <rect x="274" y="92" width="204" height="24" rx="3" fill="#dbeafe"/>
+  <text x="282" y="108" class="f" style="font-size:11px;font-weight:700;fill:#1d4ed8;">✓</text>
+  <text x="296" y="108" class="f" style="font-size:11px;font-weight:700;fill:#1d4ed8;">初回ガイドを表示(G)</text>
+  <line x1="276" y1="122" x2="476" y2="122" stroke="#e2e8f0"/>
+  <text x="296" y="142" class="f menu">バージョン情報...</text>
+
+  <!-- Callout connector from Help menu & × 非表示 -->
+  <path d="M482,104 L558,104 L558,192 L518,192" fill="none" stroke="#ea580c" stroke-width="1.8" stroke-dasharray="4,3"/>
+  <circle cx="518" cy="192" r="3.5" fill="#ea580c"/>
+  <rect x="494" y="128" width="112" height="32" rx="4" fill="#ffedd5" stroke="#fb923c"/>
+  <text x="550" y="142" text-anchor="middle" class="f note">表示/非表示が連動</text>
+  <text x="550" y="155" text-anchor="middle" class="f" style="font-size:9.5px;fill:#9a3412;">Setting.xml 永続保存</text>
+
+  <!-- Status Bar -->
+  <rect x="15" y="540" width="930" height="27" fill="#f1f5f9"/>
+  <line x1="14" y1="540" x2="946" y2="540" stroke="#cbd5e1"/>
+  <text x="26" y="558" class="f lbl">入力: FILE [待機]  |  光学ロック: AE=Lock / AWB=Lock / AF=Lock  |  処理: 0.0 ms | Frame #0</text>
+  <text x="932" y="558" text-anchor="end" class="f lbl">Monaca Vision（導入済み拡張: 7 / 7 種認識）</text>
+</svg>
