@@ -167,8 +167,22 @@
   <!-- HUD Top/Bottom Overlay inside Preview -->
   <rect x="34" y="124" width="172" height="22" rx="3" fill="#0f172a" fill-opacity="0.82"/>
   <text x="42" y="139" class="mono" style="font-size:11px;fill:#4ade80;">● LIVE  2.0 fps  18.4 ms</text>
-  <rect x="422" y="518" width="204" height="22" rx="3" fill="#0f172a" fill-opacity="0.85"/>
-  <text x="430" y="533" class="mono" style="font-size:11px;fill:#f8fafc;">2026-12-01 17:45:12.345</text>
+  <rect x="422" y="492" width="204" height="22" rx="3" fill="#0f172a" fill-opacity="0.85"/>
+  <text x="430" y="507" class="mono" style="font-size:11px;fill:#f8fafc;">2026-12-01 17:45:12.345</text>
+
+  <!-- Preview Bottom Zoom Control Bar -->
+  <rect x="25" y="520" width="610" height="27" rx="0" fill="#f1f5f9"/>
+  <line x1="25" y1="520" x2="635" y2="520" stroke="#cbd5e1" stroke-width="1"/>
+  <rect x="33" y="524" width="24" height="19" rx="3" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="42" y="537" class="f btn">-</text>
+  <rect x="61" y="524" width="38" height="19" rx="3" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="72" y="537" class="f btn">Fit</text>
+  <rect x="103" y="524" width="46" height="19" rx="3" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="111" y="537" class="f btn">100%</text>
+  <rect x="153" y="524" width="24" height="19" rx="3" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="161" y="537" class="f btn">+</text>
+  <text x="187" y="537" class="mono" style="font-size:10px;fill:#334155;">Fit (100%)</text>
+  <text x="448" y="537" class="f" style="font-size:9.5px;fill:#64748b;">Wheel: Zoom / Drag: Pan</text>
 
   <!-- Right Pane: 4-Column DataGridView (ROI名 / 領域 / 判定 / 平均RGB・詳細) -->
   <rect x="646" y="116" width="310" height="432" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
