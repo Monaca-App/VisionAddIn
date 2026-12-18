@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 430" width="1080" height="430" role="img" aria-label="VisionAddIn ＆ VisionEmulator システム連携アーキテクチャ図">
+  <defs>
+    <style>
+      .card-title { font-family: 'Segoe UI', 'Yu Gothic UI', 'Meiryo', sans-serif; font-size: 16px; font-weight: 700; fill: #0F172A; }
+      .grp-hdr { font-family: 'Segoe UI', 'Yu Gothic UI', 'Meiryo', sans-serif; font-size: 13.5px; font-weight: 700; fill: #FFFFFF; }
+      .box-title { font-family: 'Segoe UI', 'Yu Gothic UI', 'Meiryo', sans-serif; font-size: 13px; font-weight: 700; fill: #0F172A; }
+      .box-sub { font-family: 'Consolas', 'Segoe UI', 'Yu Gothic UI', sans-serif; font-size: 11.5px; fill: #475569; }
+      .edge-lbl { font-family: 'Segoe UI', 'Yu Gothic UI', 'Meiryo', sans-serif; font-size: 11px; font-weight: 700; fill: #1E3A8A; }
+      .edge-ret { font-family: 'Segoe UI', 'Yu Gothic UI', 'Meiryo', sans-serif; font-size: 11px; font-weight: 700; fill: #15803D; }
+      .edge-opt { font-family: 'Segoe UI', 'Yu Gothic UI', 'Meiryo', sans-serif; font-size: 11px; font-weight: 700; fill: #64748B; }
+    </style>
+    <marker id="arrBlue" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto">
+      <polygon points="0,1 8,4.5 0,8" fill="#2563EB" />
+    </marker>
+    <marker id="arrGreen" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto">
+      <polygon points="0,1 8,4.5 0,8" fill="#16A34A" />
+    </marker>
+    <marker id="arrGray" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto">
+      <polygon points="0,1 8,4.5 0,8" fill="#64748B" />
+    </marker>
+  </defs>
+
+  <!-- 外枠 -->
+  <rect x="2" y="2" width="1076" height="426" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2" />
+  <text x="24" y="30" class="card-title">VisionAddIn ＆ VisionEmulator システム全体連携アーキテクチャ</text>
+
+  <!-- ================= 左グループ: Excel サンプルブック ================= -->
+  <rect x="20" y="46" width="276" height="362" rx="10" fill="#EFF6FF" stroke="#93C5FD" stroke-width="2" />
+  <rect x="20" y="46" width="276" height="30" rx="10" fill="#1D4ED8" />
+  <rect x="20" y="64" width="276" height="12" fill="#1D4ED8" />
+  <text x="58" y="66" class="grp-hdr">Excel サンプルブック (*.xlsx)</text>
+
+  <rect x="36" y="92" width="244" height="72" rx="8" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.8" />
+  <text x="50" y="118" class="box-title">使い方シート</text>
+  <text x="50" y="138" class="box-sub">環境起動ボタン (V1 / V2 / Emulator)</text>
+  <text x="50" y="154" class="box-sub">プロファイル・CSV・.vemu.xml 自動読込</text>
+
+  <rect x="36" y="184" width="244" height="76" rx="8" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.8" />
+  <text x="50" y="210" class="box-title">実行シート (Line1 / MultiCam 等)</text>
+  <text x="50" y="230" class="box-sub">[Start] / [Step] / 各行 [実行] ボタン</text>
+  <text x="50" y="246" class="box-sub">V1:Cam_* / V1:Vis_* / V2:Cam_*</text>
+
+  <rect x="36" y="294" width="244" height="92" rx="8" fill="#F0FDF4" stroke="#16A34A" stroke-width="2" />
+  <text x="50" y="320" class="box-title">結果セル (F列) ＋ 成績書貼付領域</text>
+  <text x="50" y="340" class="box-sub">OK / NG 判定テキスト・計測数値</text>
+  <text x="50" y="356" class="box-sub">ANNOTATED / ZOOM_NG 画像自動貼付</text>
+  <text x="50" y="372" class="box-sub">統合合否数式 (V1 &amp; V2 同期判定)</text>
+
+  <!-- ================= 中央グループ: VisionAddIn ================= -->
+  <rect x="388" y="46" width="268" height="362" rx="10" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="2" />
+  <rect x="388" y="46" width="268" height="30" rx="10" fill="#047857" />
+  <rect x="388" y="64" width="268" height="12" fill="#047857" />
+  <text x="412" y="66" class="grp-hdr">VisionAddIn (インプロセス連携)</text>
+
+  <rect x="404" y="108" width="236" height="106" rx="8" fill="#FFFFFF" stroke="#10B981" stroke-width="2" />
+  <text x="418" y="134" class="box-title">[V1] Monaca Vision</text>
+  <text x="418" y="154" class="box-sub">ライブプレビュー ＆ 解析エンジン</text>
+  <text x="418" y="172" class="box-sub">• 全 7 拡張アドオン (Color〜AI)</text>
+  <text x="418" y="188" class="box-sub">• 基準画差分 / 照明ドリフト監視</text>
+  <text x="418" y="204" class="box-sub">• CamTop (Port 18080 / FILE)</text>
+
+  <rect x="404" y="246" width="236" height="106" rx="8" fill="#FFFFFF" stroke="#0D9488" stroke-width="2" />
+  <text x="418" y="272" class="box-title">[V2] Monaca Vision</text>
+  <text x="418" y="292" class="box-sub">マルチカメラ同期用 2 台目コンソール</text>
+  <text x="418" y="310" class="box-sub">• 側面カメラ専用プロファイル</text>
+  <text x="418" y="326" class="box-sub">• CamSide (Port 18081)</text>
+  <text x="418" y="342" class="box-sub">• V1 と並列撮像・並列貼付</text>
+
+  <!-- ================= 右グループ: 映像・画像入力ソース ================= -->
+  <rect x="748" y="46" width="312" height="362" rx="10" fill="#FFF7ED" stroke="#FDBA74" stroke-width="2" />
+  <rect x="748" y="46" width="312" height="30" rx="10" fill="#C2410C" />
+  <rect x="748" y="64" width="312" height="12" fill="#C2410C" />
+  <text x="822" y="66" class="grp-hdr">映像・画像入力ソース</text>
+
+  <rect x="764" y="92" width="280" height="62" rx="8" fill="#FFFFFF" stroke="#F97316" stroke-width="1.8" />
+  <text x="778" y="116" class="box-title">FILE: TestImages_AllExtensions</text>
+  <text x="778" y="136" class="box-sub">00_AllExt_*.png (1280×720 オフライン)</text>
+
+  <rect x="764" y="168" width="280" height="68" rx="8" fill="#FFFFFF" stroke="#F97316" stroke-width="1.8" />
+  <text x="778" y="192" class="box-title">VisionEmulator (統合 / 2カメラ)</text>
+  <text x="778" y="210" class="box-sub">Port 18080 (Line1 / CamTop)</text>
+  <text x="778" y="226" class="box-sub">Port 18081 (CamSide)</text>
+
+  <rect x="764" y="250" width="280" height="62" rx="8" fill="#FFFFFF" stroke="#F97316" stroke-width="1.8" />
+  <text x="778" y="274" class="box-title">VisionEmulator (機能別 7ch)</text>
+  <text x="778" y="294" class="box-sub">Port 18101 〜 18107 (Color〜AI 単体)</text>
+
+  <rect x="764" y="326" width="280" height="64" rx="8" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.8" stroke-dasharray="6,4" />
+  <text x="778" y="350" class="box-title">実機カメラ (量産・本番移行時)</text>
+  <text x="778" y="370" class="box-sub">UVC / RTSP (IP) / GenICam (GigE)</text>
+
+  <!-- ================= 接続矢印 (交差なし・明確ラベル) ================= -->
+  <!-- Excel -> V1 (コマンド指示) -->
+  <path d="M 280 128 L 340 128 L 340 144 L 400 144" fill="none" stroke="#2563EB" stroke-width="2.2" marker-end="url(#arrBlue)" />
+  <path d="M 280 212 L 340 212 L 340 176 L 400 176" fill="none" stroke="#2563EB" stroke-width="2.2" marker-end="url(#arrBlue)" />
+  <rect x="298" y="152" width="84" height="18" rx="4" fill="#DBEAFE" />
+  <text x="305" y="165" class="edge-lbl">V1:起動・実行</text>
+
+  <!-- Excel -> V2 (コマンド指示) -->
+  <path d="M 280 234 L 340 234 L 340 278 L 400 278" fill="none" stroke="#2563EB" stroke-width="2.2" marker-end="url(#arrBlue)" />
+  <rect x="298" y="248" width="84" height="18" rx="4" fill="#DBEAFE" />
+  <text x="305" y="261" class="edge-lbl">V2:起動・実行</text>
+
+  <!-- V1 / V2 -> Excel 結果セル (フィードバック) -->
+  <path d="M 404 328 L 284 328" fill="none" stroke="#16A34A" stroke-width="2.5" marker-end="url(#arrGreen)" />
+  <rect x="296" y="336" width="92" height="18" rx="4" fill="#DCFCE7" />
+  <text x="302" y="349" class="edge-ret">判定結果・貼付</text>
+
+  <!-- V1 -> 各ソース -->
+  <path d="M 640 132 L 760 122" fill="none" stroke="#2563EB" stroke-width="2.2" marker-end="url(#arrBlue)" />
+  <path d="M 640 162 L 760 192" fill="none" stroke="#2563EB" stroke-width="2.2" marker-end="url(#arrBlue)" />
+  <path d="M 640 192 L 704 192 L 704 274 L 760 274" fill="none" stroke="#2563EB" stroke-width="2" marker-end="url(#arrBlue)" />
+  <path d="M 640 206 L 688 206 L 688 358 L 760 358" fill="none" stroke="#64748B" stroke-width="2" stroke-dasharray="5,4" marker-end="url(#arrGray)" />
+  <rect x="668" y="364" width="68" height="18" rx="4" fill="#F1F5F9" />
+  <text x="674" y="377" class="edge-opt">実機移行時</text>
+
+  <!-- V2 -> VisionEmulator :18081 -->
+  <path d="M 640 296 L 722 296 L 722 214 L 760 214" fill="none" stroke="#0D9488" stroke-width="2.2" marker-end="url(#arrBlue)" />
+  <rect x="666" y="220" width="76" height="18" rx="4" fill="#CCFBF1" />
+  <text x="672" y="233" class="edge-lbl">HTTP :18081</text>
+</svg>

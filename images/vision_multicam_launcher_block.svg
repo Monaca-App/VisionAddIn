@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1020 340" width="1020" height="340" role="img" aria-label="Vision_MultiCam_Sync_Sample 使い方シート 2台同時起動ブロック構成図">
+  <defs>
+    <style>
+      .title { font-family: 'Segoe UI', 'Yu Gothic UI', 'Meiryo', sans-serif; font-size: 16.5px; font-weight: 700; fill: #0F172A; }
+      .sub { font-family: 'Segoe UI', 'Yu Gothic UI', 'Meiryo', sans-serif; font-size: 12px; fill: #475569; }
+      .col-hdr { font-family: 'Segoe UI', 'Yu Gothic UI', 'Meiryo', sans-serif; font-size: 12px; font-weight: 700; fill: #334155; }
+      .btn-text { font-family: 'Segoe UI', 'Yu Gothic UI', 'Meiryo', sans-serif; font-size: 13px; font-weight: 700; fill: #0F172A; }
+      .cell-hdr { font-family: 'Segoe UI', 'Yu Gothic UI', 'Meiryo', sans-serif; font-size: 11px; font-weight: 700; fill: #7C2D12; }
+      .cell-val { font-family: 'Consolas', 'Segoe UI', monospace; font-size: 11.5px; fill: #0F172A; }
+      .dest-title { font-family: 'Segoe UI', 'Yu Gothic UI', 'Meiryo', sans-serif; font-size: 12.5px; font-weight: 700; fill: #FFFFFF; }
+      .dest-sub { font-family: 'Consolas', 'Segoe UI', monospace; font-size: 11px; fill: #E2E8F0; }
+    </style>
+  </defs>
+
+  <!-- 背景カード -->
+  <rect x="2" y="2" width="1016" height="336" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2" />
+  <text x="24" y="30" class="title">「使い方」シート：環境起動ブロック（2 カメラ並列同期用・3 ボタン構成）</text>
+  <text x="24" y="49" class="sub">上から順にクリックするだけで VisionEmulator (2ch) ＋ Vision [V1] (上面) ＋ Vision [V2] (側面) が一括準備されます</text>
+
+  <!-- Excel 列見出しバー -->
+  <rect x="24" y="62" width="174" height="24" fill="#E2E8F0" stroke="#94A3B8" stroke-width="1" />
+  <rect x="198" y="62" width="182" height="24" fill="#E2E8F0" stroke="#94A3B8" stroke-width="1" />
+  <rect x="380" y="62" width="336" height="24" fill="#E2E8F0" stroke="#94A3B8" stroke-width="1" />
+  <text x="58" y="79" class="col-hdr">B 列（起動ボタン）</text>
+  <text x="234" y="79" class="col-hdr">C 列（オプション）</text>
+  <text x="458" y="79" class="col-hdr">D 列（ロードファイル ＋連結）</text>
+
+  <!-- ================= Row 5-6: VisionEmulator 起動 ================= -->
+  <rect x="24" y="86" width="174" height="68" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1" />
+  <rect x="30" y="92" width="162" height="56" rx="6" fill="#DBEAFE" stroke="#2563EB" stroke-width="2" />
+  <text x="46" y="125" class="btn-text">VisionEmulator 起動</text>
+
+  <rect x="198" y="86" width="182" height="26" fill="#FFEDD5" stroke="#94A3B8" stroke-width="1" />
+  <rect x="198" y="112" width="182" height="42" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1" />
+  <text x="206" y="103" class="cell-hdr">オプション (Row 5)</text>
+  <text x="206" y="137" class="cell-val">(空欄)</text>
+
+  <rect x="380" y="86" width="336" height="26" fill="#FFEDD5" stroke="#94A3B8" stroke-width="1" />
+  <rect x="380" y="112" width="336" height="42" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1" />
+  <text x="388" y="103" class="cell-hdr">ロードファイル (+連結) (Row 6)</text>
+  <text x="388" y="129" class="cell-val">Vision_MultiCam_CamTop.vemu.xml</text>
+  <text x="388" y="146" class="cell-val">+Vision_MultiCam_CamSide.vemu.xml</text>
+
+  <!-- 矢印 1 -->
+  <line x1="720" y1="120" x2="754" y2="120" stroke="#2563EB" stroke-width="2.5" />
+  <polygon points="758,120 748,115 748,125" fill="#2563EB" />
+  <rect x="760" y="90" width="238" height="60" rx="8" fill="#1E40AF" />
+  <text x="774" y="114" class="dest-title">VisionEmulator (2ch 同時登録)</text>
+  <text x="774" y="136" class="dest-sub">CamTop :18080 / CamSide :18081</text>
+
+  <!-- ================= Row 7-8: Vision 起動 (V1) ================= -->
+  <rect x="24" y="158" width="174" height="68" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1" />
+  <rect x="30" y="164" width="162" height="56" rx="6" fill="#DCFCE7" stroke="#16A34A" stroke-width="2" />
+  <text x="54" y="197" class="btn-text">Vision 起動 (V1)</text>
+
+  <rect x="198" y="158" width="182" height="26" fill="#FFEDD5" stroke="#94A3B8" stroke-width="1" />
+  <rect x="198" y="184" width="182" height="42" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1" />
+  <text x="206" y="175" class="cell-hdr">オプション (Row 7)</text>
+  <text x="206" y="210" class="cell-val">V1 --profile=CamTop</text>
+
+  <rect x="380" y="158" width="336" height="26" fill="#FFEDD5" stroke="#94A3B8" stroke-width="1" />
+  <rect x="380" y="184" width="336" height="42" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1" />
+  <text x="388" y="175" class="cell-hdr">ロードファイル (+連結) (Row 8)</text>
+  <text x="388" y="210" class="cell-val">Vision_MultiCam_Sync_Sample.csv</text>
+
+  <!-- 矢印 2 -->
+  <line x1="720" y1="192" x2="754" y2="192" stroke="#16A34A" stroke-width="2.5" />
+  <polygon points="758,192 748,187 748,197" fill="#16A34A" />
+  <rect x="760" y="162" width="238" height="60" rx="8" fill="#166534" />
+  <text x="774" y="186" class="dest-title">[V1] Monaca Vision (上面)</text>
+  <text x="774" y="208" class="dest-sub">CamTop.xml / ROI_TOP (LED)</text>
+
+  <!-- ================= Row 9-10: Vision 起動 (V2) ================= -->
+  <rect x="24" y="230" width="174" height="68" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1" />
+  <rect x="30" y="236" width="162" height="56" rx="6" fill="#DCFCE7" stroke="#0D9488" stroke-width="2" />
+  <text x="54" y="269" class="btn-text">Vision 起動 (V2)</text>
+
+  <rect x="198" y="230" width="182" height="26" fill="#FFEDD5" stroke="#94A3B8" stroke-width="1" />
+  <rect x="198" y="256" width="182" height="42" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1" />
+  <text x="206" y="247" class="cell-hdr">オプション (Row 9)</text>
+  <text x="206" y="282" class="cell-val">V2 --profile=CamSide</text>
+
+  <rect x="380" y="230" width="336" height="26" fill="#FFEDD5" stroke="#94A3B8" stroke-width="1" />
+  <rect x="380" y="256" width="336" height="42" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1" />
+  <text x="388" y="247" class="cell-hdr">ロードファイル (+連結) (Row 10)</text>
+  <text x="388" y="282" class="cell-val">Vision_MultiCam_Sync_Sample.csv</text>
+
+  <!-- 矢印 3 -->
+  <line x1="720" y1="264" x2="754" y2="264" stroke="#0D9488" stroke-width="2.5" />
+  <polygon points="758,264 748,259 748,269" fill="#0D9488" />
+  <rect x="760" y="234" width="238" height="60" rx="8" fill="#115E59" />
+  <text x="774" y="258" class="dest-title">[V2] Monaca Vision (側面)</text>
+  <text x="774" y="280" class="dest-sub">CamSide.xml / ROI_SIDE (IC)</text>
+
+  <!-- フッター注記 -->
+  <text x="24" y="324" class="sub">※ オプション欄の「V1」「V2」により別ウィンドウとして同時起動され、「--profile=...」で各カメラ専用プロファイルが自動適用されます。</text>
+</svg>

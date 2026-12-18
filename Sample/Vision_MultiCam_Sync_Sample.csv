@@ -1,28 +1,32 @@
 ; ==============================================================================
 ; Vision Macro Script: Vision_MultiCam_Sync_Sample
 ; 生成AI: Antigravity (Gemini 4 Carbon (Medium))
-; 対象機能: V-3 マルチカメラ同期撮像・統合合否支援（V1＋V2 並列連携）
+; 対象機能: V-3 マルチカメラ並列同期撮像・統合合否支援（V1:CamTop + V2:CamSide）
 ; ==============================================================================
 
-COMMAND, "Vision_MultiCam_Sync_Sample", "RESULT"
-; 上面カメラ（CamTop）と側面カメラ（CamSide）の 2 視点検査サンプル
+COMMAND, "Vision_MultiCam_Top", "RESULT"
+; 上面カメラ（V1: CamTop / Port 18080）撮像・基準比較・LED色判定・成績書貼付
 ,PARAM, TOP_SRC, Text, "上面カメラ(V1)ソース", "http://127.0.0.1:18080/snapshot.png"
+
+,SEQUENCE, 010, Cam_Open, "$TOP_SRC$", "1280x720", "CamTop"
+,SEQUENCE, 020, Cam_SetROI, "ROI_TOP", "0.0500,0.1333,0.1563,0.2500"
+,SEQUENCE, 030, Cam_CaptureRef, "REF_TOP", "LOAD:.\TestImages_AllExtensions\00_AllExt_01_Master_OK.png"
+,SEQUENCE, 040, Cam_CaptureLive, "LIVE_TOP"
+,SEQUENCE, 050, Vis_JudgeRef, "REF_TOP", "ROI_TOP", "5.0", "20,10"
+,SEQUENCE, 060, Vis_CheckColor, "ROI_TOP", "GREEN", "15", "50"
+,SEQUENCE, 070, Cam_PasteToCell, "G38:I48", "ANNOTATED", "FIT"
+,SEQUENCE, 080, Cam_Close, "CamTop"
+,SEQUENCE, 090, Exit
+
+COMMAND, "Vision_MultiCam_Side", "RESULT"
+; 側面カメラ（V2: CamSide / Port 18081）撮像・基準比較・成績書貼付
 ,PARAM, SIDE_SRC, Text, "側面カメラ(V2)ソース", "http://127.0.0.1:18081/snapshot.png"
 
-; 上面カメラ（CamTop）撮像・判定・クローズ
-,SEQUENCE, 010, Cam_Open, "$TOP_SRC$", "640x480", "CamTop"
-,SEQUENCE, 020, Cam_SetROI, "ROI_TOP", "0.25,0.25,0.50,0.50"
-,SEQUENCE, 030, Cam_CaptureRef, "REF_TOP", ".\ref_CamTop.png"
-,SEQUENCE, 040, Cam_CaptureLive, "LIVE_TOP"
-,SEQUENCE, 050, Vis_JudgeRef, "REF_TOP", "ROI_TOP", "5", "20,10"
-,SEQUENCE, 060, Cam_PasteToCell, "G24:I34", "ZOOM_NG", "FIT"
-,SEQUENCE, 070, Cam_Close, "CamTop"
-; 側面カメラ（CamSide）撮像・判定・クローズ
-,SEQUENCE, 080, Cam_Open, "$SIDE_SRC$", "640x480", "CamSide"
-,SEQUENCE, 090, Cam_SetROI, "ROI_SIDE", "0.25,0.25,0.50,0.50"
-,SEQUENCE, 100, Cam_CaptureRef, "REF_SIDE", ".\ref_CamSide.png"
-,SEQUENCE, 110, Cam_CaptureLive, "LIVE_SIDE"
-,SEQUENCE, 120, Vis_JudgeRef, "REF_SIDE", "ROI_SIDE", "5", "20,10"
-,SEQUENCE, 130, Cam_PasteToCell, "J24:L34", "ZOOM_NG", "FIT"
-,SEQUENCE, 140, Cam_Close, "CamSide"
-,SEQUENCE, 150, Exit
+,SEQUENCE, 010, Cam_Open, "$SIDE_SRC$", "1280x720", "CamSide"
+,SEQUENCE, 020, Cam_SetROI, "ROI_SIDE", "0.3750,0.5000,0.2500,0.3333"
+,SEQUENCE, 030, Cam_CaptureRef, "REF_SIDE", "LOAD:.\TestImages_AllExtensions\00_AllExt_01_Master_OK.png"
+,SEQUENCE, 040, Cam_CaptureLive, "LIVE_SIDE"
+,SEQUENCE, 050, Vis_JudgeRef, "REF_SIDE", "ROI_SIDE", "5.0", "20,10"
+,SEQUENCE, 060, Cam_PasteToCell, "J38:L48", "ANNOTATED", "FIT"
+,SEQUENCE, 070, Cam_Close, "CamSide"
+,SEQUENCE, 080, Exit

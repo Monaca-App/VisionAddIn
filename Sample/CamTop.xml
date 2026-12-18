@@ -1,9 +1,9 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <VisionCameraProfile Name="CamTop" Version="1">
   <Source Mode="MJPEG" Path="http://127.0.0.1:18080/snapshot.png" />
-  <Camera AutoExposure="false" ExposureValue="-6" AutoWhiteBalance="false" WhiteBalanceKelvin="5000" AutoFocus="false" FocusValue="0.5" GainDb="0" PreferredWidth="640" PreferredHeight="480" />
+  <Camera AutoExposure="false" ExposureValue="-6" AutoWhiteBalance="false" WhiteBalanceKelvin="5000" AutoFocus="false" FocusValue="0.5" GainDb="0" PreferredWidth="1280" PreferredHeight="720" />
   <Rois>
-    <Roi Name="ROI_TOP" X="0.25" Y="0.25" Width="0.5" Height="0.5" Normalized="true" />
+    <Roi Name="ROI_TOP" X="0.05" Y="0.1333" Width="0.1563" Height="0.25" Normalized="true" InspectionMode="LedColor" ExpectedLedColor="Green" />
   </Rois>
   <Extensions Mode="Combined">
     <Extension FeatureId="color" />

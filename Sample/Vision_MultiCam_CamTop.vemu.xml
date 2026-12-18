@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<VisionEmulatorConfig>
+  <Channel Name="CamTop" Mode="SyntheticHttpMjpeg" Preset="AllExtensionsMasterBoard" BindAddress="127.0.0.1" Port="18080" Width="1280" Height="720">
+    <Steps>
+      <Step Name="Step1_CamTop_OK" RelativeImagePath="TestImages_AllExtensions\00_AllExt_01_Master_OK.png" ExpectedLabel="OK" WorkValue="OK" />
+      <Step Name="Step2_CamTop_DefectNG" RelativeImagePath="TestImages_AllExtensions\00_AllExt_02_Defect_NG.png" ExpectedLabel="NG" WorkValue="NG" />
+      <Step Name="Step3_CamTop_LedOffNG" RelativeImagePath="TestImages_AllExtensions\00_AllExt_02_Defect_NG.png" ExpectedLabel="NG" WorkValue="OFF" />
+    </Steps>
+  </Channel>
+</VisionEmulatorConfig>

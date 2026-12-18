@@ -1,11 +1,11 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <VisionEmulatorConfig>
-  <Channel Name="Line1_LED_Cam" Mode="SyntheticHttpMjpeg" Preset="LedIndicatorPanel" BindAddress="127.0.0.1" Port="18080" Width="640" Height="480">
+  <Channel Name="Line1_Cam" Mode="SyntheticHttpMjpeg" Preset="AllExtensionsMasterBoard" BindAddress="127.0.0.1" Port="18080" Width="1280" Height="720">
     <Steps>
-      <Step Name="Step1_GoodGreen" RelativeImagePath="TestImages\01_led_green_ok.png" ExpectedLabel="OK" WorkValue="GREEN" />
-      <Step Name="Step2_BadRed" RelativeImagePath="TestImages\02_led_red_ng.png" ExpectedLabel="NG" WorkValue="RED" />
-      <Step Name="Step3_Meter7Seg" RelativeImagePath="TestImages\03_7seg_1234.png" ExpectedLabel="OK" WorkValue="12.34" />
-      <Step Name="Step4_BarcodeLot" RelativeImagePath="TestImages\04_barcode_lot.png" ExpectedLabel="OK" WorkValue="LOT2026-0001" />
+      <Step Name="Step1_AllExtMasterOK" RelativeImagePath="TestImages_AllExtensions\00_AllExt_01_Master_OK.png" ExpectedLabel="OK" WorkValue="OK" />
+      <Step Name="Step2_AllExtDefectNG" RelativeImagePath="TestImages_AllExtensions\00_AllExt_02_Defect_NG.png" ExpectedLabel="NG" WorkValue="NG" />
+      <Step Name="Step3_AllExtDrift78NG" RelativeImagePath="TestImages_AllExtensions\00_AllExt_05_Drift78_NG.png" ExpectedLabel="NG" WorkValue="DRIFT78" />
+      <Step Name="Step4_AllExtShiftNG" RelativeImagePath="TestImages_AllExtensions\00_AllExt_07_Shift_NG.png" ExpectedLabel="NG" WorkValue="SHIFT" />
     </Steps>
   </Channel>
 </VisionEmulatorConfig>

@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 390" width="980" height="390" role="img" aria-label="Vision_RoiZoomReport_Sample Excel 成績書貼付レイアウト図（左側: 全体 ANNOTATED / 右側: 不良 ROI 拡大 ZOOM_NG）">
+  <defs>
+    <style>
+      .title { font-family: 'Segoe UI', 'Yu Gothic UI', 'Meiryo', sans-serif; font-size: 17px; font-weight: 700; fill: #0F172A; }
+      .sub { font-family: 'Segoe UI', 'Yu Gothic UI', 'Meiryo', sans-serif; font-size: 12.5px; fill: #475569; }
+      .cell-hdr { font-family: 'Consolas', 'Segoe UI', monospace; font-size: 13px; font-weight: 700; fill: #FFFFFF; }
+      .mini-lbl { font-family: 'Consolas', monospace; font-size: 10px; font-weight: 700; fill: #E2E8F0; }
+      .ng-badge { font-family: 'Consolas', 'Segoe UI', monospace; font-size: 11px; font-weight: 700; fill: #FFFFFF; }
+      .zoom-cap { font-family: 'Segoe UI', 'Yu Gothic UI', 'Meiryo', sans-serif; font-size: 12px; font-weight: 700; fill: #991B1B; }
+      .arrow-lbl { font-family: 'Segoe UI', 'Yu Gothic UI', 'Meiryo', sans-serif; font-size: 12px; font-weight: 700; fill: #1D4ED8; }
+    </style>
+  </defs>
+
+  <!-- 外枠カード -->
+  <rect x="2" y="2" width="976" height="386" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2" />
+  <text x="24" y="32" class="title">Excel 成績書 自動並列貼付レイアウト（Cam_PasteToCell × 2 回）</text>
+  <text x="24" y="52" class="sub">シート「RoiZoom」へ全体俯瞰（ANNOTATED）と不良 ROI 拡大（ZOOM_NG / 余白 25%）を自動整列貼付</text>
+
+  <!-- ================= 左パネル: G24:J34 (全体俯瞰 ANNOTATED) ================= -->
+  <rect x="24" y="70" width="420" height="288" rx="8" fill="#FFFFFF" stroke="#2563EB" stroke-width="2" />
+  <rect x="24" y="70" width="420" height="30" rx="8" fill="#2563EB" />
+  <rect x="24" y="88" width="420" height="12" fill="#2563EB" />
+  <text x="38" y="90" class="cell-hdr">セル G24:J34 — ANNOTATED（全体俯瞰 1280×720）</text>
+
+  <!-- 全体ボード縮小プレビュー -->
+  <rect x="42" y="114" width="384" height="216" rx="4" fill="#121C2A" />
+  <rect x="50" y="128" width="368" height="192" rx="3" fill="#14482A" stroke="#2E7D4C" stroke-width="1.5" />
+  <!-- 上段 4 領域 -->
+  <rect x="62" y="142" width="60" height="54" fill="#0F1724" stroke="#475569" stroke-width="1" />
+  <circle cx="92" cy="169" r="21" fill="#EF4444" />
+  <rect x="138" y="142" width="108" height="54" fill="#0A0E16" stroke="#475569" stroke-width="1" />
+  <text x="164" y="176" font-family="Consolas, monospace" font-size="22" font-weight="700" fill="#FF8C46">88.88</text>
+  <rect x="262" y="142" width="84" height="54" fill="#0C1018" stroke="#475569" stroke-width="1" />
+  <rect x="280" y="156" width="48" height="26" fill="#F1F5F9" />
+  <rect x="358" y="142" width="50" height="54" fill="#FFFFFF" stroke="#475569" stroke-width="1" />
+  <rect x="364" y="148" width="14" height="14" fill="#0F172A" />
+  <rect x="388" y="148" width="14" height="14" fill="#0F172A" />
+  <rect x="364" y="174" width="14" height="14" fill="#0F172A" />
+  <!-- 下段 3 領域 -->
+  <rect x="62" y="216" width="108" height="48" fill="#FFFFFF" />
+  <text x="68" y="234" font-family="Consolas, monospace" font-size="9" font-weight="700" fill="#0F172A">MODEL:MONACA-V1</text>
+  <text x="68" y="250" font-family="Consolas, monospace" font-size="9" font-weight="700" fill="#DC2626">STATUS: NG</text>
+  <rect x="186" y="216" width="96" height="72" fill="#185C34" stroke="#475569" stroke-width="1" />
+  <!-- 7. ROI_DEFECT (赤枠強調) -->
+  <rect x="298" y="216" width="110" height="72" fill="#28664A" stroke="#EF4444" stroke-width="3" />
+  <ellipse cx="353" cy="252" rx="34" ry="22" fill="#EF4444" />
+  <line x1="306" y1="282" x2="400" y2="222" stroke="#FCA5A5" stroke-width="5" />
+  <rect x="298" y="198" width="110" height="18" rx="3" fill="#DC2626" />
+  <text x="306" y="211" class="ng-badge">ROI_DEFECT: NG</text>
+  <text x="46" y="346" class="sub">Step 6: V1:Cam_PasteToCell("G24:J34", "ANNOTATED", "FIT")</text>
+
+  <!-- ================= 中央 ズーム接続矢印 ================= -->
+  <line x1="414" y1="252" x2="532" y2="220" stroke="#2563EB" stroke-width="3" stroke-dasharray="6,4" />
+  <polygon points="534,219 520,215 524,227" fill="#2563EB" />
+  <rect x="448" y="176" width="84" height="40" rx="6" fill="#DBEAFE" stroke="#60A5FA" stroke-width="1.5" />
+  <text x="458" y="194" class="arrow-lbl">余白 +25%</text>
+  <text x="462" y="210" class="arrow-lbl">自動拡大</text>
+
+  <!-- ================= 右パネル: K24:N34 (NG 箇所拡大 ZOOM_NG) ================= -->
+  <rect x="536" y="70" width="420" height="288" rx="8" fill="#FFFFFF" stroke="#DC2626" stroke-width="2" />
+  <rect x="536" y="70" width="420" height="30" rx="8" fill="#DC2626" />
+  <rect x="536" y="88" width="420" height="12" fill="#DC2626" />
+  <text x="550" y="90" class="cell-hdr">セル K24:N34 — ZOOM_NG（不良 ROI 拡大クローズアップ）</text>
+
+  <!-- 拡大プレビュー (+25% 余白の緑基板 + ROI_DEFECT 拡大) -->
+  <rect x="554" y="114" width="384" height="216" rx="4" fill="#14482A" />
+  <rect x="598" y="138" width="296" height="168" fill="#28664A" stroke="#EF4444" stroke-width="3.5" />
+  <!-- 拡大グリッド線 -->
+  <g stroke="#48946C" stroke-width="2">
+    <line x1="606" y1="162" x2="886" y2="162" />
+    <line x1="606" y1="194" x2="886" y2="194" />
+    <line x1="606" y1="226" x2="886" y2="226" />
+    <line x1="606" y1="258" x2="886" y2="258" />
+    <line x1="606" y1="290" x2="886" y2="290" />
+    <line x1="640" y1="144" x2="640" y2="300" />
+    <line x1="696" y1="144" x2="696" y2="300" />
+    <line x1="752" y1="144" x2="752" y2="300" />
+    <line x1="808" y1="144" x2="808" y2="300" />
+    <line x1="864" y1="144" x2="864" y2="300" />
+  </g>
+  <!-- 拡大赤キズ異常 -->
+  <ellipse cx="746" cy="222" rx="92" ry="56" fill="#EE1818" opacity="0.92" />
+  <line x1="618" y1="294" x2="874" y2="150" stroke="#FA2020" stroke-width="18" stroke-linecap="round" />
+  <rect x="598" y="118" width="166" height="22" rx="4" fill="#DC2626" />
+  <text x="608" y="134" class="ng-badge">ZOOM_NG: ROI_DEFECT</text>
+  <rect x="656" y="308" width="180" height="20" rx="4" fill="#FEE2E2" />
+  <text x="668" y="322" class="zoom-cap">不良箇所を鮮明に記録 (Diff 51.5%)</text>
+  <text x="558" y="346" class="sub">Step 7: V1:Cam_PasteToCell("K24:N34", "ZOOM_NG", "FIT")</text>
+
+  <!-- フッター注記 -->
+  <text x="24" y="378" class="sub">※ 画像種別を「CROP_ROI」に変更すると、OK 判定時でも指定 ROI を常時拡大貼付できます。</text>
+</svg>

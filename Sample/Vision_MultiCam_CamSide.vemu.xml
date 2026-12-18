@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<VisionEmulatorConfig>
+  <Channel Name="CamSide" Mode="SyntheticHttpMjpeg" Preset="AllExtensionsMasterBoard" BindAddress="127.0.0.1" Port="18081" Width="1280" Height="720">
+    <Steps>
+      <Step Name="Step1_CamSide_OK" RelativeImagePath="TestImages_AllExtensions\00_AllExt_01_Master_OK.png" ExpectedLabel="OK" WorkValue="OK" />
+      <Step Name="Step2_CamSide_DefectNG" RelativeImagePath="TestImages_AllExtensions\00_AllExt_02_Defect_NG.png" ExpectedLabel="NG" WorkValue="NG" />
+      <Step Name="Step3_CamSide_ShiftNG" RelativeImagePath="TestImages_AllExtensions\00_AllExt_07_Shift_NG.png" ExpectedLabel="NG" WorkValue="SHIFT" />
+    </Steps>
+  </Channel>
+</VisionEmulatorConfig>

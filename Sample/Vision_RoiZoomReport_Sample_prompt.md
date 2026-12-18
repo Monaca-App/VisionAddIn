@@ -10,7 +10,7 @@
 * `Vision_RoiZoomReport_Sample.csv`: 全体＋ROI ズーム並置貼付 Vision マクロスクリプト（Shift-JIS / CRLF）
 * `Vision_RoiZoomReport_Sample.xlsx`: Excel シーケンス実行用サンプルブック
 * `Vision_RoiZoomReport_Sample_prompt.md`: 本ガイド兼 AI 自動生成指示書（UTF-8 BOM / CRLF）
-* `TestImages_RoiZoom/`: 良品基準画像（`01_ok_full.png`）および傷・LED 異常入り不良品画像（`02_ng_scratch.png`）
+* `TestImages_AllExtensions/`: 良品基準画像（`01_ok_full.png`）および傷・LED 異常入り不良品画像（`02_ng_scratch.png`）
 
 ### 参照ドキュメント
 * 最優先参照: `Manual/Apr/VisionAddIn/マクロスクリプト取扱説明書.Md`
@@ -21,18 +21,18 @@
 
 * 表記言語は日本語標準とし、`.csv` は **Shift-JIS（CP932・BOM なし）＋ CRLF**、`.md` は **UTF-8 with BOM ＋ CRLF** で保存すること。
 * `PARAM` 6 大鉄則、`PARAM` 行と `SEQUENCE` 行の空行 1 行区切り、独立行コメント原則、正式コマンド名（`Cam_*` / `Vis_*`）を厳守すること。
-* ローカル絶対パスを禁止し、`FILE:.\TestImages_RoiZoom` 等の相対パスを使用すること。
+* ローカル絶対パスを禁止し、`FILE:.\TestImages_AllExtensions` 等の相対パスを使用すること。
 
 ## 3. 対象仕様および入力ソース・接続条件定義
 
-* **入力ソース**: `FILE:.\TestImages_RoiZoom`（解像度 `640x480`、PNG 2 枚）
+* **入力ソース**: `FILE:.\TestImages_AllExtensions`（解像度 `640x480`、PNG 2 枚）
 * **ROI 定義**: `ROI_DEFECT`（正規化座標 `0.35,0.30,0.30,0.35`）
 * **貼付モード**: 全体貼付 `G10:J20`（`ANNOTATED` / `FIT`）、拡大貼付 `K10:N20`（`ZOOM_NG` または `CROP_ROI` / `FIT`）
 
 ## 4. 実装すべき `COMMAND` ブロックと設計仕様
 
 * **`Vision_RoiZoomReport_Sample`**（`RESULT` 返却）:
-  * `PARAM`: `IMG_SRC`（Text、初期値 `FILE:.\TestImages_RoiZoom`）、`ZOOM_MODE`（List、初期値 `ZOOM_NG`、選択肢 `CROP_ROI`）
+  * `PARAM`: `IMG_SRC`（Text、初期値 `FILE:.\TestImages_AllExtensions`）、`ZOOM_MODE`（List、初期値 `ZOOM_NG`、選択肢 `CROP_ROI`）
   * `SEQUENCE`: `Cam_Open` → `Cam_SetROI` → `Cam_CaptureRef` → `Cam_CaptureLive` → `Vis_JudgeRef` → `Cam_PasteToCell(ANNOTATED)` → `Cam_PasteToCell($ZOOM_MODE$)` → `Cam_Close` → `Exit`
 
 ## 5. 実機レス実行・再現手順
