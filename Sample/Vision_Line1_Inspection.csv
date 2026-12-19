@@ -1,11 +1,11 @@
 ; ==============================================================================
 ; Vision Macro Script: Vision_Line1_Inspection
-; ¶¬AI: Antigravity (Gemini 4 Neon (Medium))
+; ç”ŸæˆAI: Antigravity (Gemini 4 Neon (Medium))
 ; ==============================================================================
 
 COMMAND, "Vision_Line1_Inspection", "RESULT"
-; ŒŸ¸H’öEŠOŠÏ©“®‰» ‘S7Šg’£{–{‘Ì•W€ˆê‹C’ÊŠÑƒTƒ“ƒvƒ‹iTestImages_AllExtensions ‘Î‰j
-,PARAM, IMG_SRC, Text, "“ü—Íƒ\[ƒX (URL/FILE)", "FILE:.\TestImages_AllExtensions\00_AllExt_*.png"
+; æ¤œæŸ»å·¥ç¨‹ãƒ»å¤–è¦³è‡ªå‹•åŒ– å…¨7æ‹¡å¼µï¼‹æœ¬ä½“æ¨™æº–ä¸€æ°—é€šè²«ã‚µãƒ³ãƒ—ãƒ«ï¼ˆTestImages_AllExtensions å¯¾å¿œï¼‰
+,PARAM, IMG_SRC, Text, "å…¥åŠ›ã‚½ãƒ¼ã‚¹ (URL/FILE)", "http://127.0.0.1:18080/snapshot.png"
 
 ,SEQUENCE, 010, Cam_Open, "$IMG_SRC$", "1280x720", "Line1_Cam"
 ,SEQUENCE, 020, Cam_SetROI, "ROI_COLOR_LED", "0.0500,0.1333,0.1563,0.2500"

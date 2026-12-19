@@ -1,12 +1,12 @@
 ; ==============================================================================
 ; Vision Macro Script: Vision_RoiZoomReport_Sample
 ; 生成AI: Antigravity (Gemini 4 Carbon (Medium))
-; 対象機能: V-2 ROI周辺ズーム貼付オプション（Cam_PasteToCell CROP_ROI / ZOOM_NG）
+; 対象機能: V-2 ROI周辺ズーム貼付オプション（VisionEmulator HTTP 連携 + ZOOM_NG / CROP_ROI）
 ; ==============================================================================
 
 COMMAND, "Vision_RoiZoomReport_Sample", "RESULT"
-; 全体画像（ANNOTATED）と NG 判定 ROI 周辺拡大画像（ZOOM_NG）を並べて貼付するサンプル
-,PARAM, IMG_SRC, Text, "不良テスト画像", "FILE:.\TestImages_AllExtensions\00_AllExt_02_Defect_NG.png"
+; VisionEmulator (127.0.0.1:18080) から欠陥注入映像を撮像し、全体画像と NG 拡大画像を並べて貼付
+,PARAM, IMG_SRC, Text, "仮想カメラ URL", "http://127.0.0.1:18080/snapshot.png"
 ,PARAM, ZOOM_MODE, List, "ズーム貼付モード", "ZOOM_NG", "CROP_ROI"
 
 ,SEQUENCE, 010, Cam_Open, "$IMG_SRC$", "1280x720", "ZoomCam"

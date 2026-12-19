@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<VisionEmulatorConfig>
+  <Channel Name="Drift_Cam" Mode="SyntheticHttpMjpeg" Preset="AllExtensionsMasterBoard" BindAddress="127.0.0.1" Port="18080" Width="1280" Height="720">
+    <Fault Enabled="true" Action="ExposureShift" ScheduleMode="EveryN" InjectEveryN="2" RandomProbabilityPercent="50" ExposureOffset="-55" ShiftX="0" ShiftY="0" BlurRadius="2" RotationDeg="0" NoiseIntensityPercent="25" />
+    <Steps>
+      <Step Name="Step1_Luma100_OK" RelativeImagePath="TestImages_AllExtensions\00_AllExt_01_Master_OK.png" ExpectedLabel="OK" WorkValue="OK" />
+      <Step Name="Step2_Drift78_NG" RelativeImagePath="TestImages_AllExtensions\00_AllExt_05_Drift78_NG.png" ExpectedLabel="NG" WorkValue="DRIFT78" />
+      <Step Name="Step3_Drift65_NG" RelativeImagePath="TestImages_AllExtensions\00_AllExt_06_Drift65_NG.png" ExpectedLabel="NG" WorkValue="DRIFT65" />
+    </Steps>
+  </Channel>
+</VisionEmulatorConfig>

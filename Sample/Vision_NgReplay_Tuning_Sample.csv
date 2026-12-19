@@ -1,12 +1,12 @@
 ; ==============================================================================
 ; Vision Macro Script: Vision_NgReplay_Tuning_Sample
 ; 生成AI: Antigravity (Gemini 4 Carbon (Medium))
-; 対象機能: V-1 NG画像フォルダ一括リプレイ ＆ しきい値シミュレーション
+; 対象機能: V-1 NG画像リプレイ ＆ しきい値調整（VisionEmulator HTTP 連携）
 ; ==============================================================================
 
 COMMAND, "Vision_NgReplay_Tuning_Sample", "RESULT"
-; 統合ボード OK/NG テスト画像の基準読込・OK/NG 連続比較（確認ダイアログ付き）
-,PARAM, IMG_SRC, Text, "テスト画像ソース", "FILE:.\TestImages_AllExtensions\00_AllExt_*.png"
+; VisionEmulator (127.0.0.1:18080, 2回に1回欠陥注入) から 1枚目OK / 2枚目NG を連続検証
+,PARAM, IMG_SRC, Text, "仮想カメラ URL", "http://127.0.0.1:18080/snapshot.png"
 ,PARAM, DIFF_TH, Number, "画素差分率しきい値(%)", "10"
 
 ,SEQUENCE, 010, Cam_Open, "$IMG_SRC$", "1280x720", "ReplayCam"
@@ -14,7 +14,7 @@ COMMAND, "Vision_NgReplay_Tuning_Sample", "RESULT"
 ,SEQUENCE, 030, Cam_CaptureRef, "REF_OK", "LOAD:.\TestImages_AllExtensions\00_AllExt_01_Master_OK.png"
 ,SEQUENCE, 040, Cam_CaptureLive, "LIVE_OK"
 ,SEQUENCE, 050, Vis_JudgeRef, "REF_OK", "ROI_LED", "$DIFF_TH$", "25,10"
-,SEQUENCE, 055, Excel_Msg_Box, "1枚目（良品 OK）の判定結果と Vision 画面を確認しましたか？ OK を押すと 2枚目（不良品 NG）へ進みます。", "状態確認 (1/2: 良品 OK)", "OK"
+,SEQUENCE, 055, Excel_Msg_Box, "1枚目（正常フレーム OK）の判定結果と Vision 画面を確認しましたか？ OK を押すと 2枚目（VisionEmulator 欠陥注入 NG）へ進みます。", "状態確認 (1/2: 正常 OK)", "OK"
 ,SEQUENCE, 060, Cam_CaptureLive, "LIVE_NG"
 ,SEQUENCE, 070, Vis_JudgeRef, "REF_OK", "ROI_LED", "$DIFF_TH$", "25,10"
 ,SEQUENCE, 080, Cam_PasteToCell, "G28:K38", "ANNOTATED", "FIT"

@@ -1,27 +1,27 @@
 ; ==============================================================================
 ; Vision Macro Script: Vision_IlluminationDrift_Sample
 ; 生成AI: Antigravity (Gemini 4 Carbon (Medium))
-; 対象機能: V-4 照明・露出ドリフト監視（経時劣化 4 段階アラート再現）
+; 対象機能: V-4 照明・露出ドリフト監視（VisionEmulator HTTP 露出低下注入連携）
 ; ==============================================================================
 
 COMMAND, "Vision_IlluminationDrift_Sample", "RESULT"
-; 段階的に輝度低下するテスト画像 4 枚（95% -> 88% -> 78% -> 65%）を段階確認付きで検証
-,PARAM, IMG_SRC, Text, "輝度変化テスト画像", "FILE:.\TestImages_AllExtensions\00_AllExt_*Drift*.png"
+; VisionEmulator (127.0.0.1:18080, 2回に1回 露出-55 注入) で正常/照明劣化を交互検証
+,PARAM, IMG_SRC, Text, "仮想カメラ URL", "http://127.0.0.1:18080/snapshot.png"
 ,PARAM, EXP_DELTA, Number, "露出差許容値(Y)", "15"
 
 ,SEQUENCE, 010, Cam_Open, "$IMG_SRC$", "1280x720", "DriftCam"
 ,SEQUENCE, 020, Cam_SetROI, "ROI_WORK", "0.0188,0.0722,0.9625,0.8944"
 ,SEQUENCE, 030, Cam_CaptureRef, "REF_DRIFT", "LOAD:.\TestImages_AllExtensions\00_AllExt_01_Master_OK.png"
-,SEQUENCE, 040, Cam_CaptureLive, "DRIFT_95"
+,SEQUENCE, 040, Cam_CaptureLive, "DRIFT_OK_1"
 ,SEQUENCE, 050, Vis_JudgeRef, "REF_DRIFT", "ROI_WORK", "10", "$EXP_DELTA$,10"
-,SEQUENCE, 055, Excel_Msg_Box, "段階1（輝度95% / Drift -5%: 正常）を確認しましたか？ OK で段階2（88% 正常境界）へ進みます。", "照明ドリフト確認 (1/4)", "OK"
-,SEQUENCE, 060, Cam_CaptureLive, "DRIFT_88"
+,SEQUENCE, 055, Excel_Msg_Box, "1回目（正常照度 100%: OK）を確認しましたか？ OK で 2回目（VisionEmulator 露出-55 劣化注入: WARN/NG）へ進みます。", "照明ドリフト確認 (1/3)", "OK"
+,SEQUENCE, 060, Cam_CaptureLive, "DRIFT_NG_1"
 ,SEQUENCE, 070, Vis_JudgeRef, "REF_DRIFT", "ROI_WORK", "10", "$EXP_DELTA$,10"
-,SEQUENCE, 075, Excel_Msg_Box, "段階2（輝度88% / Drift -12%: 正常境界）を確認しましたか？ OK で段階3（78% 劣化警告）へ進みます。", "照明ドリフト確認 (2/4)", "OK"
-,SEQUENCE, 080, Cam_CaptureLive, "DRIFT_78"
+,SEQUENCE, 075, Excel_Msg_Box, "2回目（露出低下注入: WARN 照明ドリフト検知 / NG）を確認しましたか？ OK で 3回目（正常照度復帰: OK）へ進みます。", "照明ドリフト確認 (2/3)", "OK"
+,SEQUENCE, 080, Cam_CaptureLive, "DRIFT_OK_2"
 ,SEQUENCE, 090, Vis_JudgeRef, "REF_DRIFT", "ROI_WORK", "10", "$EXP_DELTA$,10"
-,SEQUENCE, 095, Excel_Msg_Box, "段階3（輝度78% / Drift -22%: WARN 照明ドリフト検知）を確認しましたか？ OK で段階4（65% 重度劣化）へ進みます。", "照明ドリフト確認 (3/4)", "OK"
-,SEQUENCE, 100, Cam_CaptureLive, "DRIFT_65"
+,SEQUENCE, 095, Excel_Msg_Box, "3回目（正常照度復帰: OK）を確認しましたか？ OK で 4回目（露出低下再発: NG）へ進みます。", "照明ドリフト確認 (3/3)", "OK"
+,SEQUENCE, 100, Cam_CaptureLive, "DRIFT_NG_2"
 ,SEQUENCE, 110, Vis_JudgeRef, "REF_DRIFT", "ROI_WORK", "10", "$EXP_DELTA$,10"
 ,SEQUENCE, 120, Cam_PasteToCell, "G40:K50", "ANNOTATED", "FIT"
 ,SEQUENCE, 130, Cam_Close, "DriftCam"
