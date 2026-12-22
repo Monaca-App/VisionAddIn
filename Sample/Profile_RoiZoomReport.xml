@@ -3,7 +3,7 @@
   <Source Mode="MJPEG" Path="http://127.0.0.1:18080/snapshot.png" />
   <Camera AutoExposure="false" ExposureValue="-6" AutoWhiteBalance="false" WhiteBalanceKelvin="5000" AutoFocus="false" FocusValue="0.5" GainDb="0" PreferredWidth="1280" PreferredHeight="720" />
   <Rois>
-    <Roi Name="ROI_DEFECT" X="0.675" Y="0.5" Width="0.2875" Height="0.3333" Normalized="true" InspectionMode="BrightnessContrast" />
+    <Roi Name="ROI_DEFECT" X="0.675" Y="0.5" Width="0.2875" Height="0.3333" Normalized="true" InspectionMode="Ai" AiModelPath="" AiMinConfidence="0.85" />
   </Rois>
   <Extensions Mode="Combined">
     <Extension FeatureId="inspect" />

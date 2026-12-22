@@ -4,12 +4,12 @@
   <Camera AutoExposure="false" ExposureValue="-6" AutoWhiteBalance="false" WhiteBalanceKelvin="5000" AutoFocus="false" FocusValue="0.5" GainDb="0" PreferredWidth="1280" PreferredHeight="720" />
   <Rois>
     <Roi Name="ROI_COLOR_LED" X="0.05" Y="0.1333" Width="0.1563" Height="0.25" Normalized="true" InspectionMode="LedColor" ExpectedLedColor="Green" />
-    <Roi Name="ROI_7SEG" X="0.25" Y="0.1333" Width="0.2813" Height="0.25" Normalized="true" InspectionMode="BrightnessContrast" />
-    <Roi Name="ROI_MEASURE" X="0.575" Y="0.1333" Width="0.2188" Height="0.25" Normalized="true" InspectionMode="BrightnessContrast" />
-    <Roi Name="ROI_BARCODE" X="0.825" Y="0.1333" Width="0.1375" Height="0.25" Normalized="true" InspectionMode="BrightnessContrast" />
-    <Roi Name="ROI_OCR" X="0.05" Y="0.5" Width="0.2813" Height="0.2222" Normalized="true" InspectionMode="BrightnessContrast" />
-    <Roi Name="ROI_INSPECT" X="0.375" Y="0.5" Width="0.25" Height="0.3333" Normalized="true" InspectionMode="BrightnessContrast" />
-    <Roi Name="ROI_AI_SURFACE" X="0.675" Y="0.5" Width="0.2875" Height="0.3333" Normalized="true" InspectionMode="BrightnessContrast" />
+    <Roi Name="ROI_7SEG" X="0.25" Y="0.1333" Width="0.2813" Height="0.25" Normalized="true" InspectionMode="SevenSeg" SevenSegDigits="4" SevenSegPolarity="LIGHT_ON_DARK" SevenSegDecimalMode="AUTO" />
+    <Roi Name="ROI_MEASURE" X="0.575" Y="0.1333" Width="0.2188" Height="0.25" Normalized="true" InspectionMode="Measure" MeasureKind="WIDTH" MeasureScaleMmPerPx="0.05" MeasureThreshold="128" />
+    <Roi Name="ROI_BARCODE" X="0.825" Y="0.1333" Width="0.1375" Height="0.25" Normalized="true" InspectionMode="Barcode" BarcodeFormat="QR" BarcodeTimeoutMs="3000" />
+    <Roi Name="ROI_OCR" X="0.05" Y="0.5" Width="0.2813" Height="0.2222" Normalized="true" InspectionMode="Ocr" OcrLanguage="en" OcrRegex="" />
+    <Roi Name="ROI_INSPECT" X="0.375" Y="0.5" Width="0.25" Height="0.3333" Normalized="true" InspectionMode="Inspect" InspectMaxDiffPercent="5" InspectMinPresenceScore="0.8" />
+    <Roi Name="ROI_AI_SURFACE" X="0.675" Y="0.5" Width="0.2875" Height="0.3333" Normalized="true" InspectionMode="Ai" AiModelPath="" AiMinConfidence="0.85" />
   </Rois>
   <Extensions Mode="Combined">
     <Extension FeatureId="color" />
