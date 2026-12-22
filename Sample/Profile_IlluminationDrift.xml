@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<VisionCameraProfile Name="Profile_IlluminationDrift" Version="1">
+  <Source Mode="MJPEG" Path="http://127.0.0.1:18080/snapshot.png" />
+  <Camera AutoExposure="false" ExposureValue="-6" AutoWhiteBalance="false" WhiteBalanceKelvin="5000" AutoFocus="false" FocusValue="0.5" GainDb="0" PreferredWidth="1280" PreferredHeight="720" />
+  <Rois>
+    <Roi Name="ROI_WORK" X="0.0188" Y="0.0722" Width="0.9625" Height="0.8944" Normalized="true" InspectionMode="BrightnessContrast" />
+  </Rois>
+  <Extensions Mode="Combined">
+    <Extension FeatureId="inspect" />
+  </Extensions>
+  <ExtensionDefaults />
+</VisionCameraProfile>

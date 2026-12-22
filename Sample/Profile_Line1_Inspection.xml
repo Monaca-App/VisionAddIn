@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<VisionCameraProfile Name="Profile_Line1_Inspection" Version="1">
+  <Source Mode="MJPEG" Path="http://127.0.0.1:18080/snapshot.png" />
+  <Camera AutoExposure="false" ExposureValue="-6" AutoWhiteBalance="false" WhiteBalanceKelvin="5000" AutoFocus="false" FocusValue="0.5" GainDb="0" PreferredWidth="1280" PreferredHeight="720" />
+  <Rois>
+    <Roi Name="ROI_COLOR_LED" X="0.05" Y="0.1333" Width="0.1563" Height="0.25" Normalized="true" InspectionMode="LedColor" ExpectedLedColor="Green" />
+    <Roi Name="ROI_7SEG" X="0.25" Y="0.1333" Width="0.2813" Height="0.25" Normalized="true" InspectionMode="BrightnessContrast" />
+    <Roi Name="ROI_MEASURE" X="0.575" Y="0.1333" Width="0.2188" Height="0.25" Normalized="true" InspectionMode="BrightnessContrast" />
+    <Roi Name="ROI_BARCODE" X="0.825" Y="0.1333" Width="0.1375" Height="0.25" Normalized="true" InspectionMode="BrightnessContrast" />
+    <Roi Name="ROI_OCR" X="0.05" Y="0.5" Width="0.2813" Height="0.2222" Normalized="true" InspectionMode="BrightnessContrast" />
+    <Roi Name="ROI_INSPECT" X="0.375" Y="0.5" Width="0.25" Height="0.3333" Normalized="true" InspectionMode="BrightnessContrast" />
+    <Roi Name="ROI_AI_SURFACE" X="0.675" Y="0.5" Width="0.2875" Height="0.3333" Normalized="true" InspectionMode="BrightnessContrast" />
+  </Rois>
+  <Extensions Mode="Combined">
+    <Extension FeatureId="color" />
+    <Extension FeatureId="7seg" />
+    <Extension FeatureId="measure" />
+    <Extension FeatureId="barcode" />
+    <Extension FeatureId="ocr" />
+    <Extension FeatureId="inspect" />
+    <Extension FeatureId="ai" />
+  </Extensions>
+  <ExtensionDefaults />
+</VisionCameraProfile>
