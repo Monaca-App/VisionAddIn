@@ -1,0 +1,49 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 790 480" width="790" height="480" font-family="'Meiryo UI','Yu Gothic UI','Segoe UI',sans-serif">
+  <defs>
+    <filter id="sh" x="-4%" y="-4%" width="108%" height="108%">
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#0F172A" flood-opacity="0.14"/>
+    </filter>
+    <linearGradient id="hdr" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1E3A8A"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="790" height="480" fill="#F1F5F9"/>
+  <rect x="12" y="12" width="766" height="456" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2" filter="url(#sh)"/>
+  <path d="M 22 12 L 768 12 Q 778 12 778 22 L 778 48 L 12 48 L 12 22 Q 12 12 22 12 Z" fill="url(#hdr)"/>
+  <circle cx="28" cy="30" r="6" fill="#38BDF8"/>
+  <text x="42" y="34" font-size="13.5" font-weight="bold" fill="#FFFFFF">かんたん検査ウィザード（3 ステップ導入）</text>
+  <text x="730" y="34" font-size="10.5" fill="#DBEAFE" text-anchor="end">VisionQuickSetupWizardDialog</text>
+  <rect x="746" y="20" width="22" height="18" rx="3" fill="#EF4444"/>
+  <text x="757" y="33" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle">×</text>
+  <rect x="28" y="58" width="221" height="28" rx="6" fill="#2563EB"/>
+  <text x="138.5" y="76" font-size="11.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Step 1: 映像ソース選択</text>
+  <rect x="257" y="58" width="234" height="28" rx="6" fill="#E2E8F0"/>
+  <text x="374" y="76" font-size="11.5" font-weight="bold" fill="#334155" text-anchor="middle">Step 2: 検査目的・ROI</text>
+  <rect x="499" y="58" width="195" height="28" rx="6" fill="#E2E8F0"/>
+  <text x="596.5" y="76" font-size="11.5" font-weight="bold" fill="#334155" text-anchor="middle">Step 3: 完了・確認</text>
+
+  <rect x="28" y="96" width="360" height="152" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <rect x="28" y="96" width="360" height="26" rx="8" fill="#DBEAFE"/>
+  <text x="40" y="113" font-size="11.5" font-weight="bold" fill="#1E40AF">■ 映像ソース候補（自動検出）</text>
+  <text x="42" y="142" font-size="11" fill="#334155">• 検出済: HTTP http://127.0.0.1:18080/snapshot.png</text>
+  <text x="42" y="163" font-size="11" fill="#334155">• USB カメラ (UVC #0) / テスト画像フォルダ選択</text>
+  <text x="42" y="184" font-size="11" fill="#334155">• 選択ソースをプロファイル XML へ自動保存</text>
+  <text x="42" y="205" font-size="11" fill="#334155">• 初回撮像とライブプレビューを自動起動</text>
+  <rect x="402" y="96" width="360" height="152" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <rect x="402" y="96" width="360" height="26" rx="8" fill="#DCFCE7"/>
+  <text x="414" y="113" font-size="11.5" font-weight="bold" fill="#166534">■ 検査テンプレート選択</text>
+  <text x="416" y="142" font-size="11" fill="#334155">• LED 点灯・色検査 / 7Seg 数値読取 / 寸法計測</text>
+  <text x="416" y="163" font-size="11" fill="#334155">• バーコード読取 / OCR 銘板 / 外観比較 / AI 異常</text>
+  <text x="416" y="184" font-size="11" fill="#334155">• 用途に応じた初期 ROI と推奨しきい値を一括生成</text>
+  <text x="416" y="205" font-size="11" fill="#334155">• 完了後すぐに ROI ドラッグ微調整が可能</text>
+
+  <rect x="28" y="428" width="380" height="30" rx="5" fill="#EFF6FF" stroke="#BFDBFE"/>
+  <text x="40" y="447" font-size="11" fill="#1E40AF">初心者向け：3 ステップで初回検査プロファイルを自動構築</text>
+  <rect x="670" y="428" width="92" height="30" rx="5" fill="#2563EB" stroke="#1D4ED8"/>
+  <text x="716" y="447" font-size="11.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">作成して開始</text>
+  <rect x="568" y="428" width="92" height="30" rx="5" fill="#FFFFFF" stroke="#94A3B8"/>
+  <text x="614" y="447" font-size="11.5" font-weight="bold" fill="#334155" text-anchor="middle">キャンセル</text>
+
+</svg>
