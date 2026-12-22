@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<VisionCameraProfile Name="Profile_Rotation_Baseline" Version="1">
+  <Source Mode="MJPEG" Path="http://127.0.0.1:18082/snapshot.png" />
+  <Camera AutoExposure="false" ExposureValue="-6" AutoWhiteBalance="false" WhiteBalanceKelvin="5000" AutoFocus="false" FocusValue="0.5" GainDb="0" PreferredWidth="640" PreferredHeight="480" />
+  <Rois>
+    <Roi Name="ROI_7SEG" X="0.2" Y="0.3" Width="0.6" Height="0.4" Normalized="true" InspectionMode="BrightnessContrast" RotationAngleDeg="18" SevenSegDigits="4" />
+  </Rois>
+  <Extensions Mode="Combined">
+    <Extension FeatureId="7seg" />
+    <Extension FeatureId="measure" />
+  </Extensions>
+  <ExtensionDefaults />
+</VisionCameraProfile>

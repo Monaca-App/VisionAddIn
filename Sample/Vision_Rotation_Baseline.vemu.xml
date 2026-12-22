@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<VisionEmulatorConfig>
+  <Channel Name="Rotation_7Seg_Cam" Mode="SyntheticHttpMjpeg" Preset="SevenSegMeter" BindAddress="127.0.0.1" Port="18082" Width="640" Height="480">
+    <Fault Enabled="true" Action="GeometricShift" ScheduleMode="Always" InjectEveryN="1" RandomProbabilityPercent="100" ExposureOffset="0" ShiftX="0" ShiftY="0" BlurRadius="0" RotationDeg="18" NoiseIntensityPercent="0" />
+    <Steps>
+      <Step Name="Step1_Rotated18_OK" RelativeImagePath="TestImages_AllExtensions\00_AllExt_01_Master_OK.png" ExpectedLabel="OK" WorkValue="12.34" />
+      <Step Name="Step2_Rotated18_Val5678" RelativeImagePath="TestImages_AllExtensions\00_AllExt_01_Master_OK.png" ExpectedLabel="OK" WorkValue="56.78" />
+    </Steps>
+  </Channel>
+</VisionEmulatorConfig>

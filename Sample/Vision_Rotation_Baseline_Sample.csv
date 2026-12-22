@@ -1,0 +1,13 @@
+; Vision_Rotation_Baseline_Sample.csv ? 回転ワーク(+18°)×ベースライン傾き補正サンプル
+; 生成AI: Antigravity (Gemini Neon (Medium))
+,PARAM, CAM_URL, Text, "仮想カメラURL (Port 18082)", "http://127.0.0.1:18082/snapshot.png"
+,PARAM, ROI_SPEC, Text, "ROI座標+傾き(x,y,w,h,deg)", "0.20,0.30,0.60,0.40,18"
+,PARAM, DIGITS_POLARITY, Text, "桁数・極性", "4,LIGHT_ON_DARK"
+,PARAM, DECIMAL_MODE, Text, "小数点検出モード", "AUTO"
+
+,SEQUENCE, 010, Cam_Open, "$CAM_URL$", "640x480", "Rotation_7Seg_Cam"
+,SEQUENCE, 020, Cam_SetROI, "ROI_7SEG", "$ROI_SPEC$"
+,SEQUENCE, 030, Cam_Capture, "FRAME_ROT"
+,SEQUENCE, 040, Vis_Read7Seg, "ROI_7SEG", "$DIGITS_POLARITY$", "$DECIMAL_MODE$"
+,SEQUENCE, 050, Cam_PasteToCell, "G20:K30", "ANNOTATED", "FIT"
+,SEQUENCE, 060, Cam_Close, "Rotation_7Seg_Cam"
