@@ -120,3 +120,4 @@ VisionAddIn・DBAddIn・TermAddIn・GpibAddIn の全 4 製品で統一された�
 
 * **COM 参照の即時解放**: 画像貼付（`Shapes.AddPicture`）を含むすべての Excel COM オブジェクトは処理終了時に即時解放されるため、Excel 終了後にバックグラウンドプロセスが残存しません。
 * **他アドインとの協調**: [GpibAddIn](https://github.com/Monaca-App/GpibAddIn/blob/main/Manual/Excelアドイン取扱説明書.Md)・[TermAddIn](https://github.com/Monaca-App/TermAddIn/blob/main/Manual/Excelアドイン取扱説明書.Md)・[DBAddIn](https://github.com/Monaca-App/DBAddIn/blob/main/Manual/Excelアドイン取扱説明書.Md) と同一ブック内で併用できます。
+* **シートボタン方式（セル内ハイパーリンク標準・ActiveX 非依存）**: 新規配置および配布サンプルの実行ボタン（`Start` / `Step` / `実行` / 環境起動）は ActiveX コントロールを使用しない **セル内ハイパーリンク方式** で動作します（Excel で ActiveX が無効化された環境でも動作します）。旧版の ActiveX ボタンを含むブックは、リボンの「スタイル適用 / ボタン整列」からワンクリックで新方式へ一括移行できます。

@@ -1,6 +1,10 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 540" width="980" height="540">
   <defs>
+    <linearGradient id="execBtnGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5B9BD5"/>
+      <stop offset="100%" stop-color="#1F4E79"/>
+    </linearGradient>
     <style>
       .f { font-family: "Segoe UI", "Yu Gothic UI", "Meiryo", sans-serif; }
       .mono { font-family: Consolas, "Courier New", monospace; }
@@ -72,7 +76,7 @@
 
   <!-- Row 1: V1:Cam_Open -->
   <rect x="44" y="174" width="566" height="30" fill="#ffffff" stroke="#cbd5e1"/>
-  <rect x="50" y="180" width="38" height="18" rx="3" fill="#2563eb"/>
+  <rect x="50" y="180" width="38" height="18" rx="2" fill="url(#execBtnGrad)" stroke="#12304D" stroke-width="1"/>
   <text x="58" y="193" class="f btn">実行</text>
   <text x="98" y="193" class="mono cell">100</text>
   <text x="136" y="193" class="mono cmd">V1:Cam_Open</text>
@@ -82,7 +86,7 @@
 
   <!-- Row 2: V1:Vis_ReadBarcode -->
   <rect x="44" y="204" width="566" height="30" fill="#f8fafc" stroke="#cbd5e1"/>
-  <rect x="50" y="210" width="38" height="18" rx="3" fill="#2563eb"/>
+  <rect x="50" y="210" width="38" height="18" rx="2" fill="url(#execBtnGrad)" stroke="#12304D" stroke-width="1"/>
   <text x="58" y="223" class="f btn">実行</text>
   <text x="98" y="223" class="mono cell">0</text>
   <text x="136" y="223" class="mono cmd">V1:Vis_ReadBarcode</text>
@@ -92,7 +96,7 @@
 
   <!-- Row 3: V1:Vis_CheckColor -->
   <rect x="44" y="234" width="566" height="30" fill="#ffffff" stroke="#cbd5e1"/>
-  <rect x="50" y="240" width="38" height="18" rx="3" fill="#2563eb"/>
+  <rect x="50" y="240" width="38" height="18" rx="2" fill="url(#execBtnGrad)" stroke="#12304D" stroke-width="1"/>
   <text x="58" y="253" class="f btn">実行</text>
   <text x="98" y="253" class="mono cell">200</text>
   <text x="136" y="253" class="mono cmd">V1:Vis_CheckColor</text>
@@ -102,7 +106,7 @@
 
   <!-- Row 4: V1:Vis_Read7Seg -->
   <rect x="44" y="264" width="566" height="30" fill="#f8fafc" stroke="#cbd5e1"/>
-  <rect x="50" y="270" width="38" height="18" rx="3" fill="#2563eb"/>
+  <rect x="50" y="270" width="38" height="18" rx="2" fill="url(#execBtnGrad)" stroke="#12304D" stroke-width="1"/>
   <text x="58" y="283" class="f btn">実行</text>
   <text x="98" y="283" class="mono cell">0</text>
   <text x="136" y="283" class="mono cmd">V1:Vis_Read7Seg</text>
@@ -112,7 +116,7 @@
 
   <!-- Row 5: V1:Vis_CheckPresence -->
   <rect x="44" y="294" width="566" height="30" fill="#ffffff" stroke="#cbd5e1"/>
-  <rect x="50" y="300" width="38" height="18" rx="3" fill="#2563eb"/>
+  <rect x="50" y="300" width="38" height="18" rx="2" fill="url(#execBtnGrad)" stroke="#12304D" stroke-width="1"/>
   <text x="58" y="313" class="f btn">実行</text>
   <text x="98" y="313" class="mono cell">0</text>
   <text x="136" y="313" class="mono cmd">V1:Vis_CheckPresence</text>
@@ -122,7 +126,7 @@
 
   <!-- Row 6: V1:Cam_PasteToCell -->
   <rect x="44" y="324" width="566" height="30" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.2"/>
-  <rect x="50" y="330" width="38" height="18" rx="3" fill="#16a34a"/>
+  <rect x="50" y="330" width="38" height="18" rx="2" fill="url(#execBtnGrad)" stroke="#12304D" stroke-width="1"/>
   <text x="58" y="343" class="f btn">実行</text>
   <text x="98" y="343" class="mono cell">0</text>
   <text x="136" y="343" class="mono cmd">V1:Cam_PasteToCell</text>
@@ -132,7 +136,7 @@
 
   <!-- Row 7: Db_InsertRow (Cross Add-In Collaboration) -->
   <rect x="44" y="354" width="566" height="30" fill="#f0fdf4" stroke="#86efac"/>
-  <rect x="50" y="360" width="38" height="18" rx="3" fill="#0d9488"/>
+  <rect x="50" y="360" width="38" height="18" rx="2" fill="url(#execBtnGrad)" stroke="#12304D" stroke-width="1"/>
   <text x="58" y="373" class="f btn">実行</text>
   <text x="98" y="373" class="mono cell">0</text>
   <text x="136" y="373" class="mono" style="font-size:11px;font-weight:600;fill:#0f766e;">Db_InsertRow</text>
@@ -142,7 +146,7 @@
 
   <!-- Row 8: V1:Cam_Close -->
   <rect x="44" y="384" width="566" height="30" fill="#ffffff" stroke="#cbd5e1"/>
-  <rect x="50" y="390" width="38" height="18" rx="3" fill="#2563eb"/>
+  <rect x="50" y="390" width="38" height="18" rx="2" fill="url(#execBtnGrad)" stroke="#12304D" stroke-width="1"/>
   <text x="58" y="403" class="f btn">実行</text>
   <text x="98" y="403" class="mono cell">0</text>
   <text x="136" y="403" class="mono cmd">V1:Cam_Close</text>
